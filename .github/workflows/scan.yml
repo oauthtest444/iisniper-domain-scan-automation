@@ -8,7 +8,7 @@ on:
         required: false
         type: string
       dry_run:
-        description: "Enumerate subdomains only, do not send IISniper requests"
+        description: "Enumerate + header filter only, do not run the probe"
         type: boolean
         default: false
       reset:
@@ -20,11 +20,13 @@ on:
         required: false
         type: string
         default: "0"
+      auto:
+        description: "Internal: continuation run (do not set manually)"
+        type: boolean
+        default: false
+  # Hourly wake-up. The job itself enforces the 6 h 55 m interval.
   schedule:
-    - cron: "0 */6 * * *"
-  push:
-    paths:
-      - "targets.txt"
+    - cron: "55 * * * *"
 
 permissions:
   contents: write
@@ -40,12 +42,12 @@ jobs:
     timeout-minutes: 360
 
     env:
-      IISNIPER_REF: "4174ed259d3e9aa77103c6b722b662d1c5de5ceb"
       RUN_BUDGET_SECONDS: ${{ (github.event_name == 'workflow_dispatch' && inputs.budget_seconds != '' && inputs.budget_seconds != '0') && inputs.budget_seconds || '21000' }}
-      IISNIPER_CHUNK: "60"
-      IISNIPER_THREADS: "30"
-      IISNIPER_TIMEOUT: "10"
-      IISNIPER_IIS_ONLY: "1"
+      DOMAIN_SLICE: "500"
+      HEADER_THREADS: "50"
+      HEADER_TIMEOUT: "8"
+      PROBE_THREADS: "12"
+      IIS_PROBE_PATHS: "/testttt/testtttt.js,/"
       GIT_PUSH: "1"
       TARGETS_FILE: ${{ (github.event_name == 'workflow_dispatch' && inputs.target != '') && '/tmp/manual-targets.txt' || 'targets.txt' }}
       DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '0' }}
@@ -56,8 +58,25 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Auto-run gate (6h55m)
+        id: gate
+        if: github.event_name == 'schedule'
+        run: |
+          set -euo pipefail
+          now=$(date +%s)
+          last=$(cat state/last-auto-run 2>/dev/null || echo 0)
+          elapsed=$((now - last))
+          if [ "$elapsed" -lt 24780 ]; then
+            echo "run=0" >> "$GITHUB_OUTPUT"
+            echo "skip: ${elapsed}s since last scheduled start (< 24780s)"
+          else
+            echo "run=1" >> "$GITHUB_OUTPUT"
+            mkdir -p state
+            echo "$now" > state/last-auto-run
+          fi
+
       - name: Optional reset
-        if: github.event_name == 'workflow_dispatch' && inputs.reset
+        if: (github.event_name != 'schedule' || steps.gate.outputs.run == '1') && github.event_name == 'workflow_dispatch' && inputs.reset
         run: |
           set -euo pipefail
           rm -rf state runs
@@ -65,7 +84,7 @@ jobs:
           echo "State reset."
 
       - name: Prepare one-off target
-        if: github.event_name == 'workflow_dispatch' && inputs.target != ''
+        if: (github.event_name != 'schedule' || steps.gate.outputs.run == '1') && github.event_name == 'workflow_dispatch' && inputs.target != ''
         env:
           TARGET_INPUT: ${{ inputs.target }}
         run: |
@@ -74,70 +93,43 @@ jobs:
           echo "One-off target: $TARGET_INPUT"
           echo "Committed targets.txt is left untouched."
 
-      - name: Show pending targets
+      - name: Prune completed domains
+        if: (github.event_name != 'schedule' || steps.gate.outputs.run == '1') && (github.event_name == 'schedule' || github.event.inputs.auto == 'true')
         run: |
           set -euo pipefail
-          echo "Targets:"
-          grep -vE '^\s*(#|$)' "$TARGETS_FILE" || echo "(none)"
+          python3 tools/scan.py --prune-targets
+          echo "Active targets: $(grep -cvE '^\s*(#|$)' "$TARGETS_FILE" || true)"
+
+      - name: Show pending targets
+        if: github.event_name != 'schedule' || steps.gate.outputs.run == '1'
+        run: |
+          set -euo pipefail
+          echo "Targets: $(grep -cvE '^\s*(#|$)' "$TARGETS_FILE" || true) active"
           if [ -f state/progress.json ]; then
             python3 - <<'PY'
           import json, pathlib
           data = json.loads(pathlib.Path("state/progress.json").read_text())
           done = [k for k, v in data.items() if v.get("status") == "done"]
           print(f"completed domains: {len(done)}")
-          for k in done[:20]:
-              print("  -", k)
           PY
           fi
-
-      - name: Restore cached IISniper
-        uses: actions/cache@v4
-        with:
-          path: vendor/IISniper
-          key: iisniper-4174ed259d3e9aa77103c6b722b662d1c5de5ceb
-
-      - name: Fetch IISniper
-        run: |
-          set -euo pipefail
-          if [ ! -f vendor/IISniper/iisniper.py ]; then
-            git clone -q https://github.com/ynsmroztas/IISniper.git vendor/IISniper
-            git -C vendor/IISniper checkout -q "$IISNIPER_REF"
-          fi
-          python3 - <<'PY'
-          import ast, pathlib
-          src = pathlib.Path("vendor/IISniper/iisniper.py").read_text()
-          tree = ast.parse(src)
-          flags = set()
-          for node in ast.walk(tree):
-              if isinstance(node, ast.Constant) and isinstance(node.value, str):
-                  if node.value in ("--cmd", "--shell"):
-                      flags.add(node.value)
-          print("IISniper parsed OK; command-exec flags referenced in source:", sorted(flags) or "none")
-          PY
-          echo "Automation is detection-only and never passes those flags."
-
-      - name: Verify IISniper checkout
-        run: |
-          set -euo pipefail
-          test -f vendor/IISniper/iisniper.py
-          python3 -c "import ast,pathlib; ast.parse(pathlib.Path('vendor/IISniper/iisniper.py').read_text()); print('IISniper syntax OK')"
-          echo "Automation uses detection flags only (--body --raw --json)."
 
       - name: Run scan
         id: scan
-        timeout-minutes: 355
+        if: github.event_name != 'schedule' || steps.gate.outputs.run == '1'
+        timeout-minutes: 350
         run: |
           set -euo pipefail
           python3 tools/scan.py
 
       - name: Commit results
-        if: always()
-        id: commit
+        if: always() && (github.event_name != 'schedule' || steps.gate.outputs.run == '1')
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A state runs
+          git add -A state runs targets.txt
+          [ -f iis-target.txt ] && git add iis-target.txt || true
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
@@ -148,18 +140,19 @@ jobs:
           git push origin "HEAD:$BRANCH"
 
       - name: Upload results artifact
-        if: always()
+        if: always() && (github.event_name != 'schedule' || steps.gate.outputs.run == '1')
         uses: actions/upload-artifact@v4
         with:
           name: iisniper-results-${{ github.run_id }}
           path: |
             runs/
             state/
+            iis-target.txt
           if-no-files-found: warn
           retention-days: 14
 
       - name: Report findings
-        if: always()
+        if: always() && (github.event_name != 'schedule' || steps.gate.outputs.run == '1')
         run: |
           set -euo pipefail
           if [ -s runs/VULNERABLE.txt ]; then
@@ -174,24 +167,32 @@ jobs:
           fi
 
       - name: Trigger next run
-        if: always()
+        if: always() && (github.event_name != 'schedule' || steps.gate.outputs.run == '1')
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          BRANCH: ${{ github.ref_name }}
+          BRANCH: ${{ github.ref_name || 'main' }}
         run: |
-          set -euo pipefail
+          set -uo pipefail
           if [ ! -s state/.restart ]; then
             echo "No restart requested."
             exit 0
           fi
-          echo "Unfinished domains:"
+          echo "Unfinished work:"
           cat state/.restart
-          gh workflow run scan.yml --repo "$GH_REPO" --ref "$BRANCH"
-          echo "Dispatched the next run."
+          branch="${BRANCH:-main}"
+          for attempt in 1 2 3 4 5; do
+            echo "workflow dispatch attempt ${attempt}/5"
+            if gh workflow run scan.yml --repo "$GH_REPO" --ref "$branch" -f auto=true; then
+              echo "Dispatched the next run."
+              exit 0
+            fi
+            sleep $((attempt * 15))
+          done
+          echo "::warning::GitHub API kept failing for workflow dispatch (HTTP 502/5xx). The hourly schedule will retry."
 
       - name: Notify Discord
-        if: always()
+        if: always() && (github.event_name != 'schedule' || steps.gate.outputs.run == '1')
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
@@ -224,7 +225,7 @@ jobs:
           req = urllib.request.Request(
               webhook,
               data=body,
-              headers={"Content-Type": "application/json", "User-Agent": "iisniper-scan/1.0"},
+              headers={"Content-Type": "application/json", "User-Agent": "iisniper-scan/2.0"},
               method="POST",
           )
           try:
