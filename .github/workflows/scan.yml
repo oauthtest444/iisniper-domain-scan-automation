@@ -15,6 +15,11 @@ on:
         description: "Wipe state/ and runs/ and start over"
         type: boolean
         default: false
+      budget_seconds:
+        description: "Optional budget override in seconds (0 = default 21000)"
+        required: false
+        type: string
+        default: "0"
   schedule:
     - cron: "0 */6 * * *"
   push:
@@ -36,7 +41,7 @@ jobs:
 
     env:
       IISNIPER_REF: "4174ed259d3e9aa77103c6b722b662d1c5de5ceb"
-      RUN_BUDGET_SECONDS: "21000"
+      RUN_BUDGET_SECONDS: ${{ (github.event_name == 'workflow_dispatch' && inputs.budget_seconds != '' && inputs.budget_seconds != '0') && inputs.budget_seconds || '21000' }}
       IISNIPER_CHUNK: "60"
       IISNIPER_THREADS: "30"
       IISNIPER_TIMEOUT: "10"
