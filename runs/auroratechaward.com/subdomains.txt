@@ -1,0 +1,17 @@
+api.auroratechaward.com
+apply-latam.auroratechaward.com
+apply.auroratechaward.com
+auroratechaward.com
+azure.auroratechaward.com
+images.auroratechaward.com
+ns2.auroratechaward.com
+platform-v2.auroratechaward.com
+platform.auroratechaward.com
+prod.auroratechaward.com
+submit.auroratechaward.com
+subscribe.auroratechaward.com
+www.apply-latam.auroratechaward.com
+www.auroratechaward.com
+www.platform.auroratechaward.com
+www.submit.auroratechaward.com
+www.subscribe.auroratechaward.com

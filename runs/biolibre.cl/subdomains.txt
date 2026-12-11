@@ -1,0 +1,17 @@
+azure.biolibre.cl
+biolibre.cl
+ci.biolibre.cl
+dns1.biolibre.cl
+downloads.biolibre.cl
+k8s.biolibre.cl
+login.biolibre.cl
+mail.biolibre.cl
+mail1.biolibre.cl
+monitor.biolibre.cl
+origin.biolibre.cl
+private.biolibre.cl
+sandbox.biolibre.cl
+smtp.biolibre.cl
+track.biolibre.cl
+v1.biolibre.cl
+wiki.biolibre.cl

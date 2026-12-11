@@ -1,0 +1,6 @@
+bankinglab.com
+blog.bankinglab.com
+ftp.bankinglab.com
+static.bankinglab.com
+test.bankinglab.com
+www.bankinglab.com

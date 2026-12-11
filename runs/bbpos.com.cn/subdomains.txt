@@ -1,0 +1,16 @@
+autoconfig.bbpos.com.cn
+autodiscover.bbpos.com.cn
+bbpos.com.cn
+cdn.bbpos.com.cn
+cpanel.bbpos.com.cn
+cpcalendars.bbpos.com.cn
+cpcontacts.bbpos.com.cn
+developer.bbpos.com.cn
+mail.bbpos.com.cn
+owa.bbpos.com.cn
+public.bbpos.com.cn
+test.bbpos.com.cn
+webdisk.bbpos.com.cn
+webmail.bbpos.com.cn
+www.bbpos.com.cn
+www.developer.bbpos.com.cn

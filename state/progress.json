@@ -366,10 +366,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796991525,
+    "started": 1797011498,
     "status": "partial",
     "subdomains": 745,
-    "updated": 1796991568
+    "updated": 1797011546
   },
   "3dnma.com": {
     "status": "pending"
@@ -468,10 +468,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796991633,
+    "started": 1797011546,
     "status": "partial",
     "subdomains": 4771,
-    "updated": 1796991653
+    "updated": 1797011588
   },
   "8x8.id": {
     "status": "pending"
@@ -856,19 +856,19 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796991970,
+    "started": 1797011588,
     "status": "partial",
     "subdomains": 1976,
-    "updated": 1796992614
+    "updated": 1797012325
   },
   "acronis.work": {
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796992614,
+    "started": 1797012325,
     "status": "partial",
     "subdomains": 501,
-    "updated": 1796992752
+    "updated": 1797012468
   },
   "across.to": {
     "status": "pending"
@@ -962,10 +962,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796992785,
+    "started": 1797012468,
     "status": "partial",
     "subdomains": 7471,
-    "updated": 1796992819
+    "updated": 1797012503
   },
   "adm.cloud": {
     "status": "pending"
@@ -1221,10 +1221,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796993101,
+    "started": 1797012503,
     "status": "partial",
     "subdomains": 872,
-    "updated": 1796993248
+    "updated": 1797012646
   },
   "agribusiness.cbre": {
     "status": "pending"
@@ -1248,10 +1248,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796993248,
+    "started": 1797012646,
     "status": "partial",
     "subdomains": 6425,
-    "updated": 1796993292
+    "updated": 1797012694
   },
   "ahfacademy.ca": {
     "status": "pending"
@@ -1260,19 +1260,19 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796993292,
+    "started": 1797012694,
     "status": "partial",
     "subdomains": 730,
-    "updated": 1796993486
+    "updated": 1797012891
   },
   "aholdusa.com": {
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796993486,
+    "started": 1797012891,
     "status": "partial",
     "subdomains": 1314,
-    "updated": 1796993588
+    "updated": 1797012992
   },
   "ahwetzeitounakuwait.com": {
     "status": "pending"
@@ -1290,10 +1290,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796993588,
+    "started": 1797012992,
     "status": "partial",
     "subdomains": 1592,
-    "updated": 1796993659
+    "updated": 1797013069
   },
   "aidermoncoeur.ca": {
     "status": "pending"
@@ -1357,10 +1357,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796993675,
+    "started": 1797013069,
     "status": "partial",
     "subdomains": 1839,
-    "updated": 1796993757
+    "updated": 1797013165
   },
   "airbnb.org": {
     "checked": 65,
@@ -1931,10 +1931,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796994633,
+    "started": 1797013165,
     "status": "partial",
     "subdomains": 612,
-    "updated": 1796994764
+    "updated": 1797013301
   },
   "amazon.cl": {
     "checked": 28,
@@ -1963,19 +1963,19 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796994927,
+    "started": 1797013301,
     "status": "partial",
     "subdomains": 681,
-    "updated": 1796995057
+    "updated": 1797013437
   },
   "amazon.co.uk": {
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796995057,
+    "started": 1797013437,
     "status": "partial",
     "subdomains": 825,
-    "updated": 1796995187
+    "updated": 1797013569
   },
   "amazon.co.za": {
     "checked": 123,
@@ -1991,10 +1991,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796995235,
+    "started": 1797013569,
     "status": "partial",
     "subdomains": 74813,
-    "updated": 1796995434
+    "updated": 1797013768
   },
   "amazon.com.au": {
     "checked": 316,
@@ -2060,10 +2060,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796996038,
+    "started": 1797013768,
     "status": "partial",
     "subdomains": 628,
-    "updated": 1796996168
+    "updated": 1797013900
   },
   "amazon.eg": {
     "checked": 162,
@@ -2099,10 +2099,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796996565,
+    "started": 1797013900,
     "status": "partial",
     "subdomains": 20305,
-    "updated": 1796996588
+    "updated": 1797013906
   },
   "amazon.it": {
     "checked": 463,
@@ -2345,10 +2345,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796997474,
+    "started": 1797013906,
     "status": "partial",
     "subdomains": 590,
-    "updated": 1796997730
+    "updated": 1797014154
   },
   "anduril.com.au": {
     "checked": 24,
@@ -2364,25 +2364,42 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1796997746,
+    "started": 1797014154,
     "status": "partial",
     "subdomains": 2976,
-    "updated": 1796998485
+    "updated": 1797014897
   },
   "andurildev.au": {
+    "checked": 72,
     "error": "RuntimeError: crt.name lookup failed for andurildev.au: HTTP Error 429: Too Many Requests",
-    "started": 1796998485,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797014995,
+    "iis": 0,
+    "started": 1797014897,
+    "status": "done",
+    "subdomains": 72,
+    "updated": 1797014995
   },
   "andurildev.com": {
+    "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for andurildev.com: HTTP Error 429: Too Many Requests",
-    "started": 1796998546,
-    "status": "error"
+    "findings": 0,
+    "iis": 0,
+    "started": 1797014995,
+    "status": "partial",
+    "subdomains": 813,
+    "updated": 1797015261
   },
   "anfcorp.com": {
+    "checked": 346,
     "error": "RuntimeError: crt.name lookup failed for anfcorp.com: HTTP Error 429: Too Many Requests",
-    "started": 1796998607,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015382,
+    "iis": 0,
+    "started": 1797015261,
+    "status": "done",
+    "subdomains": 346,
+    "updated": 1797015382
   },
   "angellist.com": {
     "status": "pending"
@@ -2430,9 +2447,15 @@
     "status": "pending"
   },
   "anthropic.com": {
+    "checked": 263,
     "error": "RuntimeError: crt.name lookup failed for anthropic.com: HTTP Error 429: Too Many Requests",
-    "started": 1796998668,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015480,
+    "iis": 0,
+    "started": 1797015382,
+    "status": "done",
+    "subdomains": 263,
+    "updated": 1797015480
   },
   "anthropologycommons.com": {
     "status": "pending"
@@ -2483,9 +2506,15 @@
     "status": "pending"
   },
   "ao7ulnwxj5.execute-api.us-east-1.amazonaws.com": {
+    "checked": 1,
     "error": "RuntimeError: crt.name lookup failed for ao7ulnwxj5.execute-api.us-east-1.amazonaws.com: HTTP Error 429: Too Many Requests",
-    "started": 1796998729,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015531,
+    "iis": 0,
+    "started": 1797015480,
+    "status": "done",
+    "subdomains": 1,
+    "updated": 1797015531
   },
   "aon.com": {
     "status": "pending"
@@ -2650,9 +2679,15 @@
     "status": "pending"
   },
   "api-xperience.com": {
+    "checked": 20,
     "error": "RuntimeError: crt.name lookup failed for api-xperience.com: HTTP Error 429: Too Many Requests",
-    "started": 1796998790,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015539,
+    "iis": 0,
+    "started": 1797015531,
+    "status": "done",
+    "subdomains": 20,
+    "updated": 1797015539
   },
   "api-zone-staging.aws": {
     "status": "pending"
@@ -2847,14 +2882,25 @@
     "status": "pending"
   },
   "apnic.foundation": {
+    "checked": 23,
     "error": "RuntimeError: crt.name lookup failed for apnic.foundation: HTTP Error 429: Too Many Requests",
-    "started": 1796998852,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015547,
+    "iis": 0,
+    "started": 1797015539,
+    "status": "done",
+    "subdomains": 23,
+    "updated": 1797015547
   },
   "apnic.net": {
+    "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for apnic.net: HTTP Error 429: Too Many Requests",
-    "started": 1796998913,
-    "status": "error"
+    "findings": 0,
+    "iis": 0,
+    "started": 1797015547,
+    "status": "partial",
+    "subdomains": 3846,
+    "updated": 1797015587
   },
   "apotheke.com": {
     "status": "pending"
@@ -2893,9 +2939,15 @@
     "status": "pending"
   },
   "appcorn.blocket": {
+    "checked": 1,
     "error": "RuntimeError: crt.name lookup failed for appcorn.blocket: HTTP Error 429: Too Many Requests",
-    "started": 1796998973,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015588,
+    "iis": 0,
+    "started": 1797015587,
+    "status": "done",
+    "subdomains": 1,
+    "updated": 1797015588
   },
   "appdproxytest.cbre": {
     "status": "pending"
@@ -2916,17 +2968,28 @@
     "status": "pending"
   },
   "apple.com": {
+    "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for apple.com: HTTP Error 429: Too Many Requests",
-    "started": 1796999035,
-    "status": "error"
+    "findings": 0,
+    "iis": 0,
+    "started": 1797015588,
+    "status": "partial",
+    "subdomains": 52741,
+    "updated": 1797015910
   },
   "appletv.flickr": {
     "status": "pending"
   },
   "applevacations.com": {
+    "checked": 98,
     "error": "RuntimeError: crt.name lookup failed for applevacations.com: HTTP Error 429: Too Many Requests",
-    "started": 1796999095,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015943,
+    "iis": 0,
+    "started": 1797015910,
+    "status": "done",
+    "subdomains": 98,
+    "updated": 1797015943
   },
   "appliedhealthintelligence.ai": {
     "status": "pending"
@@ -3025,9 +3088,15 @@
     "status": "pending"
   },
   "aqtooling.com": {
+    "checked": 6,
     "error": "RuntimeError: crt.name lookup failed for aqtooling.com: HTTP Error 429: Too Many Requests",
-    "started": 1796999156,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015943,
+    "iis": 0,
+    "started": 1797015943,
+    "status": "done",
+    "subdomains": 6,
+    "updated": 1797015943
   },
   "aquabrowser.be": {
     "status": "pending"
@@ -3042,19 +3111,37 @@
     "status": "pending"
   },
   "aquiris.com.br": {
+    "checked": 32,
     "error": "RuntimeError: crt.name lookup failed for aquiris.com.br: HTTP Error 429: Too Many Requests",
-    "started": 1796999218,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015945,
+    "iis": 0,
+    "started": 1797015943,
+    "status": "done",
+    "subdomains": 32,
+    "updated": 1797015945
   },
   "aquiris.studio": {
+    "checked": 10,
     "error": "RuntimeError: crt.name lookup failed for aquiris.studio: HTTP Error 429: Too Many Requests",
-    "started": 1796999282,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015946,
+    "iis": 0,
+    "started": 1797015945,
+    "status": "done",
+    "subdomains": 10,
+    "updated": 1797015946
   },
   "aquiristech.com": {
+    "checked": 12,
     "error": "RuntimeError: crt.name lookup failed for aquiristech.com: HTTP Error 429: Too Many Requests",
-    "started": 1796999343,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015946,
+    "iis": 0,
+    "started": 1797015946,
+    "status": "done",
+    "subdomains": 12,
+    "updated": 1797015946
   },
   "aqwine.com": {
     "status": "pending"
@@ -3072,19 +3159,37 @@
     "status": "pending"
   },
   "arc.io": {
+    "checked": 74,
     "error": "RuntimeError: crt.name lookup failed for arc.io: HTTP Error 429: Too Many Requests",
-    "started": 1796999404,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015965,
+    "iis": 0,
+    "started": 1797015946,
+    "status": "done",
+    "subdomains": 74,
+    "updated": 1797015965
   },
   "arc.net": {
+    "checked": 35,
     "error": "RuntimeError: crt.name lookup failed for arc.net: HTTP Error 429: Too Many Requests",
-    "started": 1796999465,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015982,
+    "iis": 0,
+    "started": 1797015965,
+    "status": "done",
+    "subdomains": 35,
+    "updated": 1797015982
   },
   "arc.network": {
+    "checked": 22,
     "error": "RuntimeError: crt.name lookup failed for arc.network: HTTP Error 429: Too Many Requests",
-    "started": 1796999526,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797015983,
+    "iis": 0,
+    "started": 1797015982,
+    "status": "done",
+    "subdomains": 22,
+    "updated": 1797015983
   },
   "arcgis-cert-new-276364979.us": {
     "status": "pending"
@@ -3141,19 +3246,37 @@
     "status": "pending"
   },
   "arena.net": {
+    "checked": 42,
     "error": "RuntimeError: crt.name lookup failed for arena.net: HTTP Error 429: Too Many Requests",
-    "started": 1796999588,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797016112,
+    "iis": 0,
+    "started": 1797015983,
+    "status": "done",
+    "subdomains": 42,
+    "updated": 1797016112
   },
   "arenanet.dev": {
+    "checked": 61,
     "error": "RuntimeError: crt.name lookup failed for arenanet.dev: HTTP Error 429: Too Many Requests",
-    "started": 1796999649,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797016176,
+    "iis": 0,
+    "started": 1797016112,
+    "status": "done",
+    "subdomains": 61,
+    "updated": 1797016176
   },
   "arenanetworks.com": {
+    "checked": 74,
     "error": "RuntimeError: crt.name lookup failed for arenanetworks.com: HTTP Error 429: Too Many Requests",
-    "started": 1796999710,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797016337,
+    "iis": 0,
+    "started": 1797016176,
+    "status": "done",
+    "subdomains": 74,
+    "updated": 1797016337
   },
   "arganzuela.cbre": {
     "status": "pending"
@@ -3180,17 +3303,29 @@
     "status": "pending"
   },
   "arkm.com": {
+    "checked": 36,
     "error": "RuntimeError: crt.name lookup failed for arkm.com: HTTP Error 429: Too Many Requests",
-    "started": 1796999771,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797016341,
+    "iis": 0,
+    "started": 1797016337,
+    "status": "done",
+    "subdomains": 36,
+    "updated": 1797016341
   },
   "arkmonitor.com": {
     "status": "pending"
   },
   "arkoselabs.com": {
+    "checked": 455,
     "error": "RuntimeError: crt.name lookup failed for arkoselabs.com: HTTP Error 429: Too Many Requests",
-    "started": 1796999832,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797016521,
+    "iis": 0,
+    "started": 1797016341,
+    "status": "done",
+    "subdomains": 455,
+    "updated": 1797016521
   },
   "arlo.com": {
     "status": "pending"
@@ -3226,9 +3361,14 @@
     "status": "pending"
   },
   "artstation.com": {
+    "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for artstation.com: HTTP Error 429: Too Many Requests",
-    "started": 1796999894,
-    "status": "error"
+    "findings": 0,
+    "iis": 0,
+    "started": 1797016521,
+    "status": "partial",
+    "subdomains": 27057,
+    "updated": 1797016528
   },
   "arubainstanton.com": {
     "status": "pending"
@@ -3255,9 +3395,15 @@
     "status": "pending"
   },
   "ashleymadison.com": {
+    "checked": 95,
     "error": "RuntimeError: crt.name lookup failed for ashleymadison.com: HTTP Error 429: Too Many Requests",
-    "started": 1796999955,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797016560,
+    "iis": 0,
+    "started": 1797016528,
+    "status": "done",
+    "subdomains": 95,
+    "updated": 1797016560
   },
   "asia.cbre": {
     "status": "pending"
@@ -3401,9 +3547,15 @@
     "status": "pending"
   },
   "astrogaming.com": {
+    "checked": 82,
     "error": "RuntimeError: crt.name lookup failed for astrogaming.com: HTTP Error 429: Too Many Requests",
-    "started": 1797000016,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797016595,
+    "iis": 0,
+    "started": 1797016560,
+    "status": "done",
+    "subdomains": 82,
+    "updated": 1797016595
   },
   "astrolabeanalytica.com": {
     "status": "pending"
@@ -3445,9 +3597,15 @@
     "status": "pending"
   },
   "atairbnb.com": {
+    "checked": 64,
     "error": "RuntimeError: crt.name lookup failed for atairbnb.com: HTTP Error 429: Too Many Requests",
-    "started": 1797000077,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797016629,
+    "iis": 0,
+    "started": 1797016596,
+    "status": "done",
+    "subdomains": 64,
+    "updated": 1797016629
   },
   "atalyte.com": {
     "status": "pending"
@@ -3507,14 +3665,24 @@
     "status": "pending"
   },
   "atlassian.com": {
+    "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for atlassian.com: HTTP Error 429: Too Many Requests",
-    "started": 1797000139,
-    "status": "error"
+    "findings": 0,
+    "iis": 0,
+    "started": 1797016629,
+    "status": "partial",
+    "subdomains": 26918,
+    "updated": 1797016904
   },
   "atlassian.net": {
+    "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for atlassian.net: HTTP Error 429: Too Many Requests",
-    "started": 1797000202,
-    "status": "error"
+    "findings": 0,
+    "iis": 0,
+    "started": 1797016904,
+    "status": "partial",
+    "subdomains": 58097,
+    "updated": 1797016916
   },
   "atlastunnel.com": {
     "status": "pending"
@@ -3544,9 +3712,15 @@
     "status": "pending"
   },
   "atspotify.com": {
+    "checked": 56,
     "error": "RuntimeError: crt.name lookup failed for atspotify.com: HTTP Error 429: Too Many Requests",
-    "started": 1797000263,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797016918,
+    "iis": 0,
+    "started": 1797016916,
+    "status": "done",
+    "subdomains": 56,
+    "updated": 1797016918
   },
   "att.com": {
     "status": "pending"
@@ -3585,14 +3759,26 @@
     "status": "pending"
   },
   "audible.com": {
+    "checked": 378,
     "error": "RuntimeError: crt.name lookup failed for audible.com: HTTP Error 429: Too Many Requests",
-    "started": 1797000324,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017117,
+    "iis": 0,
+    "started": 1797016918,
+    "status": "done",
+    "subdomains": 378,
+    "updated": 1797017117
   },
   "audicagame.com": {
+    "checked": 9,
     "error": "RuntimeError: crt.name lookup failed for audicagame.com: HTTP Error 429: Too Many Requests",
-    "started": 1797000385,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017118,
+    "iis": 0,
+    "started": 1797017117,
+    "status": "done",
+    "subdomains": 9,
+    "updated": 1797017118
   },
   "augenarztvergleich.ch": {
     "status": "pending"
@@ -3619,9 +3805,15 @@
     "status": "pending"
   },
   "auroratechaward.com": {
+    "checked": 17,
     "error": "RuntimeError: crt.name lookup failed for auroratechaward.com: HTTP Error 429: Too Many Requests",
-    "started": 1797000447,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017120,
+    "iis": 0,
+    "started": 1797017118,
+    "status": "done",
+    "subdomains": 17,
+    "updated": 1797017120
   },
   "aurory.io": {
     "status": "pending"
@@ -3699,9 +3891,15 @@
     "status": "pending"
   },
   "authorize.net": {
+    "checked": 173,
     "error": "RuntimeError: crt.name lookup failed for authorize.net: HTTP Error 429: Too Many Requests",
-    "started": 1797000508,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017153,
+    "iis": 0,
+    "started": 1797017120,
+    "status": "done",
+    "subdomains": 173,
+    "updated": 1797017153
   },
   "authorresolver.com": {
     "status": "pending"
@@ -3716,9 +3914,15 @@
     "status": "pending"
   },
   "authy.com": {
+    "checked": 123,
     "error": "RuntimeError: crt.name lookup failed for authy.com: HTTP Error 429: Too Many Requests",
-    "started": 1797000569,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017186,
+    "iis": 0,
+    "started": 1797017153,
+    "status": "done",
+    "subdomains": 123,
+    "updated": 1797017186
   },
   "auto-brandy.biz": {
     "status": "pending"
@@ -3739,9 +3943,15 @@
     "status": "pending"
   },
   "autokyc.com": {
+    "checked": 12,
     "error": "RuntimeError: crt.name lookup failed for autokyc.com: HTTP Error 429: Too Many Requests",
-    "started": 1797000631,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017188,
+    "iis": 0,
+    "started": 1797017186,
+    "status": "done",
+    "subdomains": 12,
+    "updated": 1797017188
   },
   "automattic.com": {
     "status": "pending"
@@ -3804,14 +4014,26 @@
     "status": "pending"
   },
   "avanza.se": {
+    "checked": 111,
     "error": "RuntimeError: crt.name lookup failed for avanza.se: HTTP Error 429: Too Many Requests",
-    "started": 1797000693,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017253,
+    "iis": 0,
+    "started": 1797017188,
+    "status": "done",
+    "subdomains": 111,
+    "updated": 1797017253
   },
   "avanzabank.androidapplikation": {
+    "checked": 1,
     "error": "RuntimeError: crt.name lookup failed for avanzabank.androidapplikation: HTTP Error 429: Too Many Requests",
-    "started": 1797000754,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017286,
+    "iis": 0,
+    "started": 1797017253,
+    "status": "done",
+    "subdomains": 1,
+    "updated": 1797017286
   },
   "avast.com": {
     "status": "pending"
@@ -3913,9 +4135,15 @@
     "status": "pending"
   },
   "avecspotify.com": {
+    "checked": 15,
     "error": "RuntimeError: crt.name lookup failed for avecspotify.com: HTTP Error 429: Too Many Requests",
-    "started": 1797000815,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017309,
+    "iis": 0,
+    "started": 1797017286,
+    "status": "done",
+    "subdomains": 15,
+    "updated": 1797017309
   },
   "aveda.it": {
     "status": "pending"
@@ -4044,9 +4272,15 @@
     "status": "pending"
   },
   "ayco.com": {
+    "checked": 88,
     "error": "RuntimeError: crt.name lookup failed for ayco.com: HTTP Error 429: Too Many Requests",
-    "started": 1797000876,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017441,
+    "iis": 0,
+    "started": 1797017309,
+    "status": "done",
+    "subdomains": 88,
+    "updated": 1797017441
   },
   "ayo.ba": {
     "status": "pending"
@@ -4127,17 +4361,28 @@
     "status": "pending"
   },
   "badoo.com": {
+    "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for badoo.com: HTTP Error 429: Too Many Requests",
-    "started": 1797000937,
-    "status": "error"
+    "findings": 0,
+    "iis": 0,
+    "started": 1797017441,
+    "status": "partial",
+    "subdomains": 2412,
+    "updated": 1797017450
   },
   "badoo.mobile": {
     "status": "pending"
   },
   "badoocdn.com": {
+    "checked": 288,
     "error": "RuntimeError: crt.name lookup failed for badoocdn.com: HTTP Error 429: Too Many Requests",
-    "started": 1797000999,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017489,
+    "iis": 0,
+    "started": 1797017450,
+    "status": "done",
+    "subdomains": 288,
+    "updated": 1797017489
   },
   "bae.cf": {
     "status": "pending"
@@ -4164,14 +4409,26 @@
     "status": "pending"
   },
   "ballistic.com": {
+    "checked": 2,
     "error": "RuntimeError: crt.name lookup failed for ballistic.com: HTTP Error 429: Too Many Requests",
-    "started": 1797001060,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017489,
+    "iis": 0,
+    "started": 1797017489,
+    "status": "done",
+    "subdomains": 2,
+    "updated": 1797017489
   },
   "ballistic.com.br": {
+    "checked": 7,
     "error": "RuntimeError: crt.name lookup failed for ballistic.com.br: HTTP Error 429: Too Many Requests",
-    "started": 1797001121,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017490,
+    "iis": 0,
+    "started": 1797017489,
+    "status": "done",
+    "subdomains": 7,
+    "updated": 1797017490
   },
   "baltimore.cbre": {
     "status": "pending"
@@ -4243,9 +4500,15 @@
     "status": "pending"
   },
   "bamsec.com": {
+    "checked": 38,
     "error": "RuntimeError: crt.name lookup failed for bamsec.com: HTTP Error 429: Too Many Requests",
-    "started": 1797001182,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017549,
+    "iis": 0,
+    "started": 1797017490,
+    "status": "done",
+    "subdomains": 38,
+    "updated": 1797017549
   },
   "bamstaging.cbre": {
     "status": "pending"
@@ -4302,9 +4565,15 @@
     "status": "pending"
   },
   "bancoplata.mx": {
+    "checked": 56,
     "error": "RuntimeError: crt.name lookup failed for bancoplata.mx: HTTP Error 429: Too Many Requests",
-    "started": 1797001244,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017551,
+    "iis": 0,
+    "started": 1797017549,
+    "status": "done",
+    "subdomains": 56,
+    "updated": 1797017551
   },
   "bandcamp.com": {
     "status": "pending"
@@ -4325,9 +4594,15 @@
     "status": "pending"
   },
   "bankaletihad.com": {
+    "checked": 106,
     "error": "RuntimeError: crt.name lookup failed for bankaletihad.com: HTTP Error 429: Too Many Requests",
-    "started": 1797001305,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017620,
+    "iis": 0,
+    "started": 1797017551,
+    "status": "done",
+    "subdomains": 106,
+    "updated": 1797017620
   },
   "bankcovenant.com": {
     "checked": 2,
@@ -4349,9 +4624,15 @@
     "status": "pending"
   },
   "bankera.com": {
+    "checked": 51,
     "error": "RuntimeError: crt.name lookup failed for bankera.com: HTTP Error 429: Too Many Requests",
-    "started": 1797001367,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017637,
+    "iis": 0,
+    "started": 1797017620,
+    "status": "done",
+    "subdomains": 51,
+    "updated": 1797017637
   },
   "bankful.com": {
     "status": "pending"
@@ -4360,9 +4641,15 @@
     "status": "pending"
   },
   "bankinglab.com": {
+    "checked": 6,
     "error": "RuntimeError: crt.name lookup failed for bankinglab.com: HTTP Error 429: Too Many Requests",
-    "started": 1797001428,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017638,
+    "iis": 0,
+    "started": 1797017637,
+    "status": "done",
+    "subdomains": 6,
+    "updated": 1797017638
   },
   "bankline.com": {
     "status": "pending"
@@ -4371,9 +4658,15 @@
     "status": "pending"
   },
   "baoliyun.com": {
+    "checked": 17,
     "error": "RuntimeError: crt.name lookup failed for baoliyun.com: HTTP Error 429: Too Many Requests",
-    "started": 1797001490,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017639,
+    "iis": 0,
+    "started": 1797017638,
+    "status": "done",
+    "subdomains": 17,
+    "updated": 1797017639
   },
   "baplc.com": {
     "status": "pending"
@@ -4403,30 +4696,54 @@
     "status": "pending"
   },
   "base.app": {
+    "checked": 17,
     "error": "RuntimeError: crt.name lookup failed for base.app: HTTP Error 429: Too Many Requests",
-    "started": 1797001551,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017642,
+    "iis": 0,
+    "started": 1797017639,
+    "status": "done",
+    "subdomains": 17,
+    "updated": 1797017642
   },
   "base.org": {
+    "checked": 144,
     "error": "RuntimeError: crt.name lookup failed for base.org: HTTP Error 429: Too Many Requests",
-    "started": 1797001612,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017648,
+    "iis": 0,
+    "started": 1797017642,
+    "status": "done",
+    "subdomains": 144,
+    "updated": 1797017648
   },
   "basecamp.app": {
     "status": "pending"
   },
   "basecamp.com": {
+    "checked": 220,
     "error": "RuntimeError: crt.name lookup failed for basecamp.com: HTTP Error 429: Too Many Requests",
-    "started": 1797001673,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017691,
+    "iis": 0,
+    "started": 1797017648,
+    "status": "done",
+    "subdomains": 220,
+    "updated": 1797017691
   },
   "basecamphq.com": {
     "status": "pending"
   },
   "basescan.org": {
+    "checked": 18,
     "error": "RuntimeError: crt.name lookup failed for basescan.org: HTTP Error 429: Too Many Requests",
-    "started": 1797001736,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017693,
+    "iis": 0,
+    "started": 1797017691,
+    "status": "done",
+    "subdomains": 18,
+    "updated": 1797017693
   },
   "baseutilisateurs-dev.cbre": {
     "status": "pending"
@@ -4474,9 +4791,15 @@
     "status": "pending"
   },
   "baywheels.com": {
+    "checked": 13,
     "error": "RuntimeError: crt.name lookup failed for baywheels.com: HTTP Error 429: Too Many Requests",
-    "started": 1797001797,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017694,
+    "iis": 0,
+    "started": 1797017693,
+    "status": "done",
+    "subdomains": 13,
+    "updated": 1797017694
   },
   "baz-be.cbre": {
     "status": "pending"
@@ -4518,24 +4841,48 @@
     "status": "pending"
   },
   "bbpos.com": {
+    "checked": 147,
     "error": "RuntimeError: crt.name lookup failed for bbpos.com: HTTP Error 429: Too Many Requests",
-    "started": 1797001858,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017765,
+    "iis": 0,
+    "started": 1797017694,
+    "status": "done",
+    "subdomains": 147,
+    "updated": 1797017765
   },
   "bbpos.com.cn": {
+    "checked": 16,
     "error": "RuntimeError: crt.name lookup failed for bbpos.com.cn: HTTP Error 429: Too Many Requests",
-    "started": 1797001920,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017765,
+    "iis": 0,
+    "started": 1797017765,
+    "status": "done",
+    "subdomains": 16,
+    "updated": 1797017765
   },
   "bbpos.com.hk": {
+    "checked": 6,
     "error": "RuntimeError: crt.name lookup failed for bbpos.com.hk: HTTP Error 429: Too Many Requests",
-    "started": 1797001986,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017766,
+    "iis": 0,
+    "started": 1797017765,
+    "status": "done",
+    "subdomains": 6,
+    "updated": 1797017766
   },
   "bbpress.org": {
+    "checked": 477,
     "error": "RuntimeError: crt.name lookup failed for bbpress.org: HTTP Error 429: Too Many Requests",
-    "started": 1797002047,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017770,
+    "iis": 0,
+    "started": 1797017766,
+    "status": "done",
+    "subdomains": 477,
+    "updated": 1797017770
   },
   "bcbits.com": {
     "status": "pending"
@@ -4547,9 +4894,15 @@
     "status": "pending"
   },
   "bcny.com": {
+    "checked": 4,
     "error": "RuntimeError: crt.name lookup failed for bcny.com: HTTP Error 429: Too Many Requests",
-    "started": 1797002114,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017803,
+    "iis": 0,
+    "started": 1797017770,
+    "status": "done",
+    "subdomains": 4,
+    "updated": 1797017803
   },
   "bcyearbook.com": {
     "status": "pending"
@@ -4582,9 +4935,15 @@
     "status": "pending"
   },
   "beachbound.com": {
+    "checked": 83,
     "error": "RuntimeError: crt.name lookup failed for beachbound.com: HTTP Error 429: Too Many Requests",
-    "started": 1797002176,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017844,
+    "iis": 0,
+    "started": 1797017803,
+    "status": "done",
+    "subdomains": 83,
+    "updated": 1797017844
   },
   "beacon.netflix": {
     "status": "pending"
@@ -4593,9 +4952,15 @@
     "status": "pending"
   },
   "beamitmobile.com": {
+    "checked": 1,
     "error": "RuntimeError: crt.name lookup failed for beamitmobile.com: HTTP Error 429: Too Many Requests",
-    "started": 1797002237,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017844,
+    "iis": 0,
+    "started": 1797017844,
+    "status": "done",
+    "subdomains": 1,
+    "updated": 1797017844
   },
   "bearflagrobotics.com": {
     "status": "pending"
@@ -4700,9 +5065,15 @@
     "status": "pending"
   },
   "beritaharian.sg": {
+    "checked": 56,
     "error": "RuntimeError: crt.name lookup failed for beritaharian.sg: HTTP Error 429: Too Many Requests",
-    "started": 1797002298,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017877,
+    "iis": 0,
+    "started": 1797017844,
+    "status": "done",
+    "subdomains": 56,
+    "updated": 1797017877
   },
   "bershka.cn": {
     "status": "pending"
@@ -4717,9 +5088,15 @@
     "status": "pending"
   },
   "bestfiends.com": {
+    "checked": 32,
     "error": "RuntimeError: crt.name lookup failed for bestfiends.com: HTTP Error 429: Too Many Requests",
-    "started": 1797002359,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797017917,
+    "iis": 0,
+    "started": 1797017877,
+    "status": "done",
+    "subdomains": 32,
+    "updated": 1797017917
   },
   "beta.property": {
     "status": "pending"
@@ -4731,32 +5108,61 @@
     "status": "pending"
   },
   "betfair.com": {
+    "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for betfair.com: HTTP Error 429: Too Many Requests",
-    "started": 1797002420,
-    "status": "error"
+    "findings": 0,
+    "iis": 0,
+    "started": 1797017917,
+    "status": "partial",
+    "subdomains": 1831,
+    "updated": 1797017970
   },
   "betfair.es": {
+    "checked": 417,
     "error": "RuntimeError: crt.name lookup failed for betfair.es: HTTP Error 429: Too Many Requests",
-    "started": 1797002482,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018019,
+    "iis": 0,
+    "started": 1797017970,
+    "status": "done",
+    "subdomains": 417,
+    "updated": 1797018019
   },
   "betfair.exchange": {
     "status": "pending"
   },
   "betfair.it": {
+    "checked": 228,
     "error": "RuntimeError: crt.name lookup failed for betfair.it: HTTP Error 429: Too Many Requests",
-    "started": 1797002543,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018057,
+    "iis": 0,
+    "started": 1797018019,
+    "status": "done",
+    "subdomains": 228,
+    "updated": 1797018057
   },
   "betfair.ro": {
+    "checked": 447,
     "error": "RuntimeError: crt.name lookup failed for betfair.ro: HTTP Error 429: Too Many Requests",
-    "started": 1797002605,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018094,
+    "iis": 0,
+    "started": 1797018057,
+    "status": "done",
+    "subdomains": 447,
+    "updated": 1797018094
   },
   "betfair.se": {
+    "checked": 106,
     "error": "RuntimeError: crt.name lookup failed for betfair.se: HTTP Error 429: Too Many Requests",
-    "started": 1797002666,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018127,
+    "iis": 0,
+    "started": 1797018094,
+    "status": "done",
+    "subdomains": 106,
+    "updated": 1797018127
   },
   "bethmannbank.de": {
     "status": "pending"
@@ -4771,14 +5177,26 @@
     "status": "pending"
   },
   "betsharedservices.io": {
+    "checked": 38,
     "error": "RuntimeError: crt.name lookup failed for betsharedservices.io: HTTP Error 429: Too Many Requests",
-    "started": 1797002727,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018167,
+    "iis": 0,
+    "started": 1797018127,
+    "status": "done",
+    "subdomains": 38,
+    "updated": 1797018167
   },
   "betstars.betstars": {
+    "checked": 1,
     "error": "RuntimeError: crt.name lookup failed for betstars.betstars: HTTP Error 429: Too Many Requests",
-    "started": 1797002788,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018171,
+    "iis": 0,
+    "started": 1797018167,
+    "status": "done",
+    "subdomains": 1,
+    "updated": 1797018171
   },
   "betteripprotectionthroughdeeperwebmining.biz": {
     "status": "pending"
@@ -4790,9 +5208,15 @@
     "status": "pending"
   },
   "betviewapi.com": {
+    "checked": 87,
     "error": "RuntimeError: crt.name lookup failed for betviewapi.com: HTTP Error 429: Too Many Requests",
-    "started": 1797002850,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018180,
+    "iis": 0,
+    "started": 1797018171,
+    "status": "done",
+    "subdomains": 87,
+    "updated": 1797018180
   },
   "beverlyhills.cbre": {
     "status": "pending"
@@ -4972,14 +5396,26 @@
     "status": "pending"
   },
   "bilt.com": {
+    "checked": 82,
     "error": "RuntimeError: crt.name lookup failed for bilt.com: HTTP Error 429: Too Many Requests",
-    "started": 1797002918,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018183,
+    "iis": 0,
+    "started": 1797018180,
+    "status": "done",
+    "subdomains": 82,
+    "updated": 1797018183
   },
   "biltrewards.com": {
+    "checked": 126,
     "error": "RuntimeError: crt.name lookup failed for biltrewards.com: HTTP Error 429: Too Many Requests",
-    "started": 1797002980,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018192,
+    "iis": 0,
+    "started": 1797018183,
+    "status": "done",
+    "subdomains": 126,
+    "updated": 1797018192
   },
   "bimserver.org": {
     "status": "pending"
@@ -5003,9 +5439,15 @@
     "status": "pending"
   },
   "bingoblitz.com": {
+    "checked": 27,
     "error": "RuntimeError: crt.name lookup failed for bingoblitz.com: HTTP Error 429: Too Many Requests",
-    "started": 1797003041,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018225,
+    "iis": 0,
+    "started": 1797018192,
+    "status": "done",
+    "subdomains": 27,
+    "updated": 1797018225
   },
   "bingx.com": {
     "status": "pending"
@@ -5065,29 +5507,59 @@
     "status": "pending"
   },
   "biolibre.ar": {
+    "checked": 11,
     "error": "RuntimeError: crt.name lookup failed for biolibre.ar: HTTP Error 429: Too Many Requests",
-    "started": 1797003102,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018227,
+    "iis": 0,
+    "started": 1797018225,
+    "status": "done",
+    "subdomains": 11,
+    "updated": 1797018227
   },
   "biolibre.cl": {
+    "checked": 17,
     "error": "RuntimeError: crt.name lookup failed for biolibre.cl: HTTP Error 429: Too Many Requests",
-    "started": 1797003164,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018229,
+    "iis": 0,
+    "started": 1797018227,
+    "status": "done",
+    "subdomains": 17,
+    "updated": 1797018229
   },
   "biolibre.co": {
+    "checked": 22,
     "error": "RuntimeError: crt.name lookup failed for biolibre.co: HTTP Error 429: Too Many Requests",
-    "started": 1797003225,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018230,
+    "iis": 0,
+    "started": 1797018229,
+    "status": "done",
+    "subdomains": 22,
+    "updated": 1797018230
   },
   "biolibre.mx": {
+    "checked": 5,
     "error": "RuntimeError: crt.name lookup failed for biolibre.mx: HTTP Error 429: Too Many Requests",
-    "started": 1797003287,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018230,
+    "iis": 0,
+    "started": 1797018230,
+    "status": "done",
+    "subdomains": 5,
+    "updated": 1797018230
   },
   "biolivre.com.br": {
+    "checked": 14,
     "error": "RuntimeError: crt.name lookup failed for biolivre.com.br: HTTP Error 429: Too Many Requests",
-    "started": 1797003348,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018233,
+    "iis": 0,
+    "started": 1797018230,
+    "status": "done",
+    "subdomains": 14,
+    "updated": 1797018233
   },
   "biologicalabstracts.org": {
     "status": "pending"
@@ -5129,9 +5601,15 @@
     "status": "pending"
   },
   "bionic.ai": {
+    "checked": 53,
     "error": "RuntimeError: crt.name lookup failed for bionic.ai: HTTP Error 429: Too Many Requests",
-    "started": 1797003409,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018242,
+    "iis": 0,
+    "started": 1797018233,
+    "status": "done",
+    "subdomains": 53,
+    "updated": 1797018242
   },
   "biosis-select.org": {
     "status": "pending"
@@ -5248,9 +5726,15 @@
     "status": "pending"
   },
   "bitmoji.com": {
+    "checked": 53,
     "error": "RuntimeError: crt.name lookup failed for bitmoji.com: HTTP Error 429: Too Many Requests",
-    "started": 1797003471,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018244,
+    "iis": 0,
+    "started": 1797018242,
+    "status": "done",
+    "subdomains": 53,
+    "updated": 1797018244
   },
   "bitoasis.net": {
     "status": "pending"
@@ -5265,9 +5749,15 @@
     "status": "pending"
   },
   "bitrise.io": {
+    "checked": 230,
     "error": "RuntimeError: crt.name lookup failed for bitrise.io: HTTP Error 429: Too Many Requests",
-    "started": 1797003532,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018442,
+    "iis": 0,
+    "started": 1797018244,
+    "status": "done",
+    "subdomains": 230,
+    "updated": 1797018442
   },
   "bitrue.com": {
     "status": "pending"
@@ -5279,14 +5769,26 @@
     "status": "pending"
   },
   "bitstamp.net": {
+    "checked": 71,
     "error": "RuntimeError: crt.name lookup failed for bitstamp.net: HTTP Error 429: Too Many Requests",
-    "started": 1797003593,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018572,
+    "iis": 0,
+    "started": 1797018442,
+    "status": "done",
+    "subdomains": 71,
+    "updated": 1797018572
   },
   "bitstrips.com": {
+    "checked": 71,
     "error": "RuntimeError: crt.name lookup failed for bitstrips.com: HTTP Error 429: Too Many Requests",
-    "started": 1797003654,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018604,
+    "iis": 0,
+    "started": 1797018572,
+    "status": "done",
+    "subdomains": 71,
+    "updated": 1797018604
   },
   "bitwarden.com": {
     "status": "pending"
@@ -5334,22 +5836,39 @@
     "status": "pending"
   },
   "blendlabs.com": {
+    "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for blendlabs.com: HTTP Error 429: Too Many Requests",
-    "started": 1797003715,
-    "status": "error"
+    "findings": 0,
+    "iis": 0,
+    "started": 1797018604,
+    "status": "partial",
+    "subdomains": 2385,
+    "updated": 1797018704
   },
   "blincyto.fr": {
     "status": "pending"
   },
   "blinkforhome.com": {
+    "checked": 34,
     "error": "RuntimeError: crt.name lookup failed for blinkforhome.com: HTTP Error 429: Too Many Requests",
-    "started": 1797003777,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018705,
+    "iis": 0,
+    "started": 1797018704,
+    "status": "done",
+    "subdomains": 34,
+    "updated": 1797018705
   },
   "blinkit.com": {
+    "checked": 63,
     "error": "RuntimeError: crt.name lookup failed for blinkit.com: HTTP Error 429: Too Many Requests",
-    "started": 1797003840,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018770,
+    "iis": 0,
+    "started": 1797018705,
+    "status": "done",
+    "subdomains": 63,
+    "updated": 1797018770
   },
   "blinkit.support": {
     "status": "pending"
@@ -5370,9 +5889,15 @@
     "status": "pending"
   },
   "blocket.se": {
+    "checked": 448,
     "error": "RuntimeError: crt.name lookup failed for blocket.se: HTTP Error 429: Too Many Requests",
-    "started": 1797003902,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018820,
+    "iis": 0,
+    "started": 1797018770,
+    "status": "done",
+    "subdomains": 448,
+    "updated": 1797018820
   },
   "blockspring.com": {
     "status": "pending"
@@ -5390,9 +5915,15 @@
     "status": "pending"
   },
   "blox.link": {
+    "checked": 34,
     "error": "RuntimeError: crt.name lookup failed for blox.link: HTTP Error 429: Too Many Requests",
-    "started": 1797003963,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018853,
+    "iis": 0,
+    "started": 1797018820,
+    "status": "done",
+    "subdomains": 34,
+    "updated": 1797018853
   },
   "bls-api-prod.cbre": {
     "status": "pending"
@@ -5452,14 +5983,26 @@
     "status": "pending"
   },
   "blueskyapi.com": {
+    "checked": 22,
     "error": "RuntimeError: crt.name lookup failed for blueskyapi.com: HTTP Error 429: Too Many Requests",
-    "started": 1797004024,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018855,
+    "iis": 0,
+    "started": 1797018853,
+    "status": "done",
+    "subdomains": 22,
+    "updated": 1797018855
   },
   "blueskytours.com": {
+    "checked": 37,
     "error": "RuntimeError: crt.name lookup failed for blueskytours.com: HTTP Error 429: Too Many Requests",
-    "started": 1797004085,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018887,
+    "iis": 0,
+    "started": 1797018855,
+    "status": "done",
+    "subdomains": 37,
+    "updated": 1797018887
   },
   "bluesnap.com": {
     "status": "pending"
@@ -5507,9 +6050,15 @@
     "status": "pending"
   },
   "boardkingsgame.com": {
+    "checked": 29,
     "error": "RuntimeError: crt.name lookup failed for boardkingsgame.com: HTTP Error 429: Too Many Requests",
-    "started": 1797004147,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018927,
+    "iis": 0,
+    "started": 1797018887,
+    "status": "done",
+    "subdomains": 29,
+    "updated": 1797018927
   },
   "boardmonitor.com": {
     "status": "pending"
@@ -5545,9 +6094,15 @@
     "status": "pending"
   },
   "bolsasymercados.es": {
+    "checked": 71,
     "error": "RuntimeError: crt.name lookup failed for bolsasymercados.es: HTTP Error 429: Too Many Requests",
-    "started": 1797004208,
-    "status": "error"
+    "findings": 1,
+    "finished": 1797018962,
+    "iis": 1,
+    "started": 1797018927,
+    "status": "done",
+    "subdomains": 71,
+    "updated": 1797018962
   },
   "bombardier-alstom.fr": {
     "status": "pending"
@@ -5568,31 +6123,48 @@
     "status": "pending"
   },
   "bookabach.co.nz": {
+    "checked": 40,
     "error": "RuntimeError: crt.name lookup failed for bookabach.co.nz: HTTP Error 429: Too Many Requests",
-    "started": 1797004269,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018995,
+    "iis": 0,
+    "started": 1797018962,
+    "status": "done",
+    "subdomains": 40,
+    "updated": 1797018995
   },
   "bookbuyerinsight.com": {
     "status": "pending"
   },
   "bookcameo.com": {
+    "checked": 14,
     "error": "RuntimeError: crt.name lookup failed for bookcameo.com: HTTP Error 429: Too Many Requests",
-    "started": 1797004331,
-    "status": "error"
+    "findings": 0,
+    "finished": 1797018997,
+    "iis": 0,
+    "started": 1797018995,
+    "status": "done",
+    "subdomains": 14,
+    "updated": 1797018997
   },
   "booking.com": {
+    "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for booking.com: HTTP Error 429: Too Many Requests",
-    "started": 1797004392,
-    "status": "error"
+    "findings": 0,
+    "iis": 0,
+    "started": 1797018997,
+    "status": "partial",
+    "subdomains": 2226,
+    "updated": 1797019045
   },
   "bookingholdings-coe.com": {
     "error": "RuntimeError: crt.name lookup failed for bookingholdings-coe.com: HTTP Error 429: Too Many Requests",
-    "started": 1797004453,
+    "started": 1797019045,
     "status": "error"
   },
   "bookingholdings.com": {
     "error": "RuntimeError: crt.name lookup failed for bookingholdings.com: HTTP Error 429: Too Many Requests",
-    "started": 1797004514,
+    "started": 1797019138,
     "status": "error"
   },
   "bookmarriott.com": {
@@ -5612,7 +6184,7 @@
   },
   "booktandl.com": {
     "error": "RuntimeError: crt.name lookup failed for booktandl.com: HTTP Error 429: Too Many Requests",
-    "started": 1797004576,
+    "started": 1797019199,
     "status": "error"
   },
   "boomerangfrominstagram.fr": {
@@ -5626,7 +6198,7 @@
   },
   "booth.pm": {
     "error": "RuntimeError: crt.name lookup failed for booth.pm: HTTP Error 429: Too Many Requests",
-    "started": 1797004637,
+    "started": 1797019260,
     "status": "error"
   },
   "boots.com": {
@@ -5637,12 +6209,12 @@
   },
   "boozt.com": {
     "error": "RuntimeError: crt.name lookup failed for boozt.com: HTTP Error 429: Too Many Requests",
-    "started": 1797004698,
+    "started": 1797019321,
     "status": "error"
   },
   "booztlet.com": {
     "error": "RuntimeError: crt.name lookup failed for booztlet.com: HTTP Error 429: Too Many Requests",
-    "started": 1797004763,
+    "started": 1797019382,
     "status": "error"
   },
   "bordeaux-pp.cbre": {
@@ -5659,7 +6231,7 @@
   },
   "boredapeyachtclub.com": {
     "error": "RuntimeError: crt.name lookup failed for boredapeyachtclub.com: HTTP Error 429: Too Many Requests",
-    "started": 1797004824,
+    "started": 1797019443,
     "status": "error"
   },
   "borrowerportal.dev": {
@@ -5802,12 +6374,12 @@
   },
   "box.com": {
     "error": "RuntimeError: crt.name lookup failed for box.com: HTTP Error 429: Too Many Requests",
-    "started": 1797004885,
+    "started": 1797019504,
     "status": "error"
   },
   "boxcloud.com": {
     "error": "RuntimeError: crt.name lookup failed for boxcloud.com: HTTP Error 429: Too Many Requests",
-    "started": 1797004947,
+    "started": 1797019565,
     "status": "error"
   },
   "boxug.com": {
@@ -5851,7 +6423,7 @@
   },
   "braintree-api.com": {
     "error": "RuntimeError: crt.name lookup failed for braintree-api.com: HTTP Error 429: Too Many Requests",
-    "started": 1797005009,
+    "started": 1797019627,
     "status": "error"
   },
   "braintree.com": {
@@ -5859,17 +6431,17 @@
   },
   "braintree.tools": {
     "error": "RuntimeError: crt.name lookup failed for braintree.tools: HTTP Error 429: Too Many Requests",
-    "started": 1797005070,
+    "started": 1797019688,
     "status": "error"
   },
   "braintreegateway.com": {
     "error": "RuntimeError: crt.name lookup failed for braintreegateway.com: HTTP Error 429: Too Many Requests",
-    "started": 1797005132,
+    "started": 1797019749,
     "status": "error"
   },
   "braintreepayments.com": {
     "error": "RuntimeError: crt.name lookup failed for braintreepayments.com: HTTP Error 429: Too Many Requests",
-    "started": 1797005193,
+    "started": 1797019810,
     "status": "error"
   },
   "branch.io": {
@@ -5901,7 +6473,7 @@
   },
   "braze-dev.com": {
     "error": "RuntimeError: crt.name lookup failed for braze-dev.com: HTTP Error 429: Too Many Requests",
-    "started": 1797005254,
+    "started": 1797019871,
     "status": "error"
   },
   "brazilpecongress.com": {
@@ -5939,7 +6511,7 @@
   },
   "bridge.xyz": {
     "error": "RuntimeError: crt.name lookup failed for bridge.xyz: HTTP Error 429: Too Many Requests",
-    "started": 1797005317,
+    "started": 1797019932,
     "status": "error"
   },
   "briefe.io": {
@@ -6019,7 +6591,7 @@
   },
   "browserstack.com": {
     "error": "RuntimeError: crt.name lookup failed for browserstack.com: HTTP Error 429: Too Many Requests",
-    "started": 1797005379,
+    "started": 1797019993,
     "status": "error"
   },
   "brumikobjavitel.sk": {
@@ -6045,7 +6617,7 @@
   },
   "buckingfuggy.com": {
     "error": "RuntimeError: crt.name lookup failed for buckingfuggy.com: HTTP Error 429: Too Many Requests",
-    "started": 1797005440,
+    "started": 1797020070,
     "status": "error"
   },
   "bucksense.com": {
@@ -6056,12 +6628,12 @@
   },
   "buddypress.org": {
     "error": "RuntimeError: crt.name lookup failed for buddypress.org: HTTP Error 429: Too Many Requests",
-    "started": 1797005501,
+    "started": 1797020134,
     "status": "error"
   },
   "buddyprofits.com": {
     "error": "RuntimeError: crt.name lookup failed for buddyprofits.com: HTTP Error 429: Too Many Requests",
-    "started": 1797005563,
+    "started": 1797020195,
     "status": "error"
   },
   "budget-impact-models.co": {
@@ -6072,7 +6644,7 @@
   },
   "budgetair.com": {
     "error": "RuntimeError: crt.name lookup failed for budgetair.com: HTTP Error 429: Too Many Requests",
-    "started": 1797005624,
+    "started": 1797020256,
     "status": "error"
   },
   "budgetimpactmodels.co": {
@@ -6080,12 +6652,12 @@
   },
   "buffalo-ggn.net": {
     "error": "RuntimeError: crt.name lookup failed for buffalo-ggn.net: HTTP Error 429: Too Many Requests",
-    "started": 1797005694,
+    "started": 1797020316,
     "status": "error"
   },
   "buffalo_studios.newflashbingo": {
     "error": "RuntimeError: crt.name lookup failed for buffalo_studios.newflashbingo: HTTP Error 429: Too Many Requests",
-    "started": 1797005756,
+    "started": 1797020378,
     "status": "error"
   },
   "bug-bounty.com": {
@@ -6162,7 +6734,7 @@
   },
   "buildium.com": {
     "error": "RuntimeError: crt.name lookup failed for buildium.com: HTTP Error 429: Too Many Requests",
-    "started": 1797005817,
+    "started": 1797020438,
     "status": "error"
   },
   "buildkite.com": {
@@ -6185,7 +6757,7 @@
   },
   "bumba.global": {
     "error": "RuntimeError: crt.name lookup failed for bumba.global: HTTP Error 429: Too Many Requests",
-    "started": 1797005878,
+    "started": 1797020499,
     "status": "error"
   },
   "bumble.app": {
@@ -6193,7 +6765,7 @@
   },
   "bumble.com": {
     "error": "RuntimeError: crt.name lookup failed for bumble.com: HTTP Error 429: Too Many Requests",
-    "started": 1797005940,
+    "started": 1797020560,
     "status": "error"
   },
   "bumblebff.app": {
@@ -6219,7 +6791,7 @@
   },
   "buschgardens.com": {
     "error": "RuntimeError: crt.name lookup failed for buschgardens.com: HTTP Error 429: Too Many Requests",
-    "started": 1797006001,
+    "started": 1797020622,
     "status": "error"
   },
   "business.booking": {
@@ -6227,7 +6799,7 @@
   },
   "business.shopping": {
     "error": "RuntimeError: crt.name lookup failed for business.shopping: HTTP Error 429: Too Many Requests",
-    "started": 1797006062,
+    "started": 1797020683,
     "status": "error"
   },
   "businessanalytics2.cbre": {
@@ -6241,7 +6813,7 @@
   },
   "businesstimes.com.sg": {
     "error": "RuntimeError: crt.name lookup failed for businesstimes.com.sg: HTTP Error 429: Too Many Requests",
-    "started": 1797006123,
+    "started": 1797020744,
     "status": "error"
   },
   "businessusa.gov": {
@@ -6264,17 +6836,17 @@
   },
   "buzzfeed.com": {
     "error": "RuntimeError: crt.name lookup failed for buzzfeed.com: HTTP Error 429: Too Many Requests",
-    "started": 1797006185,
+    "started": 1797020805,
     "status": "error"
   },
   "buzzfeednews.com": {
     "error": "RuntimeError: crt.name lookup failed for buzzfeednews.com: HTTP Error 429: Too Many Requests",
-    "started": 1797006246,
+    "started": 1797020866,
     "status": "error"
   },
   "bvgonline.ch": {
     "error": "RuntimeError: crt.name lookup failed for bvgonline.ch: HTTP Error 429: Too Many Requests",
-    "started": 1797006307,
+    "started": 1797020954,
     "status": "error"
   },
   "bvsnet.com": {
@@ -6285,7 +6857,7 @@
   },
   "byairbnb.com": {
     "error": "RuntimeError: crt.name lookup failed for byairbnb.com: HTTP Error 429: Too Many Requests",
-    "started": 1797006369,
+    "started": 1797021015,
     "status": "error"
   },
   "bybit.app": {
@@ -6293,17 +6865,17 @@
   },
   "bybit.com": {
     "error": "RuntimeError: crt.name lookup failed for bybit.com: HTTP Error 429: Too Many Requests",
-    "started": 1797006430,
+    "started": 1797021076,
     "status": "error"
   },
   "bybit.eu": {
     "error": "RuntimeError: crt.name lookup failed for bybit.eu: HTTP Error 429: Too Many Requests",
-    "started": 1797006493,
+    "started": 1797021137,
     "status": "error"
   },
   "bybit.tr": {
     "error": "RuntimeError: crt.name lookup failed for bybit.tr: HTTP Error 429: Too Many Requests",
-    "started": 1797006554,
+    "started": 1797021198,
     "status": "error"
   },
   "bybitglobal.com": {
@@ -6311,12 +6883,12 @@
   },
   "bykea.com": {
     "error": "RuntimeError: crt.name lookup failed for bykea.com: HTTP Error 429: Too Many Requests",
-    "started": 1797006615,
+    "started": 1797021259,
     "status": "error"
   },
   "bykea.net": {
     "error": "RuntimeError: crt.name lookup failed for bykea.net: HTTP Error 429: Too Many Requests",
-    "started": 1797006676,
+    "started": 1797021320,
     "status": "error"
   },
   "bykea.pk": {
@@ -6327,12 +6899,12 @@
   },
   "byreal.io": {
     "error": "RuntimeError: crt.name lookup failed for byreal.io: HTTP Error 429: Too Many Requests",
-    "started": 1797006738,
+    "started": 1797021382,
     "status": "error"
   },
   "byspotify.com": {
     "error": "RuntimeError: crt.name lookup failed for byspotify.com: HTTP Error 429: Too Many Requests",
-    "started": 1797006800,
+    "started": 1797021443,
     "status": "error"
   },
   "byte-stack.net": {
@@ -6340,12 +6912,12 @@
   },
   "byteintlapi.com": {
     "error": "RuntimeError: crt.name lookup failed for byteintlapi.com: HTTP Error 429: Too Many Requests",
-    "started": 1797006861,
+    "started": 1797021504,
     "status": "error"
   },
   "byteoversea.com": {
     "error": "RuntimeError: crt.name lookup failed for byteoversea.com: HTTP Error 429: Too Many Requests",
-    "started": 1797006923,
+    "started": 1797021565,
     "status": "error"
   },
   "byteplus.com": {
@@ -6419,7 +6991,7 @@
   },
   "ca.koho": {
     "error": "RuntimeError: crt.name lookup failed for ca.koho: HTTP Error 429: Too Many Requests",
-    "started": 1797006984,
+    "started": 1797021626,
     "status": "error"
   },
   "cablex.ch": {
@@ -6517,7 +7089,7 @@
   },
   "caesarsgames.com": {
     "error": "RuntimeError: crt.name lookup failed for caesarsgames.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007045,
+    "started": 1797021687,
     "status": "error"
   },
   "cainiao.com": {
@@ -6555,7 +7127,7 @@
   },
   "callsign.com": {
     "error": "RuntimeError: crt.name lookup failed for callsign.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007106,
+    "started": 1797021748,
     "status": "error"
   },
   "callstats.io": {
@@ -6590,7 +7162,7 @@
   },
   "cameo.com": {
     "error": "RuntimeError: crt.name lookup failed for cameo.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007168,
+    "started": 1797021809,
     "status": "error"
   },
   "campaign.cbre": {
@@ -6628,7 +7200,7 @@
   },
   "canalyst.com": {
     "error": "RuntimeError: crt.name lookup failed for canalyst.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007228,
+    "started": 1797021870,
     "status": "error"
   },
   "canaryhas.com": {
@@ -6669,12 +7241,12 @@
   },
   "capcut.com": {
     "error": "RuntimeError: crt.name lookup failed for capcut.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007290,
+    "started": 1797021931,
     "status": "error"
   },
   "capcutapi.com": {
     "error": "RuntimeError: crt.name lookup failed for capcutapi.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007351,
+    "started": 1797021992,
     "status": "error"
   },
   "capital-center.com": {
@@ -6694,7 +7266,7 @@
   },
   "capitalone.ca": {
     "error": "RuntimeError: crt.name lookup failed for capitalone.ca: HTTP Error 429: Too Many Requests",
-    "started": 1797007412,
+    "started": 1797022054,
     "status": "error"
   },
   "capitalone.co": {
@@ -6702,7 +7274,7 @@
   },
   "capitalone.com": {
     "error": "RuntimeError: crt.name lookup failed for capitalone.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007475,
+    "started": 1797022115,
     "status": "error"
   },
   "capitalone.uk": {
@@ -6713,12 +7285,12 @@
   },
   "capitalonegslbex.com": {
     "error": "RuntimeError: crt.name lookup failed for capitalonegslbex.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007536,
+    "started": 1797022175,
     "status": "error"
   },
   "capitaloneshopping.com": {
     "error": "RuntimeError: crt.name lookup failed for capitaloneshopping.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007597,
+    "started": 1797022236,
     "status": "error"
   },
   "capitalprofile.co": {
@@ -6759,12 +7331,12 @@
   },
   "captivateiq.com": {
     "error": "RuntimeError: crt.name lookup failed for captivateiq.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007658,
+    "started": 1797022297,
     "status": "error"
   },
   "capturingreality.com": {
     "error": "RuntimeError: crt.name lookup failed for capturingreality.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007720,
+    "started": 1797022358,
     "status": "error"
   },
   "capturis.com": {
@@ -6811,17 +7383,17 @@
   },
   "carnival.com": {
     "error": "RuntimeError: crt.name lookup failed for carnival.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007781,
+    "started": 1797022419,
     "status": "error"
   },
   "carnival.com.au": {
     "error": "RuntimeError: crt.name lookup failed for carnival.com.au: HTTP Error 429: Too Many Requests",
-    "started": 1797007842,
+    "started": 1797022480,
     "status": "error"
   },
   "carnivalcorp.com": {
     "error": "RuntimeError: crt.name lookup failed for carnivalcorp.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007903,
+    "started": 1797022542,
     "status": "error"
   },
   "carousell.com": {
@@ -6829,7 +7401,7 @@
   },
   "carrentals.com": {
     "error": "RuntimeError: crt.name lookup failed for carrentals.com: HTTP Error 429: Too Many Requests",
-    "started": 1797007965,
+    "started": 1797022603,
     "status": "error"
   },
   "cars.booking": {
@@ -6897,7 +7469,7 @@
   },
   "cb.dev": {
     "error": "RuntimeError: crt.name lookup failed for cb.dev: HTTP Error 429: Too Many Requests",
-    "started": 1797008026,
+    "started": 1797022664,
     "status": "error"
   },
   "cbca.gov": {
@@ -6938,7 +7510,7 @@
   },
   "cbhq.net": {
     "error": "RuntimeError: crt.name lookup failed for cbhq.net: HTTP Error 429: Too Many Requests",
-    "started": 1797008087,
+    "started": 1797022725,
     "status": "error"
   },
   "cbib.biz": {
@@ -7813,7 +8385,7 @@
   },
   "certos.com": {
     "error": "RuntimeError: crt.name lookup failed for certos.com: HTTP Error 429: Too Many Requests",
-    "started": 1797008148,
+    "started": 1797022788,
     "status": "error"
   },
   "certs-test-ssl-basic.com": {
@@ -8007,17 +8579,17 @@
   },
   "chatdate.app": {
     "error": "RuntimeError: crt.name lookup failed for chatdate.app: HTTP Error 429: Too Many Requests",
-    "started": 1797008209,
+    "started": 1797022849,
     "status": "error"
   },
   "chatspot.ai": {
     "error": "RuntimeError: crt.name lookup failed for chatspot.ai: HTTP Error 429: Too Many Requests",
-    "started": 1797008271,
+    "started": 1797022910,
     "status": "error"
   },
   "chaturbate.com": {
     "error": "RuntimeError: crt.name lookup failed for chaturbate.com: HTTP Error 429: Too Many Requests",
-    "started": 1797008332,
+    "started": 1797022971,
     "status": "error"
   },
   "chauffeur-uber.fr": {
@@ -8025,7 +8597,7 @@
   },
   "cheapcaribbean.com": {
     "error": "RuntimeError: crt.name lookup failed for cheapcaribbean.com: HTTP Error 429: Too Many Requests",
-    "started": 1797008393,
+    "started": 1797023033,
     "status": "error"
   },
   "cheapflights.co": {
@@ -8033,22 +8605,22 @@
   },
   "cheapflights.com": {
     "error": "RuntimeError: crt.name lookup failed for cheapflights.com: HTTP Error 429: Too Many Requests",
-    "started": 1797008454,
+    "started": 1797023093,
     "status": "error"
   },
   "cheaptickets.com": {
     "error": "RuntimeError: crt.name lookup failed for cheaptickets.com: HTTP Error 429: Too Many Requests",
-    "started": 1797008515,
+    "started": 1797023154,
     "status": "error"
   },
   "cheaptickets.nl": {
     "error": "RuntimeError: crt.name lookup failed for cheaptickets.nl: HTTP Error 429: Too Many Requests",
-    "started": 1797008576,
+    "started": 1797023215,
     "status": "error"
   },
   "checkfelix.com": {
     "error": "RuntimeError: crt.name lookup failed for checkfelix.com: HTTP Error 429: Too Many Requests",
-    "started": 1797008637,
+    "started": 1797023276,
     "status": "error"
   },
   "checkhq.com": {
@@ -8101,7 +8673,7 @@
   },
   "chiatest.net": {
     "error": "RuntimeError: crt.name lookup failed for chiatest.net: HTTP Error 429: Too Many Requests",
-    "started": 1797008699,
+    "started": 1797023337,
     "status": "error"
   },
   "chicago.cbre": {
@@ -8163,7 +8735,7 @@
   },
   "chrono24.com": {
     "error": "RuntimeError: crt.name lookup failed for chrono24.com: HTTP Error 429: Too Many Requests",
-    "started": 1797008760,
+    "started": 1797023398,
     "status": "error"
   },
   "chronobank.io": {
@@ -8225,12 +8797,12 @@
   },
   "circle.com": {
     "error": "RuntimeError: crt.name lookup failed for circle.com: HTTP Error 429: Too Many Requests",
-    "started": 1797008822,
+    "started": 1797023459,
     "status": "error"
   },
   "circolocorecords.com": {
     "error": "RuntimeError: crt.name lookup failed for circolocorecords.com: HTTP Error 429: Too Many Requests",
-    "started": 1797008884,
+    "started": 1797023520,
     "status": "error"
   },
   "cirrus.abb": {
@@ -8247,7 +8819,7 @@
   },
   "cirtuo.com": {
     "error": "RuntimeError: crt.name lookup failed for cirtuo.com: HTTP Error 429: Too Many Requests",
-    "started": 1797008945,
+    "started": 1797023581,
     "status": "error"
   },
   "cisa.com": {
@@ -8366,7 +8938,7 @@
   },
   "citrixworkspacesapi.net": {
     "error": "RuntimeError: crt.name lookup failed for citrixworkspacesapi.net: HTTP Error 429: Too Many Requests",
-    "started": 1797009006,
+    "started": 1797023644,
     "status": "error"
   },
   "citushealth.ca": {
@@ -8389,7 +8961,7 @@
   },
   "citymapper.com": {
     "error": "RuntimeError: crt.name lookup failed for citymapper.com: HTTP Error 429: Too Many Requests",
-    "started": 1797009068,
+    "started": 1797023732,
     "status": "error"
   },
   "citymesh-connect.be": {
@@ -9309,7 +9881,7 @@
   },
   "claromoto.ch": {
     "error": "RuntimeError: crt.name lookup failed for claromoto.ch: HTTP Error 429: Too Many Requests",
-    "started": 1797009129,
+    "started": 1797023793,
     "status": "error"
   },
   "clarovate.com": {
@@ -9338,7 +9910,7 @@
   },
   "claude.ai": {
     "error": "RuntimeError: crt.name lookup failed for claude.ai: HTTP Error 429: Too Many Requests",
-    "started": 1797009191,
+    "started": 1797023854,
     "status": "error"
   },
   "clavirate.com": {
@@ -9349,7 +9921,7 @@
   },
   "clay.earth": {
     "error": "RuntimeError: crt.name lookup failed for clay.earth: HTTP Error 429: Too Many Requests",
-    "started": 1797009253,
+    "started": 1797023915,
     "status": "error"
   },
   "cleanergy.com": {
@@ -9360,7 +9932,7 @@
   },
   "cleanmymac.com": {
     "error": "RuntimeError: crt.name lookup failed for cleanmymac.com: HTTP Error 429: Too Many Requests",
-    "started": 1797009334,
+    "started": 1797023976,
     "status": "error"
   },
   "clearavate.com": {
@@ -9377,7 +9949,7 @@
   },
   "clearme.com": {
     "error": "RuntimeError: crt.name lookup failed for clearme.com: HTTP Error 429: Too Many Requests",
-    "started": 1797009395,
+    "started": 1797024037,
     "status": "error"
   },
   "clearpay.co": {
@@ -9406,7 +9978,7 @@
   },
   "click4riches.com": {
     "error": "RuntimeError: crt.name lookup failed for click4riches.com: HTTP Error 429: Too Many Requests",
-    "started": 1797009457,
+    "started": 1797024098,
     "status": "error"
   },
   "clickhou.se": {
@@ -9468,7 +10040,7 @@
   },
   "clinbase.com": {
     "error": "RuntimeError: crt.name lookup failed for clinbase.com: HTTP Error 429: Too Many Requests",
-    "started": 1797009518,
+    "started": 1797024159,
     "status": "error"
   },
   "clinical.study": {
@@ -9497,7 +10069,7 @@
   },
   "cloud.com": {
     "error": "RuntimeError: crt.name lookup failed for cloud.com: HTTP Error 429: Too Many Requests",
-    "started": 1797009579,
+    "started": 1797024220,
     "status": "error"
   },
   "cloud.gov": {
@@ -9526,12 +10098,12 @@
   },
   "cloudflare.com": {
     "error": "RuntimeError: crt.name lookup failed for cloudflare.com: HTTP Error 429: Too Many Requests",
-    "started": 1797009640,
+    "started": 1797024281,
     "status": "error"
   },
   "cloudflarepartners.com": {
     "error": "RuntimeError: crt.name lookup failed for cloudflarepartners.com: HTTP Error 429: Too Many Requests",
-    "started": 1797009701,
+    "started": 1797024342,
     "status": "error"
   },
   "cloudflarewarp.com": {
@@ -9539,7 +10111,7 @@
   },
   "cloudflareworkers.com": {
     "error": "RuntimeError: crt.name lookup failed for cloudflareworkers.com: HTTP Error 429: Too Many Requests",
-    "started": 1797009763,
+    "started": 1797024403,
     "status": "error"
   },
   "cloudfront.net": {
@@ -9547,7 +10119,7 @@
   },
   "cloudimperiumgames.com": {
     "error": "RuntimeError: crt.name lookup failed for cloudimperiumgames.com: HTTP Error 429: Too Many Requests",
-    "started": 1797009824,
+    "started": 1797024464,
     "status": "error"
   },
   "cloudops-atlantis.cbre": {
@@ -9600,7 +10172,7 @@
   },
   "clubsextury21.com": {
     "error": "RuntimeError: crt.name lookup failed for clubsextury21.com: HTTP Error 429: Too Many Requests",
-    "started": 1797009886,
+    "started": 1797024527,
     "status": "error"
   },
   "clv-uc.com": {
@@ -9721,17 +10293,17 @@
   },
   "coda.io": {
     "error": "RuntimeError: crt.name lookup failed for coda.io: HTTP Error 429: Too Many Requests",
-    "started": 1797009947,
+    "started": 1797024588,
     "status": "error"
   },
   "codacontent.io": {
     "error": "RuntimeError: crt.name lookup failed for codacontent.io: HTTP Error 429: Too Many Requests",
-    "started": 1797010009,
+    "started": 1797024649,
     "status": "error"
   },
   "codahosted.io": {
     "error": "RuntimeError: crt.name lookup failed for codahosted.io: HTTP Error 429: Too Many Requests",
-    "started": 1797010070,
+    "started": 1797024709,
     "status": "error"
   },
   "code.flickr": {
@@ -9799,7 +10371,7 @@
   },
   "coinbase-corp.com": {
     "error": "RuntimeError: crt.name lookup failed for coinbase-corp.com: HTTP Error 429: Too Many Requests",
-    "started": 1797010131,
+    "started": 1797024770,
     "status": "error"
   },
   "coinbase.android": {
@@ -9807,7 +10379,7 @@
   },
   "coinbase.com": {
     "error": "RuntimeError: crt.name lookup failed for coinbase.com: HTTP Error 429: Too Many Requests",
-    "started": 1797010193,
+    "started": 1797024831,
     "status": "error"
   },
   "coinbase.pm": {
@@ -9869,7 +10441,7 @@
   },
   "coinspot.com.au": {
     "error": "RuntimeError: crt.name lookup failed for coinspot.com.au: HTTP Error 429: Too Many Requests",
-    "started": 1797010254,
+    "started": 1797024892,
     "status": "error"
   },
   "coldrivertax.com": {
@@ -9910,7 +10482,7 @@
   },
   "coloros.com": {
     "error": "RuntimeError: crt.name lookup failed for coloros.com: HTTP Error 429: Too Many Requests",
-    "started": 1797010316,
+    "started": 1797024954,
     "status": "error"
   },
   "columbia.cbre": {
@@ -10140,7 +10712,7 @@
   },
   "compass.com": {
     "error": "RuntimeError: crt.name lookup failed for compass.com: HTTP Error 429: Too Many Requests",
-    "started": 1797010377,
+    "started": 1797025015,
     "status": "error"
   },
   "comperemedia.com": {
@@ -10376,7 +10948,7 @@
   },
   "connect-visit.com": {
     "error": "RuntimeError: crt.name lookup failed for connect-visit.com: HTTP Error 429: Too Many Requests",
-    "started": 1797010438,
+    "started": 1797025076,
     "status": "error"
   },
   "connect.gov": {
@@ -10591,7 +11163,7 @@
   },
   "coralogix.com": {
     "error": "RuntimeError: crt.name lookup failed for coralogix.com: HTTP Error 429: Too Many Requests",
-    "started": 1797010499,
+    "started": 1797025137,
     "status": "error"
   },
   "corcoran.com": {
@@ -10872,7 +11444,7 @@
   },
   "costacrociere.it": {
     "error": "RuntimeError: crt.name lookup failed for costacrociere.it: HTTP Error 429: Too Many Requests",
-    "started": 1797010561,
+    "started": 1797025198,
     "status": "error"
   },
   "costargw-dev.cbre": {
@@ -10937,12 +11509,12 @@
   },
   "cougarlife.com": {
     "error": "RuntimeError: crt.name lookup failed for cougarlife.com: HTTP Error 429: Too Many Requests",
-    "started": 1797010622,
+    "started": 1797025259,
     "status": "error"
   },
   "counter-strike.net": {
     "error": "RuntimeError: crt.name lookup failed for counter-strike.net: HTTP Error 429: Too Many Requests",
-    "started": 1797010683,
+    "started": 1797025320,
     "status": "error"
   },
   "countrytravelreports.biz": {
@@ -10959,37 +11531,37 @@
   },
   "coupa.com": {
     "error": "RuntimeError: crt.name lookup failed for coupa.com: HTTP Error 429: Too Many Requests",
-    "started": 1797010745,
+    "started": 1797025381,
     "status": "error"
   },
   "coupadev.com": {
     "error": "RuntimeError: crt.name lookup failed for coupadev.com: HTTP Error 429: Too Many Requests",
-    "started": 1797010806,
+    "started": 1797025442,
     "status": "error"
   },
   "coupahost.com": {
     "error": "RuntimeError: crt.name lookup failed for coupahost.com: HTTP Error 429: Too Many Requests",
-    "started": 1797010867,
+    "started": 1797025507,
     "status": "error"
   },
   "coupainvoicesmash.com": {
     "error": "RuntimeError: crt.name lookup failed for coupainvoicesmash.com: HTTP Error 429: Too Many Requests",
-    "started": 1797010929,
+    "started": 1797025568,
     "status": "error"
   },
   "coupang.com": {
     "error": "RuntimeError: crt.name lookup failed for coupang.com: HTTP Error 429: Too Many Requests",
-    "started": 1797010991,
+    "started": 1797025629,
     "status": "error"
   },
   "coupangcorp.com": {
     "error": "RuntimeError: crt.name lookup failed for coupangcorp.com: HTTP Error 429: Too Many Requests",
-    "started": 1797011052,
+    "started": 1797025690,
     "status": "error"
   },
   "coupangls.com": {
     "error": "RuntimeError: crt.name lookup failed for coupangls.com: HTTP Error 429: Too Many Requests",
-    "started": 1797011113,
+    "started": 1797025751,
     "status": "error"
   },
   "coupons.kiwi": {
@@ -11876,7 +12448,7 @@
   },
   "credify.tech": {
     "error": "RuntimeError: crt.name lookup failed for credify.tech: HTTP Error 429: Too Many Requests",
-    "started": 1797011174,
+    "started": 1797025812,
     "status": "error"
   },
   "credipronto.com": {
@@ -11890,7 +12462,7 @@
   },
   "creditkarma.ca": {
     "error": "RuntimeError: crt.name lookup failed for creditkarma.ca: HTTP Error 429: Too Many Requests",
-    "started": 1797011236,
+    "started": 1797025874,
     "status": "error"
   },
   "creditkarma.co": {
@@ -11898,12 +12470,12 @@
   },
   "creditkarma.co.uk": {
     "error": "RuntimeError: crt.name lookup failed for creditkarma.co.uk: HTTP Error 429: Too Many Requests",
-    "started": 1797011297,
+    "started": 1797025935,
     "status": "error"
   },
   "creditkarma.com": {
     "error": "RuntimeError: crt.name lookup failed for creditkarma.com: HTTP Error 429: Too Many Requests",
-    "started": 1797011359,
+    "started": 1797025995,
     "status": "error"
   },
   "creditkarma.mobile": {
@@ -11980,14 +12552,16 @@
   },
   "cronos.org": {
     "error": "RuntimeError: crt.name lookup failed for cronos.org: HTTP Error 429: Too Many Requests",
-    "started": 1797011420,
+    "started": 1797026056,
     "status": "error"
   },
   "crossclip.com": {
     "status": "pending"
   },
   "crosskey.io": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for crosskey.io: HTTP Error 429: Too Many Requests",
+    "started": 1797026117,
+    "status": "error"
   },
   "crossselling.cbre": {
     "status": "pending"
@@ -12011,7 +12585,9 @@
     "status": "pending"
   },
   "crowdstrike.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for crowdstrike.com: HTTP Error 429: Too Many Requests",
+    "started": 1797026178,
+    "status": "error"
   },
   "crowdstrike.de": {
     "status": "pending"
@@ -12023,7 +12599,9 @@
     "status": "pending"
   },
   "crowdstrike.org": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for crowdstrike.org: HTTP Error 429: Too Many Requests",
+    "started": 1797026239,
+    "status": "error"
   },
   "crubricapi.net": {
     "status": "pending"
@@ -12038,7 +12616,9 @@
     "status": "pending"
   },
   "crypto.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for crypto.com: HTTP Error 429: Too Many Requests",
+    "started": 1797026300,
+    "status": "error"
   },
   "cryptoclarivate.com": {
     "status": "pending"
@@ -12065,7 +12645,9 @@
     "status": "pending"
   },
   "cs.money": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cs.money: HTTP Error 429: Too Many Requests",
+    "started": 1797026364,
+    "status": "error"
   },
   "csa-atlas.com": {
     "status": "pending"
@@ -12110,7 +12692,9 @@
     "status": "pending"
   },
   "csconnect.org": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for csconnect.org: HTTP Error 429: Too Many Requests",
+    "started": 1797026425,
+    "status": "error"
   },
   "csg.cbre": {
     "status": "pending"
@@ -12149,7 +12733,9 @@
     "status": "pending"
   },
   "cubicmotion.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cubicmotion.com: HTTP Error 429: Too Many Requests",
+    "started": 1797026486,
+    "status": "error"
   },
   "cujo.com": {
     "status": "pending"
@@ -12209,7 +12795,9 @@
     "status": "pending"
   },
   "cunard.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cunard.com: HTTP Error 429: Too Many Requests",
+    "started": 1797026547,
+    "status": "error"
   },
   "cups.online": {
     "status": "pending"
@@ -12221,13 +12809,17 @@
     "status": "pending"
   },
   "curative.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for curative.com: HTTP Error 429: Too Many Requests",
+    "started": 1797026608,
+    "status": "error"
   },
   "curl.se": {
     "status": "pending"
   },
   "currencycloud.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for currencycloud.com: HTTP Error 429: Too Many Requests",
+    "started": 1797026669,
+    "status": "error"
   },
   "current-drugs.com": {
     "status": "pending"
@@ -12293,7 +12885,9 @@
     "status": "pending"
   },
   "cvs.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cvs.com: HTTP Error 429: Too Many Requests",
+    "started": 1797026730,
+    "status": "error"
   },
   "cvservicesllc.com": {
     "status": "pending"
@@ -12356,13 +12950,17 @@
     "status": "pending"
   },
   "cybersource.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cybersource.com: HTTP Error 429: Too Many Requests",
+    "started": 1797026791,
+    "status": "error"
   },
   "cybersport.ru": {
     "status": "pending"
   },
   "cylog.io": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cylog.io: HTTP Error 429: Too Many Requests",
+    "started": 1797026852,
+    "status": "error"
   },
   "cylon.com": {
     "status": "pending"
@@ -12389,7 +12987,9 @@
     "status": "pending"
   },
   "cyrus-security.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cyrus-security.com: HTTP Error 429: Too Many Requests",
+    "started": 1797026913,
+    "status": "error"
   },
   "cysiv.com": {
     "status": "pending"
@@ -12443,7 +13043,9 @@
     "status": "pending"
   },
   "dailypay.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dailypay.com: HTTP Error 429: Too Many Requests",
+    "started": 1797026974,
+    "status": "error"
   },
   "daimler.com": {
     "status": "pending"
@@ -12467,7 +13069,9 @@
     "status": "pending"
   },
   "dancecentral.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dancecentral.com: HTTP Error 429: Too Many Requests",
+    "started": 1797027036,
+    "status": "error"
   },
   "dapperlabs.com": {
     "status": "pending"
@@ -12587,7 +13191,9 @@
     "status": "pending"
   },
   "databricks.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for databricks.com: HTTP Error 429: Too Many Requests",
+    "started": 1797027097,
+    "status": "error"
   },
   "datacamp.com": {
     "status": "pending"
@@ -12695,10 +13301,14 @@
     "status": "pending"
   },
   "dba.android": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dba.android: HTTP Error 429: Too Many Requests",
+    "started": 1797027158,
+    "status": "error"
   },
   "dba.dk": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dba.dk: HTTP Error 429: Too Many Requests",
+    "started": 1797027271,
+    "status": "error"
   },
   "dbc-9a3f8ed1-7608.cloud": {
     "status": "pending"
@@ -12713,7 +13323,9 @@
     "status": "pending"
   },
   "ddfcontent.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for ddfcontent.com: HTTP Error 429: Too Many Requests",
+    "started": 1797027332,
+    "status": "error"
   },
   "ddlomni.com": {
     "status": "pending"
@@ -13025,7 +13637,9 @@
     "status": "pending"
   },
   "delhaize.be": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for delhaize.be: HTTP Error 429: Too Many Requests",
+    "started": 1797027393,
+    "status": "error"
   },
   "deliciousbrains.com": {
     "status": "pending"
@@ -13226,22 +13840,34 @@
     "status": "pending"
   },
   "deribit.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for deribit.com: HTTP Error 429: Too Many Requests",
+    "started": 1797027455,
+    "status": "error"
   },
   "deriv.ae": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for deriv.ae: HTTP Error 429: Too Many Requests",
+    "started": 1797027515,
+    "status": "error"
   },
   "deriv.cloud": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for deriv.cloud: HTTP Error 429: Too Many Requests",
+    "started": 1797027577,
+    "status": "error"
   },
   "deriv.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for deriv.com: HTTP Error 429: Too Many Requests",
+    "started": 1797027638,
+    "status": "error"
   },
   "deriv.exchange": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for deriv.exchange: HTTP Error 429: Too Many Requests",
+    "started": 1797027699,
+    "status": "error"
   },
   "derivws.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for derivws.com: HTTP Error 429: Too Many Requests",
+    "started": 1797027759,
+    "status": "error"
   },
   "derwent-drug-file.com": {
     "status": "pending"
@@ -13658,7 +14284,9 @@
     "status": "pending"
   },
   "devicelock.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for devicelock.com: HTTP Error 429: Too Many Requests",
+    "started": 1797027820,
+    "status": "error"
   },
   "devl-vpn.us": {
     "status": "pending"
@@ -13757,7 +14385,9 @@
     "status": "pending"
   },
   "diabrowser.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for diabrowser.com: HTTP Error 429: Too Many Requests",
+    "started": 1797027881,
+    "status": "error"
   },
   "diagrams.fr": {
     "status": "pending"
@@ -13850,13 +14480,17 @@
     "status": "pending"
   },
   "dibz.co.uk": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dibz.co.uk: HTTP Error 429: Too Many Requests",
+    "started": 1797027942,
+    "status": "error"
   },
   "dice.free": {
     "status": "pending"
   },
   "dicey.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dicey.com: HTTP Error 429: Too Many Requests",
+    "started": 1797028003,
+    "status": "error"
   },
   "dicom.cl": {
     "status": "pending"
@@ -13868,7 +14502,9 @@
     "status": "pending"
   },
   "digigamma.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for digigamma.com: HTTP Error 429: Too Many Requests",
+    "started": 1797028064,
+    "status": "error"
   },
   "digit.co": {
     "status": "pending"
@@ -13901,7 +14537,9 @@
     "status": "pending"
   },
   "digitalcontrolroom.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for digitalcontrolroom.com: HTTP Error 429: Too Many Requests",
+    "started": 1797028125,
+    "status": "error"
   },
   "digitaldashboard.gov": {
     "status": "pending"
@@ -13946,7 +14584,9 @@
     "status": "pending"
   },
   "diil.ee": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for diil.ee: HTTP Error 429: Too Many Requests",
+    "started": 1797028189,
+    "status": "error"
   },
   "dimension-next.cbre": {
     "status": "pending"
@@ -14009,7 +14649,9 @@
     "status": "pending"
   },
   "discourse.org": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for discourse.org: HTTP Error 429: Too Many Requests",
+    "started": 1797028250,
+    "status": "error"
   },
   "discoveramerica.fr": {
     "status": "pending"
@@ -14033,7 +14675,9 @@
     "status": "pending"
   },
   "discoverycove.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for discoverycove.com: HTTP Error 429: Too Many Requests",
+    "started": 1797028311,
+    "status": "error"
   },
   "discoverylogic.com": {
     "status": "pending"
@@ -14087,7 +14731,9 @@
     "status": "pending"
   },
   "district.in": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for district.in: HTTP Error 429: Too Many Requests",
+    "started": 1797028372,
+    "status": "error"
   },
   "diversity.cbre": {
     "status": "pending"
@@ -14168,7 +14814,9 @@
     "status": "pending"
   },
   "doaction.org": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for doaction.org: HTTP Error 429: Too Many Requests",
+    "started": 1797028432,
+    "status": "error"
   },
   "docgenerator.training": {
     "status": "pending"
@@ -14219,7 +14867,9 @@
     "status": "pending"
   },
   "dolap.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dolap.com: HTTP Error 429: Too Many Requests",
+    "started": 1797028494,
+    "status": "error"
   },
   "dolimg.com": {
     "status": "pending"
@@ -14384,16 +15034,24 @@
     "status": "pending"
   },
   "doordash.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for doordash.com: HTTP Error 429: Too Many Requests",
+    "started": 1797028555,
+    "status": "error"
   },
   "doordash.doordashconsumer": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for doordash.doordashconsumer: HTTP Error 429: Too Many Requests",
+    "started": 1797028616,
+    "status": "error"
   },
   "doppler.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for doppler.com: HTTP Error 429: Too Many Requests",
+    "started": 1797028677,
+    "status": "error"
   },
   "doppler.team": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for doppler.team: HTTP Error 429: Too Many Requests",
+    "started": 1797028738,
+    "status": "error"
   },
   "doritos.com": {
     "status": "pending"
@@ -14405,13 +15063,17 @@
     "status": "pending"
   },
   "dota2.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dota2.com: HTTP Error 429: Too Many Requests",
+    "started": 1797028799,
+    "status": "error"
   },
   "dotgov.gov": {
     "status": "pending"
   },
   "doublefs.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for doublefs.com: HTTP Error 429: Too Many Requests",
+    "started": 1797028861,
+    "status": "error"
   },
   "doubletreehi.fr": {
     "status": "pending"
@@ -14420,28 +15082,42 @@
     "status": "pending"
   },
   "dox.pub": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dox.pub: HTTP Error 429: Too Many Requests",
+    "started": 1797028922,
+    "status": "error"
   },
   "doximity-staging.services": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for doximity-staging.services: HTTP Error 429: Too Many Requests",
+    "started": 1797028983,
+    "status": "error"
   },
   "doximity.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for doximity.com: HTTP Error 429: Too Many Requests",
+    "started": 1797029047,
+    "status": "error"
   },
   "dpd.co.uk": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dpd.co.uk: HTTP Error 429: Too Many Requests",
+    "started": 1797029109,
+    "status": "error"
   },
   "dpdgroup.co.uk": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dpdgroup.co.uk: HTTP Error 429: Too Many Requests",
+    "started": 1797029170,
+    "status": "error"
   },
   "dpdgroup.driver": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dpdgroup.driver: HTTP Error 429: Too Many Requests",
+    "started": 1797029231,
+    "status": "error"
   },
   "dpdhl.com": {
     "status": "pending"
   },
   "dpfriday.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dpfriday.com: HTTP Error 429: Too Many Requests",
+    "started": 1797029292,
+    "status": "error"
   },
   "dpgmedia.be": {
     "status": "pending"
@@ -14717,7 +15393,9 @@
     "status": "pending"
   },
   "dropmix.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dropmix.com: HTTP Error 429: Too Many Requests",
+    "started": 1797029352,
+    "status": "error"
   },
   "dropsuite.com": {
     "status": "pending"
@@ -14825,7 +15503,9 @@
     "status": "pending"
   },
   "duel.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for duel.com: HTTP Error 429: Too Many Requests",
+    "started": 1797029413,
+    "status": "error"
   },
   "dune.com": {
     "status": "pending"
@@ -14840,7 +15520,9 @@
     "status": "pending"
   },
   "duokan.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for duokan.com: HTTP Error 429: Too Many Requests",
+    "started": 1797029474,
+    "status": "error"
   },
   "duplo.de": {
     "status": "pending"
@@ -14873,7 +15555,9 @@
     "status": "pending"
   },
   "dynatracelabs.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dynatracelabs.com: HTTP Error 429: Too Many Requests",
+    "started": 1797029535,
+    "status": "error"
   },
   "dynsystem.kr": {
     "status": "pending"
@@ -14882,133 +15566,211 @@
     "status": "pending"
   },
   "dyson.ae": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.ae: HTTP Error 429: Too Many Requests",
+    "started": 1797029596,
+    "status": "error"
   },
   "dyson.at": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.at: HTTP Error 429: Too Many Requests",
+    "started": 1797029657,
+    "status": "error"
   },
   "dyson.be": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.be: HTTP Error 429: Too Many Requests",
+    "started": 1797029718,
+    "status": "error"
   },
   "dyson.ch": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.ch: HTTP Error 429: Too Many Requests",
+    "started": 1797029779,
+    "status": "error"
   },
   "dyson.cn": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.cn: HTTP Error 429: Too Many Requests",
+    "started": 1797029840,
+    "status": "error"
   },
   "dyson.co": {
     "status": "pending"
   },
   "dyson.co.il": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.co.il: HTTP Error 429: Too Many Requests",
+    "started": 1797029901,
+    "status": "error"
   },
   "dyson.co.jp": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.co.jp: HTTP Error 429: Too Many Requests",
+    "started": 1797029964,
+    "status": "error"
   },
   "dyson.co.kr": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.co.kr: HTTP Error 429: Too Many Requests",
+    "started": 1797030025,
+    "status": "error"
   },
   "dyson.co.nz": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.co.nz: HTTP Error 429: Too Many Requests",
+    "started": 1797030086,
+    "status": "error"
   },
   "dyson.co.th": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.co.th: HTTP Error 429: Too Many Requests",
+    "started": 1797030147,
+    "status": "error"
   },
   "dyson.co.uk": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.co.uk: HTTP Error 429: Too Many Requests",
+    "started": 1797030208,
+    "status": "error"
   },
   "dyson.co.za": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.co.za: HTTP Error 429: Too Many Requests",
+    "started": 1797030269,
+    "status": "error"
   },
   "dyson.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.com: HTTP Error 429: Too Many Requests",
+    "started": 1797030330,
+    "status": "error"
   },
   "dyson.com.au": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.com.au: HTTP Error 429: Too Many Requests",
+    "started": 1797030391,
+    "status": "error"
   },
   "dyson.com.ee": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.com.ee: HTTP Error 429: Too Many Requests",
+    "started": 1797030452,
+    "status": "error"
   },
   "dyson.com.mx": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.com.mx: HTTP Error 429: Too Many Requests",
+    "started": 1797030513,
+    "status": "error"
   },
   "dyson.com.ro": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.com.ro: HTTP Error 429: Too Many Requests",
+    "started": 1797030574,
+    "status": "error"
   },
   "dyson.com.sg": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.com.sg: HTTP Error 429: Too Many Requests",
+    "started": 1797030635,
+    "status": "error"
   },
   "dyson.com.tr": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.com.tr: HTTP Error 429: Too Many Requests",
+    "started": 1797030696,
+    "status": "error"
   },
   "dyson.com.ua": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.com.ua: HTTP Error 502: Bad Gateway",
+    "started": 1797030757,
+    "status": "error"
   },
   "dyson.cz": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.cz: HTTP Error 429: Too Many Requests",
+    "started": 1797030872,
+    "status": "error"
   },
   "dyson.de": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.de: HTTP Error 429: Too Many Requests",
+    "started": 1797030937,
+    "status": "error"
   },
   "dyson.dk": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.dk: HTTP Error 429: Too Many Requests",
+    "started": 1797030998,
+    "status": "error"
   },
   "dyson.es": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.es: HTTP Error 429: Too Many Requests",
+    "started": 1797031059,
+    "status": "error"
   },
   "dyson.fr": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.fr: HTTP Error 429: Too Many Requests",
+    "started": 1797031120,
+    "status": "error"
   },
   "dyson.hk": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.hk: HTTP Error 429: Too Many Requests",
+    "started": 1797031181,
+    "status": "error"
   },
   "dyson.hu": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.hu: HTTP Error 429: Too Many Requests",
+    "started": 1797031242,
+    "status": "error"
   },
   "dyson.ie": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.ie: HTTP Error 429: Too Many Requests",
+    "started": 1797031303,
+    "status": "error"
   },
   "dyson.in": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.in: HTTP Error 429: Too Many Requests",
+    "started": 1797031364,
+    "status": "error"
   },
   "dyson.it": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.it: HTTP Error 429: Too Many Requests",
+    "started": 1797031425,
+    "status": "error"
   },
   "dyson.mobile": {
     "status": "pending"
   },
   "dyson.my": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.my: HTTP Error 429: Too Many Requests",
+    "started": 1797031486,
+    "status": "error"
   },
   "dyson.nl": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.nl: HTTP Error 429: Too Many Requests",
+    "started": 1797031547,
+    "status": "error"
   },
   "dyson.no": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.no: HTTP Error 429: Too Many Requests",
+    "started": 1797031608,
+    "status": "error"
   },
   "dyson.ovh": {
     "status": "pending"
   },
   "dyson.pl": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.pl: HTTP Error 429: Too Many Requests",
+    "started": 1797031669,
+    "status": "error"
   },
   "dyson.pt": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.pt: HTTP Error 429: Too Many Requests",
+    "started": 1797031790,
+    "status": "error"
   },
   "dyson.ru": {
     "status": "pending"
   },
   "dyson.se": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.se: HTTP Error 429: Too Many Requests",
+    "started": 1797031851,
+    "status": "error"
   },
   "dyson.tw": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.tw: HTTP Error 429: Too Many Requests",
+    "started": 1797031912,
+    "status": "error"
   },
   "dyson.vn": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dyson.vn: HTTP Error 429: Too Many Requests",
+    "started": 1797031974,
+    "status": "error"
   },
   "dysoncanada.ca": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for dysoncanada.ca: HTTP Error 429: Too Many Requests",
+    "started": 1797032036,
+    "status": "error"
   },
   "dysonrecall.com": {
     "status": "pending"
@@ -15059,7 +15821,9 @@
     "status": "pending"
   },
   "e2ro.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for e2ro.com: HTTP Error 429: Too Many Requests",
+    "started": 1797032096,
+    "status": "error"
   },
   "e911-sbc1.cbre": {
     "status": "pending"
@@ -15080,13 +15844,17 @@
     "status": "pending"
   },
   "ean.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for ean.com: HTTP Error 429: Too Many Requests",
+    "started": 1797032157,
+    "status": "error"
   },
   "earkmonitor.com": {
     "status": "pending"
   },
   "earlywarning.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for earlywarning.com: HTTP Error 429: Too Many Requests",
+    "started": 1797032218,
+    "status": "error"
   },
   "earlywarning.io": {
     "status": "pending"
@@ -15107,10 +15875,14 @@
     "status": "pending"
   },
   "eastpak.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for eastpak.com: HTTP Error 429: Too Many Requests",
+    "started": 1797032279,
+    "status": "error"
   },
   "easy.ac": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for easy.ac: HTTP Error 429: Too Many Requests",
+    "started": 1797032340,
+    "status": "error"
   },
   "easyreference.com": {
     "status": "pending"
@@ -15146,7 +15918,9 @@
     "status": "pending"
   },
   "ebookers.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for ebookers.com: HTTP Error 429: Too Many Requests",
+    "started": 1797032401,
+    "status": "error"
   },
   "ebookers.fi": {
     "status": "pending"

@@ -1,0 +1,17 @@
+account.base.app
+app.base.app
+apps.base.app
+base.app
+blog.base.app
+cm.base.app
+dns1.base.app
+dub.base.app
+forum.base.app
+go.base.app
+hindsait.base.app
+join.base.app
+ns2.base.app
+origin.base.app
+sngmi.base.app
+upload.base.app
+www.base.app

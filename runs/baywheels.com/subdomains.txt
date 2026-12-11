@@ -1,0 +1,13 @@
+account.baywheels.com
+azure.baywheels.com
+baywheels.com
+chat.baywheels.com
+gbfs.baywheels.com
+help.baywheels.com
+home.baywheels.com
+imap.baywheels.com
+lyft.baywheels.com
+member.baywheels.com
+store.baywheels.com
+suggest.baywheels.com
+v2.baywheels.com

@@ -1,0 +1,15 @@
+account.avecspotify.com
+admin.avecspotify.com
+alpha.avecspotify.com
+app.avecspotify.com
+avecspotify.com
+canada.avecspotify.com
+click.avecspotify.com
+db.avecspotify.com
+help.avecspotify.com
+kubernetes.avecspotify.com
+live.avecspotify.com
+mx.avecspotify.com
+news.avecspotify.com
+www.avecspotify.com
+www.canada.avecspotify.com

@@ -1,0 +1,9 @@
+assets.audicagame.com
+audicagame.com
+cdn.audicagame.com
+gateway.audicagame.com
+mail.audicagame.com
+s3.audicagame.com
+storage.audicagame.com
+wildcard.audicagame.com
+www.audicagame.com

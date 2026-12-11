@@ -1,0 +1,11 @@
+autodiscover.biolibre.ar
+biolibre.ar
+downloads.biolibre.ar
+files.biolibre.ar
+grafana.biolibre.ar
+images.biolibre.ar
+internal.biolibre.ar
+kubernetes.biolibre.ar
+monitor.biolibre.ar
+prometheus.biolibre.ar
+remote.biolibre.ar

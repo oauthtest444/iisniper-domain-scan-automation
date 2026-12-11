@@ -1,0 +1,5 @@
+biolibre.mx
+images.biolibre.mx
+staging.biolibre.mx
+support.biolibre.mx
+upload.biolibre.mx

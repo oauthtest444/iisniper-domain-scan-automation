@@ -1,0 +1,22 @@
+[
+  "admin-portal.api-xperience.com",
+  "admin-portal.staging.api-xperience.com",
+  "api-xperience.com",
+  "api.api-xperience.com",
+  "api.staging.api-xperience.com",
+  "demo.api-xperience.com",
+  "mail2.api-xperience.com",
+  "s3.api-xperience.com",
+  "sap.api-xperience.com",
+  "sap.staging.api-xperience.com",
+  "secure.api-xperience.com",
+  "stats.api-xperience.com",
+  "storage.api-xperience.com",
+  "visasgic.api-xperience.com",
+  "visasgic.staging.api-xperience.com",
+  "voyageindia.staging.api-xperience.com",
+  "vxc.backend.staging.api-xperience.com",
+  "vxc.staging.api-xperience.com",
+  "web.api-xperience.com",
+  "www.api-xperience.com"
+]
