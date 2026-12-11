@@ -3411,7 +3411,14 @@
     "status": "pending"
   },
   "bankcovenant.com": {
-    "status": "pending"
+    "checked": 2,
+    "findings": 0,
+    "finished": 1796989918,
+    "iis": 0,
+    "started": 1796989917,
+    "status": "done",
+    "subdomains": 2,
+    "updated": 1796989918
   },
   "bankcovenant.net": {
     "status": "pending"

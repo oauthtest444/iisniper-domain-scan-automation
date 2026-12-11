@@ -1,10 +1,11 @@
 # IISniper scan summary
 
-Updated: 2026-12-11T11:50:10Z
+Updated: 2026-12-11T11:51:58Z
 
 | Domain | Subdomains | IIS hosts | Checked | Findings | Status |
 |---|---|---|---|---|---|
 | app.nl | 18 | 0 | 0 | 0 | done |
+| bankcovenant.com | 2 | 0 | 2 | 0 | done |
 | battles.tv | 9 | 0 | 0 | 0 | done |
 | builds-auckland.ninja | 1 | 0 | 0 | 0 | done |
 | byteplus.com | 62 | 0 | 0 | 0 | done |
@@ -52,5 +53,5 @@ Updated: 2026-12-11T11:50:10Z
 | workbox.dk | 16997 | 0 | 0 | 0 | done |
 
 **Total findings:** 0
-**Domains listed:** 46
-**Domains pending:** 15099
+**Domains listed:** 47
+**Domains pending:** 15098
