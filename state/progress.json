@@ -1,0 +1,20 @@
+{
+  "byteplus.com": {
+    "findings": 0,
+    "finished": 1796964485,
+    "scanned": 62,
+    "started": 1796964471,
+    "status": "done",
+    "subdomains": 62,
+    "updated": 1796964485
+  },
+  "infini-acache2.com": {
+    "findings": 0,
+    "finished": 1796964493,
+    "scanned": 3,
+    "started": 1796964487,
+    "status": "done",
+    "subdomains": 3,
+    "updated": 1796964493
+  }
+}

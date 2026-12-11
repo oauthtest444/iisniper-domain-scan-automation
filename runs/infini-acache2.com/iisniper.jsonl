@@ -1,0 +1,3 @@
+{"url": "https://infini-acache2.com", "iis": false, "vulnerable": false}
+{"url": "https://www.infini-acache2.com", "iis": true, "vulnerable": false, "status": 404}
+{"url": "https://test.infini-acache2.com", "iis": true, "vulnerable": false, "status": 404}
