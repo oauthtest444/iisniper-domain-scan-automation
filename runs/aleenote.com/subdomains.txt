@@ -1,0 +1,14 @@
+admin.aleenote.com
+ads.aleenote.com
+aleenote.com
+analytics.aleenote.com
+cdn.aleenote.com
+click.aleenote.com
+external.aleenote.com
+gitlab.aleenote.com
+hub.aleenote.com
+internal.aleenote.com
+live.aleenote.com
+m.aleenote.com
+private.aleenote.com
+shop.aleenote.com

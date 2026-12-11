@@ -1,0 +1,17 @@
+admin.amazonpay.in
+alpha.amazonpay.in
+amazonpay.in
+blog.amazonpay.in
+bms-beta.amazonpay.in
+developer.amazonpay.in
+docs.amazonpay.in
+gateway.amazonpay.in
+in-insurance-acko-beta.amazonpay.in
+in-insurance-acko-prod.amazonpay.in
+m.amazonpay.in
+origin.amazonpay.in
+private.amazonpay.in
+shop.amazonpay.in
+v3.amazonpay.in
+webmail.amazonpay.in
+www.amazonpay.in

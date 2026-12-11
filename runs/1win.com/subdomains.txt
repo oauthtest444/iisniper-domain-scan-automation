@@ -1,0 +1,13 @@
+1win.com
+autoconfig.1win.com
+common.1win.com
+dns.1win.com
+dns1.1win.com
+external.1win.com
+forum.1win.com
+grafana.1win.com
+kubernetes.1win.com
+m.1win.com
+mail2.1win.com
+vpn.1win.com
+www.1win.com

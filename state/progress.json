@@ -204,7 +204,14 @@
     "status": "pending"
   },
   "1password.com": {
-    "status": "pending"
+    "checked": 458,
+    "findings": 0,
+    "finished": 1796991218,
+    "iis": 0,
+    "started": 1796990496,
+    "status": "done",
+    "subdomains": 458,
+    "updated": 1796991218
   },
   "1st2file.com": {
     "status": "pending"
@@ -217,6 +224,36 @@
   },
   "1v1.lol": {
     "status": "pending"
+  },
+  "1w.cash": {
+    "checked": 12,
+    "findings": 0,
+    "finished": 1796991224,
+    "iis": 0,
+    "started": 1796991218,
+    "status": "done",
+    "subdomains": 12,
+    "updated": 1796991224
+  },
+  "1w.run": {
+    "checked": 10,
+    "findings": 0,
+    "finished": 1796991229,
+    "iis": 0,
+    "started": 1796991224,
+    "status": "done",
+    "subdomains": 10,
+    "updated": 1796991229
+  },
+  "1win.com": {
+    "checked": 13,
+    "findings": 0,
+    "finished": 1796991232,
+    "iis": 0,
+    "started": 1796991229,
+    "status": "done",
+    "subdomains": 13,
+    "updated": 1796991232
   },
   "2000aos.com": {
     "status": "pending"
@@ -237,7 +274,34 @@
     "status": "pending"
   },
   "23andme.com": {
-    "status": "pending"
+    "checked": 165,
+    "findings": 0,
+    "finished": 1796991299,
+    "iis": 0,
+    "started": 1796991232,
+    "status": "done",
+    "subdomains": 165,
+    "updated": 1796991299
+  },
+  "23andme.org": {
+    "checked": 45,
+    "findings": 0,
+    "finished": 1796991331,
+    "iis": 0,
+    "started": 1796991299,
+    "status": "done",
+    "subdomains": 45,
+    "updated": 1796991331
+  },
+  "23andmeresearchinstitute.org": {
+    "checked": 2,
+    "findings": 0,
+    "finished": 1796991332,
+    "iis": 0,
+    "started": 1796991331,
+    "status": "done",
+    "subdomains": 2,
+    "updated": 1796991332
   },
   "247realmedia.fr": {
     "status": "pending"
@@ -273,7 +337,14 @@
     "status": "pending"
   },
   "37signals.com": {
-    "status": "pending"
+    "checked": 230,
+    "findings": 0,
+    "finished": 1796991396,
+    "iis": 0,
+    "started": 1796991332,
+    "status": "done",
+    "subdomains": 230,
+    "updated": 1796991396
   },
   "3ce.com": {
     "status": "pending"
@@ -282,7 +353,23 @@
     "status": "pending"
   },
   "3cx.com": {
-    "status": "pending"
+    "checked": 141,
+    "findings": 0,
+    "finished": 1796991525,
+    "iis": 0,
+    "started": 1796991396,
+    "status": "done",
+    "subdomains": 141,
+    "updated": 1796991525
+  },
+  "3cx.net": {
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796991525,
+    "status": "partial",
+    "subdomains": 745,
+    "updated": 1796991568
   },
   "3dnma.com": {
     "status": "pending"
@@ -291,7 +378,14 @@
     "status": "pending"
   },
   "3lateral.com": {
-    "status": "pending"
+    "checked": 19,
+    "findings": 0,
+    "finished": 1796991568,
+    "iis": 0,
+    "started": 1796991568,
+    "status": "done",
+    "subdomains": 19,
+    "updated": 1796991568
   },
   "43castlestreet.com": {
     "status": "pending"
@@ -303,7 +397,14 @@
     "status": "pending"
   },
   "4njbets.com": {
-    "status": "pending"
+    "checked": 8,
+    "findings": 0,
+    "finished": 1796991600,
+    "iis": 0,
+    "started": 1796991568,
+    "status": "done",
+    "subdomains": 8,
+    "updated": 1796991600
   },
   "4njbets.us": {
     "status": "pending"
@@ -327,7 +428,14 @@
     "status": "pending"
   },
   "5nine.com": {
-    "status": "pending"
+    "checked": 49,
+    "findings": 0,
+    "finished": 1796991633,
+    "iis": 0,
+    "started": 1796991600,
+    "status": "done",
+    "subdomains": 49,
+    "updated": 1796991633
   },
   "5staruniversity.com": {
     "status": "pending"
@@ -357,7 +465,13 @@
     "status": "pending"
   },
   "8x8.com": {
-    "status": "pending"
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796991633,
+    "status": "partial",
+    "subdomains": 4771,
+    "updated": 1796991653
   },
   "8x8.id": {
     "status": "pending"
@@ -372,13 +486,27 @@
     "status": "pending"
   },
   "8x8cloud.net": {
-    "status": "pending"
+    "checked": 148,
+    "findings": 0,
+    "finished": 1796991723,
+    "iis": 0,
+    "started": 1796991653,
+    "status": "done",
+    "subdomains": 148,
+    "updated": 1796991723
   },
   "8x8e2e.com": {
     "status": "pending"
   },
   "8x8pilot.com": {
-    "status": "pending"
+    "checked": 77,
+    "findings": 0,
+    "finished": 1796991755,
+    "iis": 0,
+    "started": 1796991723,
+    "status": "done",
+    "subdomains": 77,
+    "updated": 1796991755
   },
   "8x8staging.com": {
     "status": "pending"
@@ -402,7 +530,14 @@
     "status": "pending"
   },
   "a2develop.com": {
-    "status": "pending"
+    "checked": 378,
+    "findings": 0,
+    "finished": 1796991867,
+    "iis": 0,
+    "started": 1796991755,
+    "status": "done",
+    "subdomains": 378,
+    "updated": 1796991867
   },
   "a2z.com": {
     "status": "pending"
@@ -466,7 +601,14 @@
     "status": "pending"
   },
   "abercrombie.com": {
-    "status": "pending"
+    "checked": 239,
+    "findings": 0,
+    "finished": 1796991905,
+    "iis": 0,
+    "started": 1796991867,
+    "status": "done",
+    "subdomains": 239,
+    "updated": 1796991905
   },
   "ablink.info": {
     "status": "pending"
@@ -541,7 +683,14 @@
     "status": "pending"
   },
   "abritel.fr": {
-    "status": "pending"
+    "checked": 101,
+    "findings": 0,
+    "finished": 1796991937,
+    "iis": 0,
+    "started": 1796991905,
+    "status": "done",
+    "subdomains": 101,
+    "updated": 1796991937
   },
   "abstractcentral.com": {
     "status": "pending"
@@ -636,6 +785,16 @@
   "acertandosuascontas.com": {
     "status": "pending"
   },
+  "acesso.io": {
+    "checked": 129,
+    "findings": 0,
+    "finished": 1796991970,
+    "iis": 1,
+    "started": 1796991937,
+    "status": "done",
+    "subdomains": 129,
+    "updated": 1796991970
+  },
   "acetheclass.com": {
     "status": "pending"
   },
@@ -694,10 +853,22 @@
     "status": "pending"
   },
   "acronis.com": {
-    "status": "pending"
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796991970,
+    "status": "partial",
+    "subdomains": 1976,
+    "updated": 1796992614
   },
   "acronis.work": {
-    "status": "pending"
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796992614,
+    "status": "partial",
+    "subdomains": 501,
+    "updated": 1796992752
   },
   "across.to": {
     "status": "pending"
@@ -766,7 +937,14 @@
     "status": "pending"
   },
   "adaptive-shield.com": {
-    "status": "pending"
+    "checked": 57,
+    "findings": 0,
+    "finished": 1796992785,
+    "iis": 0,
+    "started": 1796992752,
+    "status": "done",
+    "subdomains": 57,
+    "updated": 1796992785
   },
   "adaptiverx.com": {
     "status": "pending"
@@ -779,6 +957,15 @@
   },
   "adaptsw.com": {
     "status": "pending"
+  },
+  "adjust.com": {
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796992785,
+    "status": "partial",
+    "subdomains": 7471,
+    "updated": 1796992819
   },
   "adm.cloud": {
     "status": "pending"
@@ -808,7 +995,14 @@
     "status": "pending"
   },
   "adminml.com": {
-    "status": "pending"
+    "checked": 161,
+    "findings": 0,
+    "finished": 1796992953,
+    "iis": 0,
+    "started": 1796992819,
+    "status": "done",
+    "subdomains": 161,
+    "updated": 1796992953
   },
   "adminpa.cbre": {
     "status": "pending"
@@ -851,6 +1045,16 @@
   },
   "adultforce.com": {
     "status": "pending"
+  },
+  "adulttime.com": {
+    "checked": 26,
+    "findings": 0,
+    "finished": 1796992953,
+    "iis": 0,
+    "started": 1796992953,
+    "status": "done",
+    "subdomains": 26,
+    "updated": 1796992953
   },
   "advact.ch": {
     "status": "pending"
@@ -934,10 +1138,24 @@
     "status": "pending"
   },
   "affinity.co": {
-    "status": "pending"
+    "checked": 128,
+    "findings": 0,
+    "finished": 1796992991,
+    "iis": 0,
+    "started": 1796992953,
+    "status": "done",
+    "subdomains": 128,
+    "updated": 1796992991
   },
   "affirm.com": {
-    "status": "pending"
+    "checked": 346,
+    "findings": 0,
+    "finished": 1796993101,
+    "iis": 0,
+    "started": 1796992991,
+    "status": "done",
+    "subdomains": 346,
+    "updated": 1796993101
   },
   "afinitor.ca": {
     "status": "pending"
@@ -999,6 +1217,15 @@
   "agll.com": {
     "status": "pending"
   },
+  "agoda.com": {
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796993101,
+    "status": "partial",
+    "subdomains": 872,
+    "updated": 1796993248
+  },
   "agribusiness.cbre": {
     "status": "pending"
   },
@@ -1017,8 +1244,35 @@
   "ah-sfappservercloud.cbre": {
     "status": "pending"
   },
+  "ah.nl": {
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796993248,
+    "status": "partial",
+    "subdomains": 6425,
+    "updated": 1796993292
+  },
   "ahfacademy.ca": {
     "status": "pending"
+  },
+  "aholddelhaize.com": {
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796993292,
+    "status": "partial",
+    "subdomains": 730,
+    "updated": 1796993486
+  },
+  "aholdusa.com": {
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796993486,
+    "status": "partial",
+    "subdomains": 1314,
+    "updated": 1796993588
   },
   "ahwetzeitounakuwait.com": {
     "status": "pending"
@@ -1031,6 +1285,15 @@
   },
   "aia-award.com": {
     "status": "pending"
+  },
+  "aida.de": {
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796993588,
+    "status": "partial",
+    "subdomains": 1592,
+    "updated": 1796993659
   },
   "aidermoncoeur.ca": {
     "status": "pending"
@@ -1075,7 +1338,14 @@
     "status": "pending"
   },
   "airbnb-aws.com": {
-    "status": "pending"
+    "checked": 24,
+    "findings": 0,
+    "finished": 1796993675,
+    "iis": 0,
+    "started": 1796993659,
+    "status": "done",
+    "subdomains": 24,
+    "updated": 1796993675
   },
   "airbnb.android": {
     "status": "pending"
@@ -1084,10 +1354,43 @@
     "status": "pending"
   },
   "airbnb.com": {
-    "status": "pending"
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796993675,
+    "status": "partial",
+    "subdomains": 1839,
+    "updated": 1796993757
+  },
+  "airbnb.org": {
+    "checked": 65,
+    "findings": 0,
+    "finished": 1796993789,
+    "iis": 0,
+    "started": 1796993757,
+    "status": "done",
+    "subdomains": 65,
+    "updated": 1796993789
   },
   "airbnbcitizen.com": {
-    "status": "pending"
+    "checked": 173,
+    "findings": 0,
+    "finished": 1796993796,
+    "iis": 0,
+    "started": 1796993789,
+    "status": "done",
+    "subdomains": 173,
+    "updated": 1796993796
+  },
+  "airbnbpayments.com": {
+    "checked": 16,
+    "findings": 0,
+    "finished": 1796993797,
+    "iis": 0,
+    "started": 1796993796,
+    "status": "done",
+    "subdomains": 16,
+    "updated": 1796993797
   },
   "airforcemining.com": {
     "status": "pending"
@@ -1095,11 +1398,48 @@
   "airportrentalcars.com": {
     "status": "pending"
   },
+  "airstar-finance.com": {
+    "checked": 7,
+    "findings": 0,
+    "finished": 1796993804,
+    "iis": 0,
+    "started": 1796993797,
+    "status": "done",
+    "subdomains": 7,
+    "updated": 1796993804
+  },
+  "airstar.com": {
+    "checked": 26,
+    "findings": 0,
+    "finished": 1796993846,
+    "iis": 0,
+    "started": 1796993804,
+    "status": "done",
+    "subdomains": 26,
+    "updated": 1796993846
+  },
+  "airstarfinance.net": {
+    "checked": 37,
+    "findings": 0,
+    "finished": 1796993857,
+    "iis": 0,
+    "started": 1796993846,
+    "status": "done",
+    "subdomains": 37,
+    "updated": 1796993857
+  },
   "airswap.io": {
     "status": "pending"
   },
   "airtable.com": {
-    "status": "pending"
+    "checked": 199,
+    "findings": 0,
+    "finished": 1796993892,
+    "iis": 0,
+    "started": 1796993857,
+    "status": "done",
+    "subdomains": 199,
+    "updated": 1796993892
   },
   "airtimetools.com": {
     "status": "pending"
@@ -1117,7 +1457,14 @@
     "status": "pending"
   },
   "akismet.com": {
-    "status": "pending"
+    "checked": 197,
+    "findings": 0,
+    "finished": 1796993925,
+    "iis": 0,
+    "started": 1796993892,
+    "status": "done",
+    "subdomains": 197,
+    "updated": 1796993925
   },
   "akron.cbre": {
     "status": "pending"
@@ -1133,6 +1480,16 @@
   },
   "albany.cbre": {
     "status": "pending"
+  },
+  "albert.cz": {
+    "checked": 267,
+    "findings": 0,
+    "finished": 1796994010,
+    "iis": 1,
+    "started": 1796993925,
+    "status": "done",
+    "subdomains": 267,
+    "updated": 1796994010
   },
   "albertdockwaterfront.com": {
     "status": "pending"
@@ -1154,6 +1511,26 @@
   },
   "alecto.us": {
     "status": "pending"
+  },
+  "aleenote.cn": {
+    "checked": 13,
+    "findings": 0,
+    "finished": 1796994014,
+    "iis": 0,
+    "started": 1796994010,
+    "status": "done",
+    "subdomains": 13,
+    "updated": 1796994014
+  },
+  "aleenote.com": {
+    "checked": 14,
+    "findings": 0,
+    "finished": 1796994022,
+    "iis": 0,
+    "started": 1796994014,
+    "status": "done",
+    "subdomains": 14,
+    "updated": 1796994022
   },
   "alerigb.com": {
     "status": "pending"
@@ -1274,6 +1651,36 @@
   },
   "aliyun.com": {
     "status": "pending"
+  },
+  "alkira.com": {
+    "checked": 210,
+    "findings": 0,
+    "finished": 1796994099,
+    "iis": 0,
+    "started": 1796994022,
+    "status": "done",
+    "subdomains": 210,
+    "updated": 1796994099
+  },
+  "alkira3.net": {
+    "checked": 70,
+    "findings": 0,
+    "finished": 1796994148,
+    "iis": 0,
+    "started": 1796994099,
+    "status": "done",
+    "subdomains": 70,
+    "updated": 1796994148
+  },
+  "all-inbox.com": {
+    "checked": 45,
+    "findings": 0,
+    "finished": 1796994340,
+    "iis": 0,
+    "started": 1796994148,
+    "status": "done",
+    "subdomains": 45,
+    "updated": 1796994340
   },
   "all-inclusive.marriott": {
     "status": "pending"
@@ -1413,6 +1820,16 @@
   "alpha-brandy.biz": {
     "status": "pending"
   },
+  "alpha-sense.com": {
+    "checked": 146,
+    "findings": 0,
+    "finished": 1796994469,
+    "iis": 0,
+    "started": 1796994340,
+    "status": "done",
+    "subdomains": 146,
+    "updated": 1796994469
+  },
   "alphagary.com": {
     "status": "pending"
   },
@@ -1437,6 +1854,16 @@
   "alshayamarketing.com": {
     "status": "pending"
   },
+  "alternativa.film": {
+    "checked": 12,
+    "findings": 0,
+    "finished": 1796994470,
+    "iis": 0,
+    "started": 1796994469,
+    "status": "done",
+    "subdomains": 12,
+    "updated": 1796994470
+  },
   "altery.com": {
     "status": "pending"
   },
@@ -1445,6 +1872,26 @@
   },
   "alteryx.cbre": {
     "status": "pending"
+  },
+  "altrarunning.co.il": {
+    "checked": 2,
+    "findings": 0,
+    "finished": 1796994472,
+    "iis": 0,
+    "started": 1796994470,
+    "status": "done",
+    "subdomains": 2,
+    "updated": 1796994472
+  },
+  "altrarunning.com": {
+    "checked": 65,
+    "findings": 0,
+    "finished": 1796994505,
+    "iis": 0,
+    "started": 1796994472,
+    "status": "done",
+    "subdomains": 65,
+    "updated": 1796994505
   },
   "alumni-friends.monash": {
     "status": "pending"
@@ -1471,55 +1918,251 @@
     "status": "pending"
   },
   "amazon.ae": {
-    "status": "pending"
+    "checked": 161,
+    "findings": 0,
+    "finished": 1796994633,
+    "iis": 0,
+    "started": 1796994505,
+    "status": "done",
+    "subdomains": 161,
+    "updated": 1796994633
   },
   "amazon.ca": {
-    "status": "pending"
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796994633,
+    "status": "partial",
+    "subdomains": 612,
+    "updated": 1796994764
   },
   "amazon.cl": {
-    "status": "pending"
+    "checked": 28,
+    "findings": 0,
+    "finished": 1796994773,
+    "iis": 0,
+    "started": 1796994764,
+    "status": "done",
+    "subdomains": 28,
+    "updated": 1796994773
   },
   "amazon.cn": {
-    "status": "pending"
+    "checked": 422,
+    "findings": 0,
+    "finished": 1796994927,
+    "iis": 0,
+    "started": 1796994773,
+    "status": "done",
+    "subdomains": 422,
+    "updated": 1796994927
   },
   "amazon.co": {
     "status": "pending"
   },
+  "amazon.co.jp": {
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796994927,
+    "status": "partial",
+    "subdomains": 681,
+    "updated": 1796995057
+  },
+  "amazon.co.uk": {
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796995057,
+    "status": "partial",
+    "subdomains": 825,
+    "updated": 1796995187
+  },
+  "amazon.co.za": {
+    "checked": 123,
+    "findings": 0,
+    "finished": 1796995235,
+    "iis": 0,
+    "started": 1796995187,
+    "status": "done",
+    "subdomains": 123,
+    "updated": 1796995235
+  },
   "amazon.com": {
-    "status": "pending"
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796995235,
+    "status": "partial",
+    "subdomains": 74813,
+    "updated": 1796995434
+  },
+  "amazon.com.au": {
+    "checked": 316,
+    "findings": 0,
+    "finished": 1796995565,
+    "iis": 0,
+    "started": 1796995434,
+    "status": "done",
+    "subdomains": 316,
+    "updated": 1796995565
+  },
+  "amazon.com.br": {
+    "checked": 372,
+    "findings": 0,
+    "finished": 1796995698,
+    "iis": 0,
+    "started": 1796995565,
+    "status": "done",
+    "subdomains": 372,
+    "updated": 1796995698
+  },
+  "amazon.com.co": {
+    "checked": 26,
+    "findings": 0,
+    "finished": 1796995731,
+    "iis": 0,
+    "started": 1796995698,
+    "status": "done",
+    "subdomains": 26,
+    "updated": 1796995731
+  },
+  "amazon.com.mx": {
+    "checked": 319,
+    "findings": 0,
+    "finished": 1796995861,
+    "iis": 0,
+    "started": 1796995731,
+    "status": "done",
+    "subdomains": 319,
+    "updated": 1796995861
+  },
+  "amazon.com.ng": {
+    "checked": 27,
+    "findings": 0,
+    "finished": 1796995910,
+    "iis": 0,
+    "started": 1796995861,
+    "status": "done",
+    "subdomains": 27,
+    "updated": 1796995910
+  },
+  "amazon.com.tr": {
+    "checked": 152,
+    "findings": 0,
+    "finished": 1796996038,
+    "iis": 0,
+    "started": 1796995910,
+    "status": "done",
+    "subdomains": 152,
+    "updated": 1796996038
   },
   "amazon.de": {
-    "status": "pending"
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796996038,
+    "status": "partial",
+    "subdomains": 628,
+    "updated": 1796996168
   },
   "amazon.eg": {
-    "status": "pending"
+    "checked": 162,
+    "findings": 0,
+    "finished": 1796996296,
+    "iis": 0,
+    "started": 1796996168,
+    "status": "done",
+    "subdomains": 162,
+    "updated": 1796996296
   },
   "amazon.es": {
-    "status": "pending"
+    "checked": 460,
+    "findings": 0,
+    "finished": 1796996430,
+    "iis": 0,
+    "started": 1796996296,
+    "status": "done",
+    "subdomains": 460,
+    "updated": 1796996430
   },
   "amazon.fr": {
-    "status": "pending"
+    "checked": 467,
+    "findings": 0,
+    "finished": 1796996565,
+    "iis": 0,
+    "started": 1796996430,
+    "status": "done",
+    "subdomains": 467,
+    "updated": 1796996565
   },
   "amazon.in": {
-    "status": "pending"
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796996565,
+    "status": "partial",
+    "subdomains": 20305,
+    "updated": 1796996588
   },
   "amazon.it": {
-    "status": "pending"
+    "checked": 463,
+    "findings": 0,
+    "finished": 1796996728,
+    "iis": 0,
+    "started": 1796996588,
+    "status": "done",
+    "subdomains": 463,
+    "updated": 1796996728
   },
   "amazon.nl": {
-    "status": "pending"
+    "checked": 210,
+    "findings": 0,
+    "finished": 1796996856,
+    "iis": 0,
+    "started": 1796996728,
+    "status": "done",
+    "subdomains": 210,
+    "updated": 1796996856
   },
   "amazon.pl": {
-    "status": "pending"
+    "checked": 101,
+    "findings": 0,
+    "finished": 1796996984,
+    "iis": 0,
+    "started": 1796996856,
+    "status": "done",
+    "subdomains": 101,
+    "updated": 1796996984
   },
   "amazon.sa": {
-    "status": "pending"
+    "checked": 158,
+    "findings": 0,
+    "finished": 1796997113,
+    "iis": 0,
+    "started": 1796996984,
+    "status": "done",
+    "subdomains": 158,
+    "updated": 1796997113
   },
   "amazon.se": {
-    "status": "pending"
+    "checked": 125,
+    "findings": 0,
+    "finished": 1796997241,
+    "iis": 0,
+    "started": 1796997113,
+    "status": "done",
+    "subdomains": 125,
+    "updated": 1796997241
   },
   "amazon.sg": {
-    "status": "pending"
+    "checked": 135,
+    "findings": 0,
+    "finished": 1796997370,
+    "iis": 0,
+    "started": 1796997241,
+    "status": "done",
+    "subdomains": 135,
+    "updated": 1796997370
   },
   "amazonalexa.com": {
     "status": "pending"
@@ -1534,10 +2177,34 @@
     "status": "pending"
   },
   "amazonpay.in": {
-    "status": "pending"
+    "checked": 17,
+    "findings": 0,
+    "finished": 1796997371,
+    "iis": 0,
+    "started": 1796997370,
+    "status": "done",
+    "subdomains": 17,
+    "updated": 1796997371
   },
   "amazonpayinsurance.in": {
-    "status": "pending"
+    "checked": 19,
+    "findings": 0,
+    "finished": 1796997372,
+    "iis": 0,
+    "started": 1796997371,
+    "status": "done",
+    "subdomains": 19,
+    "updated": 1796997372
+  },
+  "amazonprinting.com": {
+    "checked": 17,
+    "findings": 0,
+    "finished": 1796997373,
+    "iis": 0,
+    "started": 1796997372,
+    "status": "done",
+    "subdomains": 17,
+    "updated": 1796997373
   },
   "amazonworkdocs.com": {
     "status": "pending"
@@ -1585,7 +2252,14 @@
     "status": "pending"
   },
   "amplitude-game.com": {
-    "status": "pending"
+    "checked": 9,
+    "findings": 0,
+    "finished": 1796997374,
+    "iis": 0,
+    "started": 1796997373,
+    "status": "done",
+    "subdomains": 9,
+    "updated": 1796997374
   },
   "amr-data.com": {
     "status": "pending"
@@ -1609,13 +2283,27 @@
     "status": "pending"
   },
   "analvids.com": {
-    "status": "pending"
+    "checked": 20,
+    "findings": 0,
+    "finished": 1796997376,
+    "iis": 0,
+    "started": 1796997374,
+    "status": "done",
+    "subdomains": 20,
+    "updated": 1796997376
   },
   "analytics.cbre": {
     "status": "pending"
   },
   "anchor.android": {
-    "status": "pending"
+    "checked": 1,
+    "findings": 0,
+    "finished": 1796997377,
+    "iis": 0,
+    "started": 1796997376,
+    "status": "done",
+    "subdomains": 1,
+    "updated": 1796997377
   },
   "andrewjohnson.com": {
     "status": "pending"
@@ -1623,8 +2311,78 @@
   "android.live": {
     "status": "pending"
   },
+  "android.shopping": {
+    "checked": 2,
+    "findings": 0,
+    "finished": 1796997377,
+    "iis": 0,
+    "started": 1796997377,
+    "status": "done",
+    "subdomains": 2,
+    "updated": 1796997377
+  },
+  "android.wallet": {
+    "checked": 1,
+    "findings": 0,
+    "finished": 1796997378,
+    "iis": 0,
+    "started": 1796997377,
+    "status": "done",
+    "subdomains": 1,
+    "updated": 1796997378
+  },
+  "anduril.au": {
+    "checked": 102,
+    "findings": 0,
+    "finished": 1796997474,
+    "iis": 0,
+    "started": 1796997378,
+    "status": "done",
+    "subdomains": 102,
+    "updated": 1796997474
+  },
+  "anduril.com": {
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796997474,
+    "status": "partial",
+    "subdomains": 590,
+    "updated": 1796997730
+  },
+  "anduril.com.au": {
+    "checked": 24,
+    "findings": 0,
+    "finished": 1796997746,
+    "iis": 0,
+    "started": 1796997730,
+    "status": "done",
+    "subdomains": 24,
+    "updated": 1796997746
+  },
+  "anduril.dev": {
+    "checked": 500,
+    "findings": 0,
+    "iis": 0,
+    "started": 1796997746,
+    "status": "partial",
+    "subdomains": 2976,
+    "updated": 1796998485
+  },
+  "andurildev.au": {
+    "error": "RuntimeError: crt.name lookup failed for andurildev.au: HTTP Error 429: Too Many Requests",
+    "started": 1796998485,
+    "status": "error"
+  },
+  "andurildev.com": {
+    "error": "RuntimeError: crt.name lookup failed for andurildev.com: HTTP Error 429: Too Many Requests",
+    "started": 1796998546,
+    "status": "error"
+  },
   "anfcorp.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for anfcorp.com: HTTP Error 429: Too Many Requests",
+    "started": 1796998607,
+    "status": "error"
   },
   "angellist.com": {
     "status": "pending"
@@ -1672,7 +2430,9 @@
     "status": "pending"
   },
   "anthropic.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for anthropic.com: HTTP Error 429: Too Many Requests",
+    "started": 1796998668,
+    "status": "error"
   },
   "anthropologycommons.com": {
     "status": "pending"
@@ -1721,6 +2481,11 @@
   },
   "anywhere.re": {
     "status": "pending"
+  },
+  "ao7ulnwxj5.execute-api.us-east-1.amazonaws.com": {
+    "error": "RuntimeError: crt.name lookup failed for ao7ulnwxj5.execute-api.us-east-1.amazonaws.com: HTTP Error 429: Too Many Requests",
+    "started": 1796998729,
+    "status": "error"
   },
   "aon.com": {
     "status": "pending"
@@ -1883,6 +2648,11 @@
   },
   "api-ukplatform.cbre": {
     "status": "pending"
+  },
+  "api-xperience.com": {
+    "error": "RuntimeError: crt.name lookup failed for api-xperience.com: HTTP Error 429: Too Many Requests",
+    "started": 1796998790,
+    "status": "error"
   },
   "api-zone-staging.aws": {
     "status": "pending"
@@ -2077,10 +2847,14 @@
     "status": "pending"
   },
   "apnic.foundation": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for apnic.foundation: HTTP Error 429: Too Many Requests",
+    "started": 1796998852,
+    "status": "error"
   },
   "apnic.net": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for apnic.net: HTTP Error 429: Too Many Requests",
+    "started": 1796998913,
+    "status": "error"
   },
   "apotheke.com": {
     "status": "pending"
@@ -2118,6 +2892,11 @@
   "appadvice.com": {
     "status": "pending"
   },
+  "appcorn.blocket": {
+    "error": "RuntimeError: crt.name lookup failed for appcorn.blocket: HTTP Error 429: Too Many Requests",
+    "started": 1796998973,
+    "status": "error"
+  },
   "appdproxytest.cbre": {
     "status": "pending"
   },
@@ -2136,11 +2915,18 @@
   "applause.com": {
     "status": "pending"
   },
+  "apple.com": {
+    "error": "RuntimeError: crt.name lookup failed for apple.com: HTTP Error 429: Too Many Requests",
+    "started": 1796999035,
+    "status": "error"
+  },
   "appletv.flickr": {
     "status": "pending"
   },
   "applevacations.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for applevacations.com: HTTP Error 429: Too Many Requests",
+    "started": 1796999095,
+    "status": "error"
   },
   "appliedhealthintelligence.ai": {
     "status": "pending"
@@ -2239,7 +3025,9 @@
     "status": "pending"
   },
   "aqtooling.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for aqtooling.com: HTTP Error 429: Too Many Requests",
+    "started": 1796999156,
+    "status": "error"
   },
   "aquabrowser.be": {
     "status": "pending"
@@ -2253,11 +3041,20 @@
   "aquiris.com": {
     "status": "pending"
   },
+  "aquiris.com.br": {
+    "error": "RuntimeError: crt.name lookup failed for aquiris.com.br: HTTP Error 429: Too Many Requests",
+    "started": 1796999218,
+    "status": "error"
+  },
   "aquiris.studio": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for aquiris.studio: HTTP Error 429: Too Many Requests",
+    "started": 1796999282,
+    "status": "error"
   },
   "aquiristech.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for aquiristech.com: HTTP Error 429: Too Many Requests",
+    "started": 1796999343,
+    "status": "error"
   },
   "aqwine.com": {
     "status": "pending"
@@ -2274,8 +3071,20 @@
   "arbeitenbeicoolblue.de": {
     "status": "pending"
   },
+  "arc.io": {
+    "error": "RuntimeError: crt.name lookup failed for arc.io: HTTP Error 429: Too Many Requests",
+    "started": 1796999404,
+    "status": "error"
+  },
   "arc.net": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for arc.net: HTTP Error 429: Too Many Requests",
+    "started": 1796999465,
+    "status": "error"
+  },
+  "arc.network": {
+    "error": "RuntimeError: crt.name lookup failed for arc.network: HTTP Error 429: Too Many Requests",
+    "started": 1796999526,
+    "status": "error"
   },
   "arcgis-cert-new-276364979.us": {
     "status": "pending"
@@ -2331,6 +3140,21 @@
   "areeba.com": {
     "status": "pending"
   },
+  "arena.net": {
+    "error": "RuntimeError: crt.name lookup failed for arena.net: HTTP Error 429: Too Many Requests",
+    "started": 1796999588,
+    "status": "error"
+  },
+  "arenanet.dev": {
+    "error": "RuntimeError: crt.name lookup failed for arenanet.dev: HTTP Error 429: Too Many Requests",
+    "started": 1796999649,
+    "status": "error"
+  },
+  "arenanetworks.com": {
+    "error": "RuntimeError: crt.name lookup failed for arenanetworks.com: HTTP Error 429: Too Many Requests",
+    "started": 1796999710,
+    "status": "error"
+  },
   "arganzuela.cbre": {
     "status": "pending"
   },
@@ -2355,11 +3179,18 @@
   "arkane.network": {
     "status": "pending"
   },
+  "arkm.com": {
+    "error": "RuntimeError: crt.name lookup failed for arkm.com: HTTP Error 429: Too Many Requests",
+    "started": 1796999771,
+    "status": "error"
+  },
   "arkmonitor.com": {
     "status": "pending"
   },
   "arkoselabs.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for arkoselabs.com: HTTP Error 429: Too Many Requests",
+    "started": 1796999832,
+    "status": "error"
   },
   "arlo.com": {
     "status": "pending"
@@ -2395,7 +3226,9 @@
     "status": "pending"
   },
   "artstation.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for artstation.com: HTTP Error 429: Too Many Requests",
+    "started": 1796999894,
+    "status": "error"
   },
   "arubainstanton.com": {
     "status": "pending"
@@ -2420,6 +3253,11 @@
   },
   "ascp.mtn": {
     "status": "pending"
+  },
+  "ashleymadison.com": {
+    "error": "RuntimeError: crt.name lookup failed for ashleymadison.com: HTTP Error 429: Too Many Requests",
+    "started": 1796999955,
+    "status": "error"
   },
   "asia.cbre": {
     "status": "pending"
@@ -2563,7 +3401,9 @@
     "status": "pending"
   },
   "astrogaming.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for astrogaming.com: HTTP Error 429: Too Many Requests",
+    "started": 1797000016,
+    "status": "error"
   },
   "astrolabeanalytica.com": {
     "status": "pending"
@@ -2605,7 +3445,9 @@
     "status": "pending"
   },
   "atairbnb.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for atairbnb.com: HTTP Error 429: Too Many Requests",
+    "started": 1797000077,
+    "status": "error"
   },
   "atalyte.com": {
     "status": "pending"
@@ -2665,10 +3507,14 @@
     "status": "pending"
   },
   "atlassian.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for atlassian.com: HTTP Error 429: Too Many Requests",
+    "started": 1797000139,
+    "status": "error"
   },
   "atlassian.net": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for atlassian.net: HTTP Error 429: Too Many Requests",
+    "started": 1797000202,
+    "status": "error"
   },
   "atlastunnel.com": {
     "status": "pending"
@@ -2698,7 +3544,9 @@
     "status": "pending"
   },
   "atspotify.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for atspotify.com: HTTP Error 429: Too Many Requests",
+    "started": 1797000263,
+    "status": "error"
   },
   "att.com": {
     "status": "pending"
@@ -2736,8 +3584,15 @@
   "au.host": {
     "status": "pending"
   },
+  "audible.com": {
+    "error": "RuntimeError: crt.name lookup failed for audible.com: HTTP Error 429: Too Many Requests",
+    "started": 1797000324,
+    "status": "error"
+  },
   "audicagame.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for audicagame.com: HTTP Error 429: Too Many Requests",
+    "started": 1797000385,
+    "status": "error"
   },
   "augenarztvergleich.ch": {
     "status": "pending"
@@ -2762,6 +3617,11 @@
   },
   "auriginonline.com": {
     "status": "pending"
+  },
+  "auroratechaward.com": {
+    "error": "RuntimeError: crt.name lookup failed for auroratechaward.com: HTTP Error 429: Too Many Requests",
+    "started": 1797000447,
+    "status": "error"
   },
   "aurory.io": {
     "status": "pending"
@@ -2839,7 +3699,9 @@
     "status": "pending"
   },
   "authorize.net": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for authorize.net: HTTP Error 429: Too Many Requests",
+    "started": 1797000508,
+    "status": "error"
   },
   "authorresolver.com": {
     "status": "pending"
@@ -2854,7 +3716,9 @@
     "status": "pending"
   },
   "authy.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for authy.com: HTTP Error 429: Too Many Requests",
+    "started": 1797000569,
+    "status": "error"
   },
   "auto-brandy.biz": {
     "status": "pending"
@@ -2873,6 +3737,11 @@
   },
   "autoiku.cbre": {
     "status": "pending"
+  },
+  "autokyc.com": {
+    "error": "RuntimeError: crt.name lookup failed for autokyc.com: HTTP Error 429: Too Many Requests",
+    "started": 1797000631,
+    "status": "error"
   },
   "automattic.com": {
     "status": "pending"
@@ -2933,6 +3802,16 @@
   },
   "avalara.net": {
     "status": "pending"
+  },
+  "avanza.se": {
+    "error": "RuntimeError: crt.name lookup failed for avanza.se: HTTP Error 429: Too Many Requests",
+    "started": 1797000693,
+    "status": "error"
+  },
+  "avanzabank.androidapplikation": {
+    "error": "RuntimeError: crt.name lookup failed for avanzabank.androidapplikation: HTTP Error 429: Too Many Requests",
+    "started": 1797000754,
+    "status": "error"
   },
   "avast.com": {
     "status": "pending"
@@ -3034,7 +3913,9 @@
     "status": "pending"
   },
   "avecspotify.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for avecspotify.com: HTTP Error 429: Too Many Requests",
+    "started": 1797000815,
+    "status": "error"
   },
   "aveda.it": {
     "status": "pending"
@@ -3163,7 +4044,9 @@
     "status": "pending"
   },
   "ayco.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for ayco.com: HTTP Error 429: Too Many Requests",
+    "started": 1797000876,
+    "status": "error"
   },
   "ayo.ba": {
     "status": "pending"
@@ -3244,13 +4127,17 @@
     "status": "pending"
   },
   "badoo.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for badoo.com: HTTP Error 429: Too Many Requests",
+    "started": 1797000937,
+    "status": "error"
   },
   "badoo.mobile": {
     "status": "pending"
   },
   "badoocdn.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for badoocdn.com: HTTP Error 429: Too Many Requests",
+    "started": 1797000999,
+    "status": "error"
   },
   "bae.cf": {
     "status": "pending"
@@ -3277,7 +4164,14 @@
     "status": "pending"
   },
   "ballistic.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for ballistic.com: HTTP Error 429: Too Many Requests",
+    "started": 1797001060,
+    "status": "error"
+  },
+  "ballistic.com.br": {
+    "error": "RuntimeError: crt.name lookup failed for ballistic.com.br: HTTP Error 429: Too Many Requests",
+    "started": 1797001121,
+    "status": "error"
   },
   "baltimore.cbre": {
     "status": "pending"
@@ -3348,6 +4242,11 @@
   "bampilotmapuserapi.cbre": {
     "status": "pending"
   },
+  "bamsec.com": {
+    "error": "RuntimeError: crt.name lookup failed for bamsec.com: HTTP Error 429: Too Many Requests",
+    "started": 1797001182,
+    "status": "error"
+  },
   "bamstaging.cbre": {
     "status": "pending"
   },
@@ -3402,6 +4301,11 @@
   "bancoitau.com": {
     "status": "pending"
   },
+  "bancoplata.mx": {
+    "error": "RuntimeError: crt.name lookup failed for bancoplata.mx: HTTP Error 429: Too Many Requests",
+    "started": 1797001244,
+    "status": "error"
+  },
   "bandcamp.com": {
     "status": "pending"
   },
@@ -3419,6 +4323,11 @@
   },
   "banfieldfoundation.org": {
     "status": "pending"
+  },
+  "bankaletihad.com": {
+    "error": "RuntimeError: crt.name lookup failed for bankaletihad.com: HTTP Error 429: Too Many Requests",
+    "started": 1797001305,
+    "status": "error"
   },
   "bankcovenant.com": {
     "checked": 2,
@@ -3439,17 +4348,32 @@
   "bankdebtreview.net": {
     "status": "pending"
   },
+  "bankera.com": {
+    "error": "RuntimeError: crt.name lookup failed for bankera.com: HTTP Error 429: Too Many Requests",
+    "started": 1797001367,
+    "status": "error"
+  },
   "bankful.com": {
     "status": "pending"
   },
   "bankinginsight.com": {
     "status": "pending"
   },
+  "bankinglab.com": {
+    "error": "RuntimeError: crt.name lookup failed for bankinglab.com: HTTP Error 429: Too Many Requests",
+    "started": 1797001428,
+    "status": "error"
+  },
   "bankline.com": {
     "status": "pending"
   },
   "bankmonitoringonline.com": {
     "status": "pending"
+  },
+  "baoliyun.com": {
+    "error": "RuntimeError: crt.name lookup failed for baoliyun.com: HTTP Error 429: Too Many Requests",
+    "started": 1797001490,
+    "status": "error"
   },
   "baplc.com": {
     "status": "pending"
@@ -3478,17 +4402,31 @@
   "base-mondelez-ag.fr": {
     "status": "pending"
   },
+  "base.app": {
+    "error": "RuntimeError: crt.name lookup failed for base.app: HTTP Error 429: Too Many Requests",
+    "started": 1797001551,
+    "status": "error"
+  },
   "base.org": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for base.org: HTTP Error 429: Too Many Requests",
+    "started": 1797001612,
+    "status": "error"
   },
   "basecamp.app": {
     "status": "pending"
   },
   "basecamp.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for basecamp.com: HTTP Error 429: Too Many Requests",
+    "started": 1797001673,
+    "status": "error"
   },
   "basecamphq.com": {
     "status": "pending"
+  },
+  "basescan.org": {
+    "error": "RuntimeError: crt.name lookup failed for basescan.org: HTTP Error 429: Too Many Requests",
+    "started": 1797001736,
+    "status": "error"
   },
   "baseutilisateurs-dev.cbre": {
     "status": "pending"
@@ -3535,6 +4473,11 @@
   "bayt.com": {
     "status": "pending"
   },
+  "baywheels.com": {
+    "error": "RuntimeError: crt.name lookup failed for baywheels.com: HTTP Error 429: Too Many Requests",
+    "started": 1797001797,
+    "status": "error"
+  },
   "baz-be.cbre": {
     "status": "pending"
   },
@@ -3574,8 +4517,25 @@
   "bbanalysis.com": {
     "status": "pending"
   },
+  "bbpos.com": {
+    "error": "RuntimeError: crt.name lookup failed for bbpos.com: HTTP Error 429: Too Many Requests",
+    "started": 1797001858,
+    "status": "error"
+  },
+  "bbpos.com.cn": {
+    "error": "RuntimeError: crt.name lookup failed for bbpos.com.cn: HTTP Error 429: Too Many Requests",
+    "started": 1797001920,
+    "status": "error"
+  },
+  "bbpos.com.hk": {
+    "error": "RuntimeError: crt.name lookup failed for bbpos.com.hk: HTTP Error 429: Too Many Requests",
+    "started": 1797001986,
+    "status": "error"
+  },
   "bbpress.org": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bbpress.org: HTTP Error 429: Too Many Requests",
+    "started": 1797002047,
+    "status": "error"
   },
   "bcbits.com": {
     "status": "pending"
@@ -3587,7 +4547,9 @@
     "status": "pending"
   },
   "bcny.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bcny.com: HTTP Error 429: Too Many Requests",
+    "started": 1797002114,
+    "status": "error"
   },
   "bcyearbook.com": {
     "status": "pending"
@@ -3620,13 +4582,20 @@
     "status": "pending"
   },
   "beachbound.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for beachbound.com: HTTP Error 429: Too Many Requests",
+    "started": 1797002176,
+    "status": "error"
   },
   "beacon.netflix": {
     "status": "pending"
   },
   "beamery.com": {
     "status": "pending"
+  },
+  "beamitmobile.com": {
+    "error": "RuntimeError: crt.name lookup failed for beamitmobile.com: HTTP Error 429: Too Many Requests",
+    "started": 1797002237,
+    "status": "error"
   },
   "bearflagrobotics.com": {
     "status": "pending"
@@ -3730,6 +4699,11 @@
   "beringuides.com": {
     "status": "pending"
   },
+  "beritaharian.sg": {
+    "error": "RuntimeError: crt.name lookup failed for beritaharian.sg: HTTP Error 429: Too Many Requests",
+    "started": 1797002298,
+    "status": "error"
+  },
   "bershka.cn": {
     "status": "pending"
   },
@@ -3743,7 +4717,9 @@
     "status": "pending"
   },
   "bestfiends.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bestfiends.com: HTTP Error 429: Too Many Requests",
+    "started": 1797002359,
+    "status": "error"
   },
   "beta.property": {
     "status": "pending"
@@ -3755,22 +4731,32 @@
     "status": "pending"
   },
   "betfair.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for betfair.com: HTTP Error 429: Too Many Requests",
+    "started": 1797002420,
+    "status": "error"
   },
   "betfair.es": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for betfair.es: HTTP Error 429: Too Many Requests",
+    "started": 1797002482,
+    "status": "error"
   },
   "betfair.exchange": {
     "status": "pending"
   },
   "betfair.it": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for betfair.it: HTTP Error 429: Too Many Requests",
+    "started": 1797002543,
+    "status": "error"
   },
   "betfair.ro": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for betfair.ro: HTTP Error 429: Too Many Requests",
+    "started": 1797002605,
+    "status": "error"
   },
   "betfair.se": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for betfair.se: HTTP Error 429: Too Many Requests",
+    "started": 1797002666,
+    "status": "error"
   },
   "bethmannbank.de": {
     "status": "pending"
@@ -3785,7 +4771,14 @@
     "status": "pending"
   },
   "betsharedservices.io": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for betsharedservices.io: HTTP Error 429: Too Many Requests",
+    "started": 1797002727,
+    "status": "error"
+  },
+  "betstars.betstars": {
+    "error": "RuntimeError: crt.name lookup failed for betstars.betstars: HTTP Error 429: Too Many Requests",
+    "started": 1797002788,
+    "status": "error"
   },
   "betteripprotectionthroughdeeperwebmining.biz": {
     "status": "pending"
@@ -3797,7 +4790,9 @@
     "status": "pending"
   },
   "betviewapi.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for betviewapi.com: HTTP Error 429: Too Many Requests",
+    "started": 1797002850,
+    "status": "error"
   },
   "beverlyhills.cbre": {
     "status": "pending"
@@ -3976,6 +4971,16 @@
   "billelmore.name": {
     "status": "pending"
   },
+  "bilt.com": {
+    "error": "RuntimeError: crt.name lookup failed for bilt.com: HTTP Error 429: Too Many Requests",
+    "started": 1797002918,
+    "status": "error"
+  },
+  "biltrewards.com": {
+    "error": "RuntimeError: crt.name lookup failed for biltrewards.com: HTTP Error 429: Too Many Requests",
+    "started": 1797002980,
+    "status": "error"
+  },
   "bimserver.org": {
     "status": "pending"
   },
@@ -3998,7 +5003,9 @@
     "status": "pending"
   },
   "bingoblitz.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bingoblitz.com: HTTP Error 429: Too Many Requests",
+    "started": 1797003041,
+    "status": "error"
   },
   "bingx.com": {
     "status": "pending"
@@ -4057,6 +5064,31 @@
   "bioinfogate.org": {
     "status": "pending"
   },
+  "biolibre.ar": {
+    "error": "RuntimeError: crt.name lookup failed for biolibre.ar: HTTP Error 429: Too Many Requests",
+    "started": 1797003102,
+    "status": "error"
+  },
+  "biolibre.cl": {
+    "error": "RuntimeError: crt.name lookup failed for biolibre.cl: HTTP Error 429: Too Many Requests",
+    "started": 1797003164,
+    "status": "error"
+  },
+  "biolibre.co": {
+    "error": "RuntimeError: crt.name lookup failed for biolibre.co: HTTP Error 429: Too Many Requests",
+    "started": 1797003225,
+    "status": "error"
+  },
+  "biolibre.mx": {
+    "error": "RuntimeError: crt.name lookup failed for biolibre.mx: HTTP Error 429: Too Many Requests",
+    "started": 1797003287,
+    "status": "error"
+  },
+  "biolivre.com.br": {
+    "error": "RuntimeError: crt.name lookup failed for biolivre.com.br: HTTP Error 429: Too Many Requests",
+    "started": 1797003348,
+    "status": "error"
+  },
   "biologicalabstracts.org": {
     "status": "pending"
   },
@@ -4097,7 +5129,9 @@
     "status": "pending"
   },
   "bionic.ai": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bionic.ai: HTTP Error 429: Too Many Requests",
+    "started": 1797003409,
+    "status": "error"
   },
   "biosis-select.org": {
     "status": "pending"
@@ -4214,7 +5248,9 @@
     "status": "pending"
   },
   "bitmoji.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bitmoji.com: HTTP Error 429: Too Many Requests",
+    "started": 1797003471,
+    "status": "error"
   },
   "bitoasis.net": {
     "status": "pending"
@@ -4229,7 +5265,9 @@
     "status": "pending"
   },
   "bitrise.io": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bitrise.io: HTTP Error 429: Too Many Requests",
+    "started": 1797003532,
+    "status": "error"
   },
   "bitrue.com": {
     "status": "pending"
@@ -4241,10 +5279,14 @@
     "status": "pending"
   },
   "bitstamp.net": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bitstamp.net: HTTP Error 429: Too Many Requests",
+    "started": 1797003593,
+    "status": "error"
   },
   "bitstrips.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bitstrips.com: HTTP Error 429: Too Many Requests",
+    "started": 1797003654,
+    "status": "error"
   },
   "bitwarden.com": {
     "status": "pending"
@@ -4292,16 +5334,22 @@
     "status": "pending"
   },
   "blendlabs.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for blendlabs.com: HTTP Error 429: Too Many Requests",
+    "started": 1797003715,
+    "status": "error"
   },
   "blincyto.fr": {
     "status": "pending"
   },
   "blinkforhome.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for blinkforhome.com: HTTP Error 429: Too Many Requests",
+    "started": 1797003777,
+    "status": "error"
   },
   "blinkit.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for blinkit.com: HTTP Error 429: Too Many Requests",
+    "started": 1797003840,
+    "status": "error"
   },
   "blinkit.support": {
     "status": "pending"
@@ -4321,6 +5369,11 @@
   "blockchain.info": {
     "status": "pending"
   },
+  "blocket.se": {
+    "error": "RuntimeError: crt.name lookup failed for blocket.se: HTTP Error 429: Too Many Requests",
+    "started": 1797003902,
+    "status": "error"
+  },
   "blockspring.com": {
     "status": "pending"
   },
@@ -4337,7 +5390,9 @@
     "status": "pending"
   },
   "blox.link": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for blox.link: HTTP Error 429: Too Many Requests",
+    "started": 1797003963,
+    "status": "error"
   },
   "bls-api-prod.cbre": {
     "status": "pending"
@@ -4396,8 +5451,15 @@
   "bluesky.cbre": {
     "status": "pending"
   },
+  "blueskyapi.com": {
+    "error": "RuntimeError: crt.name lookup failed for blueskyapi.com: HTTP Error 429: Too Many Requests",
+    "started": 1797004024,
+    "status": "error"
+  },
   "blueskytours.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for blueskytours.com: HTTP Error 429: Too Many Requests",
+    "started": 1797004085,
+    "status": "error"
   },
   "bluesnap.com": {
     "status": "pending"
@@ -4445,7 +5507,9 @@
     "status": "pending"
   },
   "boardkingsgame.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for boardkingsgame.com: HTTP Error 429: Too Many Requests",
+    "started": 1797004147,
+    "status": "error"
   },
   "boardmonitor.com": {
     "status": "pending"
@@ -4481,7 +5545,9 @@
     "status": "pending"
   },
   "bolsasymercados.es": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bolsasymercados.es: HTTP Error 429: Too Many Requests",
+    "started": 1797004208,
+    "status": "error"
   },
   "bombardier-alstom.fr": {
     "status": "pending"
@@ -4501,14 +5567,33 @@
   "bookabach.co": {
     "status": "pending"
   },
+  "bookabach.co.nz": {
+    "error": "RuntimeError: crt.name lookup failed for bookabach.co.nz: HTTP Error 429: Too Many Requests",
+    "started": 1797004269,
+    "status": "error"
+  },
   "bookbuyerinsight.com": {
     "status": "pending"
   },
+  "bookcameo.com": {
+    "error": "RuntimeError: crt.name lookup failed for bookcameo.com: HTTP Error 429: Too Many Requests",
+    "started": 1797004331,
+    "status": "error"
+  },
   "booking.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for booking.com: HTTP Error 429: Too Many Requests",
+    "started": 1797004392,
+    "status": "error"
+  },
+  "bookingholdings-coe.com": {
+    "error": "RuntimeError: crt.name lookup failed for bookingholdings-coe.com: HTTP Error 429: Too Many Requests",
+    "started": 1797004453,
+    "status": "error"
   },
   "bookingholdings.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bookingholdings.com: HTTP Error 429: Too Many Requests",
+    "started": 1797004514,
+    "status": "error"
   },
   "bookmarriott.com": {
     "status": "pending"
@@ -4526,7 +5611,9 @@
     "status": "pending"
   },
   "booktandl.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for booktandl.com: HTTP Error 429: Too Many Requests",
+    "started": 1797004576,
+    "status": "error"
   },
   "boomerangfrominstagram.fr": {
     "status": "pending"
@@ -4538,7 +5625,9 @@
     "status": "pending"
   },
   "booth.pm": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for booth.pm: HTTP Error 429: Too Many Requests",
+    "started": 1797004637,
+    "status": "error"
   },
   "boots.com": {
     "status": "pending"
@@ -4547,10 +5636,14 @@
     "status": "pending"
   },
   "boozt.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for boozt.com: HTTP Error 429: Too Many Requests",
+    "started": 1797004698,
+    "status": "error"
   },
   "booztlet.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for booztlet.com: HTTP Error 429: Too Many Requests",
+    "started": 1797004763,
+    "status": "error"
   },
   "bordeaux-pp.cbre": {
     "status": "pending"
@@ -4565,7 +5658,9 @@
     "status": "pending"
   },
   "boredapeyachtclub.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for boredapeyachtclub.com: HTTP Error 429: Too Many Requests",
+    "started": 1797004824,
+    "status": "error"
   },
   "borrowerportal.dev": {
     "status": "pending"
@@ -4706,7 +5801,14 @@
     "status": "pending"
   },
   "box.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for box.com: HTTP Error 429: Too Many Requests",
+    "started": 1797004885,
+    "status": "error"
+  },
+  "boxcloud.com": {
+    "error": "RuntimeError: crt.name lookup failed for boxcloud.com: HTTP Error 429: Too Many Requests",
+    "started": 1797004947,
+    "status": "error"
   },
   "boxug.com": {
     "status": "pending"
@@ -4748,19 +5850,27 @@
     "status": "pending"
   },
   "braintree-api.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for braintree-api.com: HTTP Error 429: Too Many Requests",
+    "started": 1797005009,
+    "status": "error"
   },
   "braintree.com": {
     "status": "pending"
   },
   "braintree.tools": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for braintree.tools: HTTP Error 429: Too Many Requests",
+    "started": 1797005070,
+    "status": "error"
   },
   "braintreegateway.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for braintreegateway.com: HTTP Error 429: Too Many Requests",
+    "started": 1797005132,
+    "status": "error"
   },
   "braintreepayments.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for braintreepayments.com: HTTP Error 429: Too Many Requests",
+    "started": 1797005193,
+    "status": "error"
   },
   "branch.io": {
     "status": "pending"
@@ -4788,6 +5898,11 @@
   },
   "brave.com": {
     "status": "pending"
+  },
+  "braze-dev.com": {
+    "error": "RuntimeError: crt.name lookup failed for braze-dev.com: HTTP Error 429: Too Many Requests",
+    "started": 1797005254,
+    "status": "error"
   },
   "brazilpecongress.com": {
     "status": "pending"
@@ -4823,7 +5938,9 @@
     "status": "pending"
   },
   "bridge.xyz": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bridge.xyz: HTTP Error 429: Too Many Requests",
+    "started": 1797005317,
+    "status": "error"
   },
   "briefe.io": {
     "status": "pending"
@@ -4900,6 +6017,11 @@
   "browser.cloud": {
     "status": "pending"
   },
+  "browserstack.com": {
+    "error": "RuntimeError: crt.name lookup failed for browserstack.com: HTTP Error 429: Too Many Requests",
+    "started": 1797005379,
+    "status": "error"
+  },
   "brumikobjavitel.sk": {
     "status": "pending"
   },
@@ -4922,7 +6044,9 @@
     "status": "pending"
   },
   "buckingfuggy.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for buckingfuggy.com: HTTP Error 429: Too Many Requests",
+    "started": 1797005440,
+    "status": "error"
   },
   "bucksense.com": {
     "status": "pending"
@@ -4931,7 +6055,14 @@
     "status": "pending"
   },
   "buddypress.org": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for buddypress.org: HTTP Error 429: Too Many Requests",
+    "started": 1797005501,
+    "status": "error"
+  },
+  "buddyprofits.com": {
+    "error": "RuntimeError: crt.name lookup failed for buddyprofits.com: HTTP Error 429: Too Many Requests",
+    "started": 1797005563,
+    "status": "error"
   },
   "budget-impact-models.co": {
     "status": "pending"
@@ -4940,13 +6071,22 @@
     "status": "pending"
   },
   "budgetair.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for budgetair.com: HTTP Error 429: Too Many Requests",
+    "started": 1797005624,
+    "status": "error"
   },
   "budgetimpactmodels.co": {
     "status": "pending"
   },
   "buffalo-ggn.net": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for buffalo-ggn.net: HTTP Error 429: Too Many Requests",
+    "started": 1797005694,
+    "status": "error"
+  },
+  "buffalo_studios.newflashbingo": {
+    "error": "RuntimeError: crt.name lookup failed for buffalo_studios.newflashbingo: HTTP Error 429: Too Many Requests",
+    "started": 1797005756,
+    "status": "error"
   },
   "bug-bounty.com": {
     "status": "pending"
@@ -5020,6 +6160,11 @@
   "buildinsight.cbre": {
     "status": "pending"
   },
+  "buildium.com": {
+    "error": "RuntimeError: crt.name lookup failed for buildium.com: HTTP Error 429: Too Many Requests",
+    "started": 1797005817,
+    "status": "error"
+  },
   "buildkite.com": {
     "status": "pending"
   },
@@ -5038,11 +6183,18 @@
   "bullsheet.me": {
     "status": "pending"
   },
+  "bumba.global": {
+    "error": "RuntimeError: crt.name lookup failed for bumba.global: HTTP Error 429: Too Many Requests",
+    "started": 1797005878,
+    "status": "error"
+  },
   "bumble.app": {
     "status": "pending"
   },
   "bumble.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bumble.com: HTTP Error 429: Too Many Requests",
+    "started": 1797005940,
+    "status": "error"
   },
   "bumblebff.app": {
     "status": "pending"
@@ -5066,10 +6218,17 @@
     "status": "pending"
   },
   "buschgardens.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for buschgardens.com: HTTP Error 429: Too Many Requests",
+    "started": 1797006001,
+    "status": "error"
   },
   "business.booking": {
     "status": "pending"
+  },
+  "business.shopping": {
+    "error": "RuntimeError: crt.name lookup failed for business.shopping: HTTP Error 429: Too Many Requests",
+    "started": 1797006062,
+    "status": "error"
   },
   "businessanalytics2.cbre": {
     "status": "pending"
@@ -5079,6 +6238,11 @@
   },
   "businessinsights.cbre": {
     "status": "pending"
+  },
+  "businesstimes.com.sg": {
+    "error": "RuntimeError: crt.name lookup failed for businesstimes.com.sg: HTTP Error 429: Too Many Requests",
+    "started": 1797006123,
+    "status": "error"
   },
   "businessusa.gov": {
     "status": "pending"
@@ -5098,6 +6262,21 @@
   "buyamerican.gov": {
     "status": "pending"
   },
+  "buzzfeed.com": {
+    "error": "RuntimeError: crt.name lookup failed for buzzfeed.com: HTTP Error 429: Too Many Requests",
+    "started": 1797006185,
+    "status": "error"
+  },
+  "buzzfeednews.com": {
+    "error": "RuntimeError: crt.name lookup failed for buzzfeednews.com: HTTP Error 429: Too Many Requests",
+    "started": 1797006246,
+    "status": "error"
+  },
+  "bvgonline.ch": {
+    "error": "RuntimeError: crt.name lookup failed for bvgonline.ch: HTTP Error 429: Too Many Requests",
+    "started": 1797006307,
+    "status": "error"
+  },
   "bvsnet.com": {
     "status": "pending"
   },
@@ -5105,22 +6284,40 @@
     "status": "pending"
   },
   "byairbnb.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for byairbnb.com: HTTP Error 429: Too Many Requests",
+    "started": 1797006369,
+    "status": "error"
   },
   "bybit.app": {
     "status": "pending"
   },
   "bybit.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bybit.com: HTTP Error 429: Too Many Requests",
+    "started": 1797006430,
+    "status": "error"
+  },
+  "bybit.eu": {
+    "error": "RuntimeError: crt.name lookup failed for bybit.eu: HTTP Error 429: Too Many Requests",
+    "started": 1797006493,
+    "status": "error"
+  },
+  "bybit.tr": {
+    "error": "RuntimeError: crt.name lookup failed for bybit.tr: HTTP Error 429: Too Many Requests",
+    "started": 1797006554,
+    "status": "error"
   },
   "bybitglobal.com": {
     "status": "pending"
   },
   "bykea.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bykea.com: HTTP Error 429: Too Many Requests",
+    "started": 1797006615,
+    "status": "error"
   },
   "bykea.net": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for bykea.net: HTTP Error 429: Too Many Requests",
+    "started": 1797006676,
+    "status": "error"
   },
   "bykea.pk": {
     "status": "pending"
@@ -5128,14 +6325,28 @@
   "bynocrit.com": {
     "status": "pending"
   },
+  "byreal.io": {
+    "error": "RuntimeError: crt.name lookup failed for byreal.io: HTTP Error 429: Too Many Requests",
+    "started": 1797006738,
+    "status": "error"
+  },
   "byspotify.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for byspotify.com: HTTP Error 429: Too Many Requests",
+    "started": 1797006800,
+    "status": "error"
   },
   "byte-stack.net": {
     "status": "pending"
   },
+  "byteintlapi.com": {
+    "error": "RuntimeError: crt.name lookup failed for byteintlapi.com: HTTP Error 429: Too Many Requests",
+    "started": 1797006861,
+    "status": "error"
+  },
   "byteoversea.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for byteoversea.com: HTTP Error 429: Too Many Requests",
+    "started": 1797006923,
+    "status": "error"
   },
   "byteplus.com": {
     "findings": 0,
@@ -5205,6 +6416,11 @@
   },
   "ca.capitalone": {
     "status": "pending"
+  },
+  "ca.koho": {
+    "error": "RuntimeError: crt.name lookup failed for ca.koho: HTTP Error 429: Too Many Requests",
+    "started": 1797006984,
+    "status": "error"
   },
   "cablex.ch": {
     "status": "pending"
@@ -5300,7 +6516,9 @@
     "status": "pending"
   },
   "caesarsgames.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for caesarsgames.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007045,
+    "status": "error"
   },
   "cainiao.com": {
     "status": "pending"
@@ -5336,7 +6554,9 @@
     "status": "pending"
   },
   "callsign.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for callsign.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007106,
+    "status": "error"
   },
   "callstats.io": {
     "status": "pending"
@@ -5367,6 +6587,11 @@
   },
   "camelotukbidcolimited.com": {
     "status": "pending"
+  },
+  "cameo.com": {
+    "error": "RuntimeError: crt.name lookup failed for cameo.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007168,
+    "status": "error"
   },
   "campaign.cbre": {
     "status": "pending"
@@ -5400,6 +6625,11 @@
   },
   "canadapost-postescanada.ca": {
     "status": "pending"
+  },
+  "canalyst.com": {
+    "error": "RuntimeError: crt.name lookup failed for canalyst.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007228,
+    "status": "error"
   },
   "canaryhas.com": {
     "status": "pending"
@@ -5437,6 +6667,16 @@
   "cao.gov": {
     "status": "pending"
   },
+  "capcut.com": {
+    "error": "RuntimeError: crt.name lookup failed for capcut.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007290,
+    "status": "error"
+  },
+  "capcutapi.com": {
+    "error": "RuntimeError: crt.name lookup failed for capcutapi.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007351,
+    "status": "error"
+  },
   "capital-center.com": {
     "status": "pending"
   },
@@ -5453,13 +6693,17 @@
     "status": "pending"
   },
   "capitalone.ca": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for capitalone.ca: HTTP Error 429: Too Many Requests",
+    "started": 1797007412,
+    "status": "error"
   },
   "capitalone.co": {
     "status": "pending"
   },
   "capitalone.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for capitalone.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007475,
+    "status": "error"
   },
   "capitalone.uk": {
     "status": "pending"
@@ -5468,10 +6712,14 @@
     "status": "pending"
   },
   "capitalonegslbex.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for capitalonegslbex.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007536,
+    "status": "error"
   },
   "capitaloneshopping.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for capitaloneshopping.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007597,
+    "status": "error"
   },
   "capitalprofile.co": {
     "status": "pending"
@@ -5509,8 +6757,15 @@
   "captcha-delivery.com": {
     "status": "pending"
   },
+  "captivateiq.com": {
+    "error": "RuntimeError: crt.name lookup failed for captivateiq.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007658,
+    "status": "error"
+  },
   "capturingreality.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for capturingreality.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007720,
+    "status": "error"
   },
   "capturis.com": {
     "status": "pending"
@@ -5554,11 +6809,28 @@
   "carlivate.com": {
     "status": "pending"
   },
+  "carnival.com": {
+    "error": "RuntimeError: crt.name lookup failed for carnival.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007781,
+    "status": "error"
+  },
+  "carnival.com.au": {
+    "error": "RuntimeError: crt.name lookup failed for carnival.com.au: HTTP Error 429: Too Many Requests",
+    "started": 1797007842,
+    "status": "error"
+  },
+  "carnivalcorp.com": {
+    "error": "RuntimeError: crt.name lookup failed for carnivalcorp.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007903,
+    "status": "error"
+  },
   "carousell.com": {
     "status": "pending"
   },
   "carrentals.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for carrentals.com: HTTP Error 429: Too Many Requests",
+    "started": 1797007965,
+    "status": "error"
   },
   "cars.booking": {
     "status": "pending"
@@ -5624,7 +6896,9 @@
     "status": "pending"
   },
   "cb.dev": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cb.dev: HTTP Error 429: Too Many Requests",
+    "started": 1797008026,
+    "status": "error"
   },
   "cbca.gov": {
     "status": "pending"
@@ -5663,7 +6937,9 @@
     "status": "pending"
   },
   "cbhq.net": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cbhq.net: HTTP Error 429: Too Many Requests",
+    "started": 1797008087,
+    "status": "error"
   },
   "cbib.biz": {
     "status": "pending"
@@ -6535,6 +7811,11 @@
   "certinia.com": {
     "status": "pending"
   },
+  "certos.com": {
+    "error": "RuntimeError: crt.name lookup failed for certos.com: HTTP Error 429: Too Many Requests",
+    "started": 1797008148,
+    "status": "error"
+  },
   "certs-test-ssl-basic.com": {
     "status": "pending"
   },
@@ -6725,31 +8006,50 @@
     "status": "pending"
   },
   "chatdate.app": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for chatdate.app: HTTP Error 429: Too Many Requests",
+    "started": 1797008209,
+    "status": "error"
+  },
+  "chatspot.ai": {
+    "error": "RuntimeError: crt.name lookup failed for chatspot.ai: HTTP Error 429: Too Many Requests",
+    "started": 1797008271,
+    "status": "error"
   },
   "chaturbate.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for chaturbate.com: HTTP Error 429: Too Many Requests",
+    "started": 1797008332,
+    "status": "error"
   },
   "chauffeur-uber.fr": {
     "status": "pending"
   },
   "cheapcaribbean.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cheapcaribbean.com: HTTP Error 429: Too Many Requests",
+    "started": 1797008393,
+    "status": "error"
   },
   "cheapflights.co": {
     "status": "pending"
   },
   "cheapflights.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cheapflights.com: HTTP Error 429: Too Many Requests",
+    "started": 1797008454,
+    "status": "error"
   },
   "cheaptickets.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cheaptickets.com: HTTP Error 429: Too Many Requests",
+    "started": 1797008515,
+    "status": "error"
   },
   "cheaptickets.nl": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cheaptickets.nl: HTTP Error 429: Too Many Requests",
+    "started": 1797008576,
+    "status": "error"
   },
   "checkfelix.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for checkfelix.com: HTTP Error 429: Too Many Requests",
+    "started": 1797008637,
+    "status": "error"
   },
   "checkhq.com": {
     "status": "pending"
@@ -6800,7 +8100,9 @@
     "status": "pending"
   },
   "chiatest.net": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for chiatest.net: HTTP Error 429: Too Many Requests",
+    "started": 1797008699,
+    "status": "error"
   },
   "chicago.cbre": {
     "status": "pending"
@@ -6858,6 +8160,11 @@
   },
   "chromewebstore.google": {
     "status": "pending"
+  },
+  "chrono24.com": {
+    "error": "RuntimeError: crt.name lookup failed for chrono24.com: HTTP Error 429: Too Many Requests",
+    "started": 1797008760,
+    "status": "error"
   },
   "chronobank.io": {
     "status": "pending"
@@ -6917,10 +8224,14 @@
     "status": "pending"
   },
   "circle.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for circle.com: HTTP Error 429: Too Many Requests",
+    "started": 1797008822,
+    "status": "error"
   },
   "circolocorecords.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for circolocorecords.com: HTTP Error 429: Too Many Requests",
+    "started": 1797008884,
+    "status": "error"
   },
   "cirrus.abb": {
     "status": "pending"
@@ -6933,6 +8244,11 @@
   },
   "cirsci.org": {
     "status": "pending"
+  },
+  "cirtuo.com": {
+    "error": "RuntimeError: crt.name lookup failed for cirtuo.com: HTTP Error 429: Too Many Requests",
+    "started": 1797008945,
+    "status": "error"
   },
   "cisa.com": {
     "status": "pending"
@@ -7049,7 +8365,9 @@
     "status": "pending"
   },
   "citrixworkspacesapi.net": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for citrixworkspacesapi.net: HTTP Error 429: Too Many Requests",
+    "started": 1797009006,
+    "status": "error"
   },
   "citushealth.ca": {
     "status": "pending"
@@ -7070,7 +8388,9 @@
     "status": "pending"
   },
   "citymapper.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for citymapper.com: HTTP Error 429: Too Many Requests",
+    "started": 1797009068,
+    "status": "error"
   },
   "citymesh-connect.be": {
     "status": "pending"
@@ -7987,6 +9307,11 @@
   "clariwate.com": {
     "status": "pending"
   },
+  "claromoto.ch": {
+    "error": "RuntimeError: crt.name lookup failed for claromoto.ch: HTTP Error 429: Too Many Requests",
+    "started": 1797009129,
+    "status": "error"
+  },
   "clarovate.com": {
     "status": "pending"
   },
@@ -8012,7 +9337,9 @@
     "status": "pending"
   },
   "claude.ai": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for claude.ai: HTTP Error 429: Too Many Requests",
+    "started": 1797009191,
+    "status": "error"
   },
   "clavirate.com": {
     "status": "pending"
@@ -8020,11 +9347,21 @@
   "clawreport.com": {
     "status": "pending"
   },
+  "clay.earth": {
+    "error": "RuntimeError: crt.name lookup failed for clay.earth: HTTP Error 429: Too Many Requests",
+    "started": 1797009253,
+    "status": "error"
+  },
   "cleanergy.com": {
     "status": "pending"
   },
   "cleanergy.ph": {
     "status": "pending"
+  },
+  "cleanmymac.com": {
+    "error": "RuntimeError: crt.name lookup failed for cleanmymac.com: HTTP Error 429: Too Many Requests",
+    "started": 1797009334,
+    "status": "error"
   },
   "clearavate.com": {
     "status": "pending"
@@ -8037,6 +9374,11 @@
   },
   "clearivate.com": {
     "status": "pending"
+  },
+  "clearme.com": {
+    "error": "RuntimeError: crt.name lookup failed for clearme.com: HTTP Error 429: Too Many Requests",
+    "started": 1797009395,
+    "status": "error"
   },
   "clearpay.co": {
     "status": "pending"
@@ -8061,6 +9403,11 @@
   },
   "click.marketing": {
     "status": "pending"
+  },
+  "click4riches.com": {
+    "error": "RuntimeError: crt.name lookup failed for click4riches.com: HTTP Error 429: Too Many Requests",
+    "started": 1797009457,
+    "status": "error"
   },
   "clickhou.se": {
     "status": "pending"
@@ -8119,6 +9466,11 @@
   "clifbar.se": {
     "status": "pending"
   },
+  "clinbase.com": {
+    "error": "RuntimeError: crt.name lookup failed for clinbase.com: HTTP Error 429: Too Many Requests",
+    "started": 1797009518,
+    "status": "error"
+  },
   "clinical.study": {
     "status": "pending"
   },
@@ -8144,7 +9496,9 @@
     "status": "pending"
   },
   "cloud.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cloud.com: HTTP Error 429: Too Many Requests",
+    "started": 1797009579,
+    "status": "error"
   },
   "cloud.gov": {
     "status": "pending"
@@ -8171,19 +9525,30 @@
     "status": "pending"
   },
   "cloudflare.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cloudflare.com: HTTP Error 429: Too Many Requests",
+    "started": 1797009640,
+    "status": "error"
   },
   "cloudflarepartners.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cloudflarepartners.com: HTTP Error 429: Too Many Requests",
+    "started": 1797009701,
+    "status": "error"
   },
   "cloudflarewarp.com": {
     "status": "pending"
   },
   "cloudflareworkers.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for cloudflareworkers.com: HTTP Error 429: Too Many Requests",
+    "started": 1797009763,
+    "status": "error"
   },
   "cloudfront.net": {
     "status": "pending"
+  },
+  "cloudimperiumgames.com": {
+    "error": "RuntimeError: crt.name lookup failed for cloudimperiumgames.com: HTTP Error 429: Too Many Requests",
+    "started": 1797009824,
+    "status": "error"
   },
   "cloudops-atlantis.cbre": {
     "status": "pending"
@@ -8232,6 +9597,11 @@
   },
   "clubhouseapi.com": {
     "status": "pending"
+  },
+  "clubsextury21.com": {
+    "error": "RuntimeError: crt.name lookup failed for clubsextury21.com: HTTP Error 429: Too Many Requests",
+    "started": 1797009886,
+    "status": "error"
   },
   "clv-uc.com": {
     "status": "pending"
@@ -8350,13 +9720,19 @@
     "status": "pending"
   },
   "coda.io": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for coda.io: HTTP Error 429: Too Many Requests",
+    "started": 1797009947,
+    "status": "error"
   },
   "codacontent.io": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for codacontent.io: HTTP Error 429: Too Many Requests",
+    "started": 1797010009,
+    "status": "error"
   },
   "codahosted.io": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for codahosted.io: HTTP Error 429: Too Many Requests",
+    "started": 1797010070,
+    "status": "error"
   },
   "code.flickr": {
     "status": "pending"
@@ -8421,11 +9797,18 @@
   "coiffeurvergleich.ch": {
     "status": "pending"
   },
+  "coinbase-corp.com": {
+    "error": "RuntimeError: crt.name lookup failed for coinbase-corp.com: HTTP Error 429: Too Many Requests",
+    "started": 1797010131,
+    "status": "error"
+  },
   "coinbase.android": {
     "status": "pending"
   },
   "coinbase.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for coinbase.com: HTTP Error 429: Too Many Requests",
+    "started": 1797010193,
+    "status": "error"
   },
   "coinbase.pm": {
     "status": "pending"
@@ -8484,6 +9867,11 @@
   "coinspot.com": {
     "status": "pending"
   },
+  "coinspot.com.au": {
+    "error": "RuntimeError: crt.name lookup failed for coinspot.com.au: HTTP Error 429: Too Many Requests",
+    "started": 1797010254,
+    "status": "error"
+  },
   "coldrivertax.com": {
     "status": "pending"
   },
@@ -8521,7 +9909,9 @@
     "status": "pending"
   },
   "coloros.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for coloros.com: HTTP Error 429: Too Many Requests",
+    "started": 1797010316,
+    "status": "error"
   },
   "columbia.cbre": {
     "status": "pending"
@@ -8749,7 +10139,9 @@
     "status": "pending"
   },
   "compass.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for compass.com: HTTP Error 429: Too Many Requests",
+    "started": 1797010377,
+    "status": "error"
   },
   "comperemedia.com": {
     "status": "pending"
@@ -8982,6 +10374,11 @@
   "confluence.cbre": {
     "status": "pending"
   },
+  "connect-visit.com": {
+    "error": "RuntimeError: crt.name lookup failed for connect-visit.com: HTTP Error 429: Too Many Requests",
+    "started": 1797010438,
+    "status": "error"
+  },
   "connect.gov": {
     "status": "pending"
   },
@@ -9191,6 +10588,11 @@
   },
   "coral.co": {
     "status": "pending"
+  },
+  "coralogix.com": {
+    "error": "RuntimeError: crt.name lookup failed for coralogix.com: HTTP Error 429: Too Many Requests",
+    "started": 1797010499,
+    "status": "error"
   },
   "corcoran.com": {
     "status": "pending"
@@ -9468,6 +10870,11 @@
   "cosstores.com": {
     "status": "pending"
   },
+  "costacrociere.it": {
+    "error": "RuntimeError: crt.name lookup failed for costacrociere.it: HTTP Error 429: Too Many Requests",
+    "started": 1797010561,
+    "status": "error"
+  },
   "costargw-dev.cbre": {
     "status": "pending"
   },
@@ -9528,8 +10935,15 @@
   "cotedor.com": {
     "status": "pending"
   },
+  "cougarlife.com": {
+    "error": "RuntimeError: crt.name lookup failed for cougarlife.com: HTTP Error 429: Too Many Requests",
+    "started": 1797010622,
+    "status": "error"
+  },
   "counter-strike.net": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for counter-strike.net: HTTP Error 429: Too Many Requests",
+    "started": 1797010683,
+    "status": "error"
   },
   "countrytravelreports.biz": {
     "status": "pending"
@@ -9542,6 +10956,41 @@
   },
   "countrytravelreports.org": {
     "status": "pending"
+  },
+  "coupa.com": {
+    "error": "RuntimeError: crt.name lookup failed for coupa.com: HTTP Error 429: Too Many Requests",
+    "started": 1797010745,
+    "status": "error"
+  },
+  "coupadev.com": {
+    "error": "RuntimeError: crt.name lookup failed for coupadev.com: HTTP Error 429: Too Many Requests",
+    "started": 1797010806,
+    "status": "error"
+  },
+  "coupahost.com": {
+    "error": "RuntimeError: crt.name lookup failed for coupahost.com: HTTP Error 429: Too Many Requests",
+    "started": 1797010867,
+    "status": "error"
+  },
+  "coupainvoicesmash.com": {
+    "error": "RuntimeError: crt.name lookup failed for coupainvoicesmash.com: HTTP Error 429: Too Many Requests",
+    "started": 1797010929,
+    "status": "error"
+  },
+  "coupang.com": {
+    "error": "RuntimeError: crt.name lookup failed for coupang.com: HTTP Error 429: Too Many Requests",
+    "started": 1797010991,
+    "status": "error"
+  },
+  "coupangcorp.com": {
+    "error": "RuntimeError: crt.name lookup failed for coupangcorp.com: HTTP Error 429: Too Many Requests",
+    "started": 1797011052,
+    "status": "error"
+  },
+  "coupangls.com": {
+    "error": "RuntimeError: crt.name lookup failed for coupangls.com: HTTP Error 429: Too Many Requests",
+    "started": 1797011113,
+    "status": "error"
   },
   "coupons.kiwi": {
     "status": "pending"
@@ -10425,6 +11874,11 @@
   "credicardhall.com": {
     "status": "pending"
   },
+  "credify.tech": {
+    "error": "RuntimeError: crt.name lookup failed for credify.tech: HTTP Error 429: Too Many Requests",
+    "started": 1797011174,
+    "status": "error"
+  },
   "credipronto.com": {
     "status": "pending"
   },
@@ -10435,13 +11889,22 @@
     "status": "pending"
   },
   "creditkarma.ca": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for creditkarma.ca: HTTP Error 429: Too Many Requests",
+    "started": 1797011236,
+    "status": "error"
   },
   "creditkarma.co": {
     "status": "pending"
   },
+  "creditkarma.co.uk": {
+    "error": "RuntimeError: crt.name lookup failed for creditkarma.co.uk: HTTP Error 429: Too Many Requests",
+    "started": 1797011297,
+    "status": "error"
+  },
   "creditkarma.com": {
-    "status": "pending"
+    "error": "RuntimeError: crt.name lookup failed for creditkarma.com: HTTP Error 429: Too Many Requests",
+    "started": 1797011359,
+    "status": "error"
   },
   "creditkarma.mobile": {
     "status": "pending"
@@ -10514,6 +11977,11 @@
   },
   "crmusuat.cbre": {
     "status": "pending"
+  },
+  "cronos.org": {
+    "error": "RuntimeError: crt.name lookup failed for cronos.org: HTTP Error 429: Too Many Requests",
+    "started": 1797011420,
+    "status": "error"
   },
   "crossclip.com": {
     "status": "pending"
@@ -10641,6 +12109,9 @@
   "csaproquest.org": {
     "status": "pending"
   },
+  "csconnect.org": {
+    "status": "pending"
+  },
   "csg.cbre": {
     "status": "pending"
   },
@@ -10737,6 +12208,9 @@
   "cumulusfire.net": {
     "status": "pending"
   },
+  "cunard.com": {
+    "status": "pending"
+  },
   "cups.online": {
     "status": "pending"
   },
@@ -10744,6 +12218,9 @@
     "status": "pending"
   },
   "curabill.ch": {
+    "status": "pending"
+  },
+  "curative.com": {
     "status": "pending"
   },
   "curl.se": {
@@ -10884,6 +12361,9 @@
   "cybersport.ru": {
     "status": "pending"
   },
+  "cylog.io": {
+    "status": "pending"
+  },
   "cylon.com": {
     "status": "pending"
   },
@@ -10960,6 +12440,9 @@
     "status": "pending"
   },
   "dailymotion.com": {
+    "status": "pending"
+  },
+  "dailypay.com": {
     "status": "pending"
   },
   "daimler.com": {
@@ -11209,6 +12692,12 @@
     "status": "pending"
   },
   "db.dev": {
+    "status": "pending"
+  },
+  "dba.android": {
+    "status": "pending"
+  },
+  "dba.dk": {
     "status": "pending"
   },
   "dbc-9a3f8ed1-7608.cloud": {
@@ -11535,6 +13024,9 @@
   "delfrana.com": {
     "status": "pending"
   },
+  "delhaize.be": {
+    "status": "pending"
+  },
   "deliciousbrains.com": {
     "status": "pending"
   },
@@ -11736,10 +13228,16 @@
   "deribit.com": {
     "status": "pending"
   },
+  "deriv.ae": {
+    "status": "pending"
+  },
   "deriv.cloud": {
     "status": "pending"
   },
   "deriv.com": {
+    "status": "pending"
+  },
+  "deriv.exchange": {
     "status": "pending"
   },
   "derivws.com": {
@@ -12258,6 +13756,9 @@
   "diabetes.study": {
     "status": "pending"
   },
+  "diabrowser.com": {
+    "status": "pending"
+  },
   "diagrams.fr": {
     "status": "pending"
   },
@@ -12348,7 +13849,13 @@
   "dibz.co": {
     "status": "pending"
   },
+  "dibz.co.uk": {
+    "status": "pending"
+  },
   "dice.free": {
+    "status": "pending"
+  },
+  "dicey.com": {
     "status": "pending"
   },
   "dicom.cl": {
@@ -12358,6 +13865,9 @@
     "status": "pending"
   },
   "diedrichroasters.com": {
+    "status": "pending"
+  },
+  "digigamma.com": {
     "status": "pending"
   },
   "digit.co": {
@@ -12388,6 +13898,9 @@
     "status": "pending"
   },
   "digitalcensus.com": {
+    "status": "pending"
+  },
+  "digitalcontrolroom.com": {
     "status": "pending"
   },
   "digitaldashboard.gov": {
@@ -12430,6 +13943,9 @@
     "status": "pending"
   },
   "digitalpartners.mtn": {
+    "status": "pending"
+  },
+  "diil.ee": {
     "status": "pending"
   },
   "dimension-next.cbre": {
@@ -12867,6 +14383,12 @@
   "donuts.inc": {
     "status": "pending"
   },
+  "doordash.com": {
+    "status": "pending"
+  },
+  "doordash.doordashconsumer": {
+    "status": "pending"
+  },
   "doppler.com": {
     "status": "pending"
   },
@@ -12888,13 +14410,37 @@
   "dotgov.gov": {
     "status": "pending"
   },
+  "doublefs.com": {
+    "status": "pending"
+  },
   "doubletreehi.fr": {
     "status": "pending"
   },
   "dovechocolate.com": {
     "status": "pending"
   },
+  "dox.pub": {
+    "status": "pending"
+  },
+  "doximity-staging.services": {
+    "status": "pending"
+  },
+  "doximity.com": {
+    "status": "pending"
+  },
+  "dpd.co.uk": {
+    "status": "pending"
+  },
+  "dpdgroup.co.uk": {
+    "status": "pending"
+  },
+  "dpdgroup.driver": {
+    "status": "pending"
+  },
   "dpdhl.com": {
+    "status": "pending"
+  },
+  "dpfriday.com": {
     "status": "pending"
   },
   "dpgmedia.be": {
@@ -13278,6 +14824,9 @@
   "duckduckgo.mobile": {
     "status": "pending"
   },
+  "duel.com": {
+    "status": "pending"
+  },
   "dune.com": {
     "status": "pending"
   },
@@ -13288,6 +14837,9 @@
     "status": "pending"
   },
   "duocircle.com": {
+    "status": "pending"
+  },
+  "duokan.com": {
     "status": "pending"
   },
   "duplo.de": {
@@ -13347,7 +14899,49 @@
   "dyson.co": {
     "status": "pending"
   },
+  "dyson.co.il": {
+    "status": "pending"
+  },
+  "dyson.co.jp": {
+    "status": "pending"
+  },
+  "dyson.co.kr": {
+    "status": "pending"
+  },
+  "dyson.co.nz": {
+    "status": "pending"
+  },
+  "dyson.co.th": {
+    "status": "pending"
+  },
+  "dyson.co.uk": {
+    "status": "pending"
+  },
+  "dyson.co.za": {
+    "status": "pending"
+  },
   "dyson.com": {
+    "status": "pending"
+  },
+  "dyson.com.au": {
+    "status": "pending"
+  },
+  "dyson.com.ee": {
+    "status": "pending"
+  },
+  "dyson.com.mx": {
+    "status": "pending"
+  },
+  "dyson.com.ro": {
+    "status": "pending"
+  },
+  "dyson.com.sg": {
+    "status": "pending"
+  },
+  "dyson.com.tr": {
+    "status": "pending"
+  },
+  "dyson.com.ua": {
     "status": "pending"
   },
   "dyson.cz": {
@@ -13512,6 +15106,9 @@
   "eassessment.monash": {
     "status": "pending"
   },
+  "eastpak.com": {
+    "status": "pending"
+  },
   "easy.ac": {
     "status": "pending"
   },
@@ -13600,6 +15197,9 @@
     "status": "pending"
   },
   "ecerm.cbre": {
+    "status": "pending"
+  },
+  "ecgh.dk": {
     "status": "pending"
   },
   "echo.us": {
@@ -13711,6 +15311,9 @@
     "status": "pending"
   },
   "edition.in": {
+    "status": "pending"
+  },
+  "editionhotels.com": {
     "status": "pending"
   },
   "editorial.one": {
@@ -13935,13 +15538,70 @@
   "ejendomme.cbre": {
     "status": "pending"
   },
+  "ela.st": {
+    "status": "pending"
+  },
   "elastic.co": {
+    "status": "pending"
+  },
+  "elastic.dev": {
+    "status": "pending"
+  },
+  "elastic.wtf": {
+    "status": "pending"
+  },
+  "elasticacademy.com": {
+    "status": "pending"
+  },
+  "elasticaccelerationzone.co": {
+    "status": "pending"
+  },
+  "elasticapm.co": {
+    "status": "pending"
+  },
+  "elasticbeats.wtf": {
+    "status": "pending"
+  },
+  "elasticcloud.wtf": {
+    "status": "pending"
+  },
+  "elasticgov.com": {
+    "status": "pending"
+  },
+  "elasticloud.wtf": {
     "status": "pending"
   },
   "elasticnet.co": {
     "status": "pending"
   },
+  "elasticon.co": {
+    "status": "pending"
+  },
+  "elasticon.com": {
+    "status": "pending"
+  },
+  "elasticpartneracademy.com": {
+    "status": "pending"
+  },
+  "elasticps.co": {
+    "status": "pending"
+  },
   "elasticsearch.cn": {
+    "status": "pending"
+  },
+  "elasticsearch.com": {
+    "status": "pending"
+  },
+  "elasticsearch.fr": {
+    "status": "pending"
+  },
+  "elasticsearch.jp": {
+    "status": "pending"
+  },
+  "elasticsearch.org": {
+    "status": "pending"
+  },
+  "elasticsearch.wtf": {
     "status": "pending"
   },
   "elavon.fr": {
@@ -13951,6 +15611,9 @@
     "status": "pending"
   },
   "elb.us": {
+    "status": "pending"
+  },
+  "elb.us-east-1.amazonaws.com": {
     "status": "pending"
   },
   "elcompanies.com": {
@@ -14068,6 +15731,21 @@
     "status": "pending"
   },
   "elibrarytracker.com": {
+    "status": "pending"
+  },
+  "eligible.com": {
+    "status": "pending"
+  },
+  "eligibleapi.com": {
+    "status": "pending"
+  },
+  "elisa.ee": {
+    "status": "pending"
+  },
+  "elisa.fi": {
+    "status": "pending"
+  },
+  "elisaviihde.fi": {
     "status": "pending"
   },
   "eliteis.com": {
@@ -14535,6 +16213,9 @@
   "epicgames.dev": {
     "status": "pending"
   },
+  "epicgames.net": {
+    "status": "pending"
+  },
   "epicswag.com": {
     "status": "pending"
   },
@@ -14548,6 +16229,12 @@
     "status": "pending"
   },
   "eprize.com": {
+    "status": "pending"
+  },
+  "eqbank.ca": {
+    "status": "pending"
+  },
+  "eqbank.eqbank": {
     "status": "pending"
   },
   "equifax.ca": {
@@ -14629,6 +16316,9 @@
     "status": "pending"
   },
   "erpbinotification.cbre": {
+    "status": "pending"
+  },
+  "erv.ch": {
     "status": "pending"
   },
   "es-dis.net": {
@@ -14793,6 +16483,9 @@
   "estathe.it": {
     "status": "pending"
   },
+  "estccdn.com": {
+    "status": "pending"
+  },
   "esteelauder.com": {
     "status": "pending"
   },
@@ -14841,6 +16534,9 @@
   "eteachers.com": {
     "status": "pending"
   },
+  "eternal.com": {
+    "status": "pending"
+  },
   "ethereum.org": {
     "status": "pending"
   },
@@ -14863,6 +16559,9 @@
     "status": "pending"
   },
   "etorox.com": {
+    "status": "pending"
+  },
+  "etos.nl": {
     "status": "pending"
   },
   "etreasuryweb.com": {
@@ -15283,6 +16982,9 @@
   "exoderil.ca": {
     "status": "pending"
   },
+  "exodus-movement.exodus": {
+    "status": "pending"
+  },
   "exodus.com": {
     "status": "pending"
   },
@@ -15293,6 +16995,9 @@
     "status": "pending"
   },
   "exoscale.com": {
+    "status": "pending"
+  },
+  "expedia-aarp.com": {
     "status": "pending"
   },
   "expedia.co": {
@@ -15317,6 +17022,9 @@
     "status": "pending"
   },
   "expediataap.com": {
+    "status": "pending"
+  },
+  "expediataaprewards.com": {
     "status": "pending"
   },
   "experian-uk.cbre": {
@@ -15457,6 +17165,9 @@
   "facebookiq.fr": {
     "status": "pending"
   },
+  "faceueditor.com": {
+    "status": "pending"
+  },
   "facilitysource.com": {
     "status": "pending"
   },
@@ -15497,6 +17208,12 @@
     "status": "pending"
   },
   "famecoretail.com": {
+    "status": "pending"
+  },
+  "famedigital.com": {
+    "status": "pending"
+  },
+  "famesupport.com": {
     "status": "pending"
   },
   "familu.lu": {
@@ -15599,6 +17316,9 @@
     "status": "pending"
   },
   "fastreport2.cbre": {
+    "status": "pending"
+  },
+  "fastretailing.com": {
     "status": "pending"
   },
   "fasttrack.it": {
@@ -15730,6 +17450,9 @@
   "feednews.com": {
     "status": "pending"
   },
+  "feeld.co": {
+    "status": "pending"
+  },
   "feldentertainment.fr": {
     "status": "pending"
   },
@@ -15803,6 +17526,9 @@
     "status": "pending"
   },
   "fi.abb": {
+    "status": "pending"
+  },
+  "fi.spankki": {
     "status": "pending"
   },
   "fictionconnection.com": {
@@ -16021,13 +17747,28 @@
   "finmark.com": {
     "status": "pending"
   },
+  "finn.android": {
+    "status": "pending"
+  },
+  "finn.no": {
+    "status": "pending"
+  },
   "finnair.com": {
+    "status": "pending"
+  },
+  "finnairshop.com": {
+    "status": "pending"
+  },
+  "finntech.no": {
     "status": "pending"
   },
   "finra.org": {
     "status": "pending"
   },
   "finsoftware.com": {
+    "status": "pending"
+  },
+  "finto.io": {
     "status": "pending"
   },
   "finuatren.cbre": {
@@ -16198,10 +17939,16 @@
   "flights.com": {
     "status": "pending"
   },
+  "flipkart.com": {
+    "status": "pending"
+  },
   "flipkey.com": {
     "status": "pending"
   },
   "flipsnack.com": {
+    "status": "pending"
+  },
+  "flo.health": {
     "status": "pending"
   },
   "flooredproducts.cbre": {
@@ -16381,6 +18128,9 @@
   "foodpanda.tw": {
     "status": "pending"
   },
+  "foodstorm.com": {
+    "status": "pending"
+  },
   "foody.com": {
     "status": "pending"
   },
@@ -16546,6 +18296,9 @@
   "fredericksburg.cbre": {
     "status": "pending"
   },
+  "free-now.com": {
+    "status": "pending"
+  },
   "freehand.gmbh": {
     "status": "pending"
   },
@@ -16616,6 +18369,9 @@
     "status": "pending"
   },
   "frontegg.com": {
+    "status": "pending"
+  },
+  "frontgatetickets.com": {
     "status": "pending"
   },
   "frontiera-dr.cbre": {
@@ -16771,6 +18527,12 @@
   "funyuns.com": {
     "status": "pending"
   },
+  "furycloud.io": {
+    "status": "pending"
+  },
+  "furydocs.io": {
+    "status": "pending"
+  },
   "fusion.org": {
     "status": "pending"
   },
@@ -16811,6 +18573,15 @@
     "status": "pending"
   },
   "gainsboroughhardware.com": {
+    "status": "pending"
+  },
+  "galaxy.com": {
+    "status": "pending"
+  },
+  "galaxydigital.io": {
+    "status": "pending"
+  },
+  "gall.nl": {
     "status": "pending"
   },
   "gallileo-frankfurt.com": {
@@ -16856,6 +18627,18 @@
     "status": "pending"
   },
   "gamma.nl": {
+    "status": "pending"
+  },
+  "gammaapis.com": {
+    "status": "pending"
+  },
+  "gammacdn.com": {
+    "status": "pending"
+  },
+  "gammaesecure.com": {
+    "status": "pending"
+  },
+  "gammastats.com": {
     "status": "pending"
   },
   "garage-vergleich.ch": {
@@ -17152,6 +18935,12 @@
   "genetec.com": {
     "status": "pending"
   },
+  "geneva-staging.chat": {
+    "status": "pending"
+  },
+  "geneva-staging.com": {
+    "status": "pending"
+  },
   "gengtigers.nba": {
     "status": "pending"
   },
@@ -17245,6 +19034,9 @@
   "gethealthbase.com": {
     "status": "pending"
   },
+  "gethornet.com": {
+    "status": "pending"
+  },
   "gethypr.com": {
     "status": "pending"
   },
@@ -17269,6 +19061,9 @@
   "getofficial.co": {
     "status": "pending"
   },
+  "getorigen.com": {
+    "status": "pending"
+  },
   "getpocket.com": {
     "status": "pending"
   },
@@ -17282,6 +19077,9 @@
     "status": "pending"
   },
   "getsoulboost.com": {
+    "status": "pending"
+  },
+  "getsurenow.com": {
     "status": "pending"
   },
   "gettrademarkcopy.com": {
@@ -17342,6 +19140,9 @@
     "status": "pending"
   },
   "giadinhcosy.vn": {
+    "status": "pending"
+  },
+  "giantfood.com": {
     "status": "pending"
   },
   "giftcards.marriott": {
@@ -17656,6 +19457,9 @@
   "gm.com": {
     "status": "pending"
   },
+  "gmacplus.ch": {
+    "status": "pending"
+  },
   "gmelius.com": {
     "status": "pending"
   },
@@ -17962,6 +19766,9 @@
   "gravatar.com": {
     "status": "pending"
   },
+  "gravie.com": {
+    "status": "pending"
+  },
   "grc-aacg.mtn": {
     "status": "pending"
   },
@@ -18076,7 +19883,13 @@
   "grok.com": {
     "status": "pending"
   },
+  "grokipedia.com": {
+    "status": "pending"
+  },
   "groovehq.com": {
+    "status": "pending"
+  },
+  "groq.com": {
     "status": "pending"
   },
   "grossman.cbre": {
@@ -18172,6 +19985,9 @@
   "gtp.tech": {
     "status": "pending"
   },
+  "gu-global.com": {
+    "status": "pending"
+  },
   "gu-vergleich.ch": {
     "status": "pending"
   },
@@ -18200,6 +20016,12 @@
     "status": "pending"
   },
   "guildofguardians.com": {
+    "status": "pending"
+  },
+  "guildwars.com": {
+    "status": "pending"
+  },
+  "guildwars2.com": {
     "status": "pending"
   },
   "gun.cl": {
@@ -18454,6 +20276,9 @@
   "hackerone-ext-content.com": {
     "status": "pending"
   },
+  "hackerone-us-west-2-production-attachments.s3.us-west-2.amazonaws.com": {
+    "status": "pending"
+  },
   "hackerone-user-content.com": {
     "status": "pending"
   },
@@ -18482,6 +20307,9 @@
     "status": "pending"
   },
   "hagiegear.com": {
+    "status": "pending"
+  },
+  "halara.com": {
     "status": "pending"
   },
   "halborn.com": {
@@ -18520,7 +20348,13 @@
   "hannaandersson.fr": {
     "status": "pending"
   },
+  "hannaford.com": {
+    "status": "pending"
+  },
   "hanuta.de": {
+    "status": "pending"
+  },
+  "happening.dev": {
     "status": "pending"
   },
   "happy.tools": {
@@ -18569,6 +20403,9 @@
     "status": "pending"
   },
   "hautarztvergleich.ch": {
+    "status": "pending"
+  },
+  "haveafling.s3.amazonaws.com": {
     "status": "pending"
   },
   "hawkstalon.nba": {
@@ -18638,6 +20475,9 @@
     "status": "pending"
   },
   "health.flickr": {
+    "status": "pending"
+  },
+  "healthadvances.com": {
     "status": "pending"
   },
   "healthandpharmainsight.com": {
@@ -18757,6 +20597,9 @@
   "hellofax.com": {
     "status": "pending"
   },
+  "hellopublic.com": {
+    "status": "pending"
+  },
   "hellorory.com": {
     "status": "pending"
   },
@@ -18764,6 +20607,9 @@
     "status": "pending"
   },
   "helloworks.com": {
+    "status": "pending"
+  },
+  "helmutlang.com": {
     "status": "pending"
   },
   "help.cbre": {
@@ -18779,6 +20625,30 @@
     "status": "pending"
   },
   "help.netflix": {
+    "status": "pending"
+  },
+  "helvetia.at": {
+    "status": "pending"
+  },
+  "helvetia.ch": {
+    "status": "pending"
+  },
+  "helvetia.com": {
+    "status": "pending"
+  },
+  "helvetia.de": {
+    "status": "pending"
+  },
+  "helvetia.es": {
+    "status": "pending"
+  },
+  "helvetia.fr": {
+    "status": "pending"
+  },
+  "helvetia.group": {
+    "status": "pending"
+  },
+  "helvetia.it": {
     "status": "pending"
   },
   "here.com": {
@@ -18835,6 +20705,9 @@
   "hertz.io": {
     "status": "pending"
   },
+  "hev.cloud": {
+    "status": "pending"
+  },
   "hex-rays.com": {
     "status": "pending"
   },
@@ -18851,6 +20724,9 @@
     "status": "pending"
   },
   "heyfiesta.com": {
+    "status": "pending"
+  },
+  "heytap.com": {
     "status": "pending"
   },
   "hfl3.com": {
@@ -18872,6 +20748,9 @@
     "status": "pending"
   },
   "hhapps.net": {
+    "status": "pending"
+  },
+  "hhc247.org": {
     "status": "pending"
   },
   "hhcareers.com": {
@@ -18953,6 +20832,9 @@
     "status": "pending"
   },
   "hipercard.com": {
+    "status": "pending"
+  },
+  "hiperos.com": {
     "status": "pending"
   },
   "hiretech.com": {
@@ -19060,6 +20942,9 @@
   "hmh-direct.com": {
     "status": "pending"
   },
+  "hmh247.org": {
+    "status": "pending"
+  },
   "hmhdr.com": {
     "status": "pending"
   },
@@ -19105,6 +20990,9 @@
   "holidaysnacking.ca": {
     "status": "pending"
   },
+  "hollandamerica.com": {
+    "status": "pending"
+  },
   "hollisterco.com": {
     "status": "pending"
   },
@@ -19141,10 +21029,16 @@
   "hongkongcms.cbre": {
     "status": "pending"
   },
+  "hongyuanib.com": {
+    "status": "pending"
+  },
   "honolulu.cbre": {
     "status": "pending"
   },
   "honorshi.fr": {
+    "status": "pending"
+  },
+  "hookupdating.mobi": {
     "status": "pending"
   },
   "horeko.com": {
@@ -19159,10 +21053,19 @@
   "horizonchase.com": {
     "status": "pending"
   },
+  "horizonchase.com.br": {
+    "status": "pending"
+  },
   "horizonchaseturbo.com": {
     "status": "pending"
   },
   "horizons.cbre": {
+    "status": "pending"
+  },
+  "hornet.com": {
+    "status": "pending"
+  },
+  "hornetclaim.com": {
     "status": "pending"
   },
   "hornetsvenomgt.nba": {
@@ -19247,6 +21150,9 @@
     "status": "pending"
   },
   "hotornot.com": {
+    "status": "pending"
+  },
+  "hotshoppeservices.com": {
     "status": "pending"
   },
   "hotspot.cbre": {
@@ -19393,6 +21299,9 @@
   "htsi-al.com": {
     "status": "pending"
   },
+  "http1mustdie.com": {
+    "status": "pending"
+  },
   "hu-sbc1.cbre": {
     "status": "pending"
   },
@@ -19429,6 +21338,9 @@
   "hubspot.com": {
     "status": "pending"
   },
+  "hubspot.net": {
+    "status": "pending"
+  },
   "hubspotemail.net": {
     "status": "pending"
   },
@@ -19436,6 +21348,24 @@
     "status": "pending"
   },
   "hubspotpagebuilder.eu": {
+    "status": "pending"
+  },
+  "hudapp.com": {
+    "status": "pending"
+  },
+  "huddatingapp.com": {
+    "status": "pending"
+  },
+  "huffingtonpost.com": {
+    "status": "pending"
+  },
+  "huffpo.net": {
+    "status": "pending"
+  },
+  "huffpost.com": {
+    "status": "pending"
+  },
+  "huffpost.net": {
     "status": "pending"
   },
   "hukitchen.co": {
@@ -19454,6 +21384,9 @@
     "status": "pending"
   },
   "hungerstation.com": {
+    "status": "pending"
+  },
+  "hungrygowhere.com": {
     "status": "pending"
   },
   "hunter.io": {
@@ -19496,6 +21429,9 @@
     "status": "pending"
   },
   "huurderportaal.cbre": {
+    "status": "pending"
+  },
+  "hwz24a6nmk.execute-api.us-east-1.amazonaws.com": {
     "status": "pending"
   },
   "hxfive.com": {
@@ -19556,6 +21492,9 @@
     "status": "pending"
   },
   "hypr.one": {
+    "status": "pending"
+  },
+  "hyprunlock.exe": {
     "status": "pending"
   },
   "i-bcg.co": {
@@ -19678,6 +21617,9 @@
   "ibwc.gov": {
     "status": "pending"
   },
+  "icebreaker.com": {
+    "status": "pending"
+  },
   "icg.cbre": {
     "status": "pending"
   },
@@ -19769,6 +21711,9 @@
     "status": "pending"
   },
   "idrac.com": {
+    "status": "pending"
+  },
+  "idsec-stg.com": {
     "status": "pending"
   },
   "idtec.com": {
@@ -20662,6 +22607,9 @@
   "innovatorscloud.technology": {
     "status": "pending"
   },
+  "innovexperiments.com": {
+    "status": "pending"
+  },
   "inovel.app": {
     "status": "pending"
   },
@@ -20704,6 +22652,9 @@
   "insight.cbre": {
     "status": "pending"
   },
+  "insight.io": {
+    "status": "pending"
+  },
   "insight.ly": {
     "status": "pending"
   },
@@ -20722,7 +22673,13 @@
   "insights.cbre": {
     "status": "pending"
   },
+  "insomnia.rest": {
+    "status": "pending"
+  },
   "inspectiv.com": {
+    "status": "pending"
+  },
+  "inspectorio.com": {
     "status": "pending"
   },
   "inspire-dev.com": {
@@ -20774,6 +22731,9 @@
     "status": "pending"
   },
   "insuletid.com": {
+    "status": "pending"
+  },
+  "insuritly.com": {
     "status": "pending"
   },
   "inta.cbre": {
@@ -21052,6 +23012,9 @@
   "invisioncommunity.com": {
     "status": "pending"
   },
+  "invisionu.education": {
+    "status": "pending"
+  },
   "ion.itau": {
     "status": "pending"
   },
@@ -21089,6 +23052,9 @@
     "status": "pending"
   },
   "iopropertyservices.cbre": {
+    "status": "pending"
+  },
+  "ios.wallet": {
     "status": "pending"
   },
   "iota.org": {
@@ -21658,6 +23624,9 @@
   "irfansalim.net": {
     "status": "pending"
   },
+  "iron.xyz": {
+    "status": "pending"
+  },
   "ironcorelabs.com": {
     "status": "pending"
   },
@@ -21976,6 +23945,9 @@
   "ismythesishotornot.com": {
     "status": "pending"
   },
+  "isnssdk.com": {
+    "status": "pending"
+  },
   "isonas.com": {
     "status": "pending"
   },
@@ -22171,6 +24143,9 @@
   "itunes.apple": {
     "status": "pending"
   },
+  "itv.com": {
+    "status": "pending"
+  },
   "itv7.itv": {
     "status": "pending"
   },
@@ -22235,6 +24210,12 @@
     "status": "pending"
   },
   "jandjgcs.com": {
+    "status": "pending"
+  },
+  "jansport.co.il": {
+    "status": "pending"
+  },
+  "jansport.com": {
     "status": "pending"
   },
   "japanconverts.com": {
@@ -22489,6 +24470,9 @@
   "joinclubhouse.com": {
     "status": "pending"
   },
+  "joinmarriottbonvoy.com": {
+    "status": "pending"
+  },
   "jointeffortsrheum.ca": {
     "status": "pending"
   },
@@ -22576,6 +24560,9 @@
   "jovemdefuturo.org": {
     "status": "pending"
   },
+  "joyn.de": {
+    "status": "pending"
+  },
   "jp-sbc1.cbre": {
     "status": "pending"
   },
@@ -22616,6 +24603,9 @@
     "status": "pending"
   },
   "judge.me": {
+    "status": "pending"
+  },
+  "judgeme.dev": {
     "status": "pending"
   },
   "jumbojr.com": {
@@ -22745,6 +24735,9 @@
     "status": "pending"
   },
   "kasten.io": {
+    "status": "pending"
+  },
+  "kayak.ai": {
     "status": "pending"
   },
   "kayak.android": {
@@ -22909,6 +24902,9 @@
   "khealth.us": {
     "status": "pending"
   },
+  "kibana.wtf": {
+    "status": "pending"
+  },
   "kidneytransplant.ca": {
     "status": "pending"
   },
@@ -22981,6 +24977,18 @@
   "kinvitar.ca": {
     "status": "pending"
   },
+  "kipling-il.co.il": {
+    "status": "pending"
+  },
+  "kipling.com": {
+    "status": "pending"
+  },
+  "kipling.com.hk": {
+    "status": "pending"
+  },
+  "kipling.com.sg": {
+    "status": "pending"
+  },
   "kit.ag": {
     "status": "pending"
   },
@@ -23039,6 +25047,12 @@
     "status": "pending"
   },
   "klarna.com": {
+    "status": "pending"
+  },
+  "klarna.net": {
+    "status": "pending"
+  },
+  "klarnacdn.net": {
     "status": "pending"
   },
   "klausapp.com": {
@@ -23212,6 +25226,9 @@
   "krisp.ai": {
     "status": "pending"
   },
+  "kronor.io": {
+    "status": "pending"
+  },
   "kruidvat.be": {
     "status": "pending"
   },
@@ -23236,6 +25253,9 @@
   "kube.news": {
     "status": "pending"
   },
+  "kubernetes-csi.github.io": {
+    "status": "pending"
+  },
   "kubernetes.io": {
     "status": "pending"
   },
@@ -23258,6 +25278,9 @@
     "status": "pending"
   },
   "kuwait.cbre": {
+    "status": "pending"
+  },
+  "kvh2y6t5qh.execute-api.us-east-1.amazonaws.com": {
     "status": "pending"
   },
   "kvstitle.com": {
@@ -23452,7 +25475,13 @@
   "lastminute.co": {
     "status": "pending"
   },
+  "lastminute.co.nz": {
+    "status": "pending"
+  },
   "lastminute.com": {
+    "status": "pending"
+  },
+  "lastminute.com.au": {
     "status": "pending"
   },
   "lasvegas.cbre": {
@@ -23674,6 +25703,9 @@
   "lemlist.com": {
     "status": "pending"
   },
+  "lemon8-app.com": {
+    "status": "pending"
+  },
   "lemonsqueezy.com": {
     "status": "pending"
   },
@@ -23887,6 +25919,9 @@
   "linepluscorp.com": {
     "status": "pending"
   },
+  "lineup.com.mx": {
+    "status": "pending"
+  },
   "link.agency": {
     "status": "pending"
   },
@@ -23983,6 +26018,9 @@
   "list-uk.com": {
     "status": "pending"
   },
+  "list-v2--netlify-plugins.netlify.app": {
+    "status": "pending"
+  },
   "list.es": {
     "status": "pending"
   },
@@ -24034,6 +26072,9 @@
   "listspa.it": {
     "status": "pending"
   },
+  "litix.io": {
+    "status": "pending"
+  },
   "littlebrowniebakers.com": {
     "status": "pending"
   },
@@ -24047,6 +26088,15 @@
     "status": "pending"
   },
   "littlewoods-idcheck.capitalone": {
+    "status": "pending"
+  },
+  "livenation.co.uk": {
+    "status": "pending"
+  },
+  "livenation.com": {
+    "status": "pending"
+  },
+  "livenation.me": {
     "status": "pending"
   },
   "liveplan.com": {
@@ -24068,6 +26118,9 @@
     "status": "pending"
   },
   "lkminnovations.com": {
+    "status": "pending"
+  },
+  "llama.ai": {
     "status": "pending"
   },
   "lmapi.cbre": {
@@ -24175,6 +26228,9 @@
   "logicool.co": {
     "status": "pending"
   },
+  "logicool.co.jp": {
+    "status": "pending"
+  },
   "login-4ngbets.us": {
     "status": "pending"
   },
@@ -24217,6 +26273,9 @@
   "logitech.com": {
     "status": "pending"
   },
+  "logitech.com.cn": {
+    "status": "pending"
+  },
   "logitech.io": {
     "status": "pending"
   },
@@ -24227,6 +26286,9 @@
     "status": "pending"
   },
   "logitechg.com": {
+    "status": "pending"
+  },
+  "logitechg.com.cn": {
     "status": "pending"
   },
   "logitechgchallenge.com": {
@@ -24247,6 +26309,12 @@
   "logs.fr": {
     "status": "pending"
   },
+  "logstash.net": {
+    "status": "pending"
+  },
+  "logstash.wtf": {
+    "status": "pending"
+  },
   "lojadesegurositau.com": {
     "status": "pending"
   },
@@ -24254,6 +26322,9 @@
     "status": "pending"
   },
   "lokaler.cbre": {
+    "status": "pending"
+  },
+  "lol.onevone": {
     "status": "pending"
   },
   "lonestarcell.com": {
@@ -24329,6 +26400,9 @@
     "status": "pending"
   },
   "louisvuitton.com": {
+    "status": "pending"
+  },
+  "lovense.com": {
     "status": "pending"
   },
   "lowes.android": {
@@ -24553,6 +26627,21 @@
   "lv.com": {
     "status": "pending"
   },
+  "lyft-corp.net": {
+    "status": "pending"
+  },
+  "lyft.com": {
+    "status": "pending"
+  },
+  "lyft.net": {
+    "status": "pending"
+  },
+  "lyftbusiness.com": {
+    "status": "pending"
+  },
+  "lyftmail.com": {
+    "status": "pending"
+  },
   "lyncadmin.cbre": {
     "status": "pending"
   },
@@ -24598,6 +26687,9 @@
   "m.shop": {
     "status": "pending"
   },
+  "m10s.io": {
+    "status": "pending"
+  },
   "ma.cbre": {
     "status": "pending"
   },
@@ -24614,6 +26706,9 @@
     "status": "pending"
   },
   "mackeeper.com": {
+    "status": "pending"
+  },
+  "macpaw.com": {
     "status": "pending"
   },
   "mactag.com": {
@@ -24781,6 +26876,9 @@
   "manage.nba": {
     "status": "pending"
   },
+  "managebuilding.com": {
+    "status": "pending"
+  },
   "managedcare-consulting.com": {
     "status": "pending"
   },
@@ -24811,6 +26909,9 @@
   "mandareach.com": {
     "status": "pending"
   },
+  "mandsopticians.com": {
+    "status": "pending"
+  },
   "manhattanresearch.com": {
     "status": "pending"
   },
@@ -24824,6 +26925,12 @@
     "status": "pending"
   },
   "manhattenresearch.com": {
+    "status": "pending"
+  },
+  "manscaped.com": {
+    "status": "pending"
+  },
+  "manscaped.io": {
     "status": "pending"
   },
   "manscriptcentral.com": {
@@ -25046,6 +27153,9 @@
     "status": "pending"
   },
   "marcus.co": {
+    "status": "pending"
+  },
+  "marcus.co.uk": {
     "status": "pending"
   },
   "marcus.com": {
@@ -25678,6 +27788,27 @@
   "markrnonitor.com": {
     "status": "pending"
   },
+  "marksandspencer.com": {
+    "status": "pending"
+  },
+  "marksandspencer.com.tr": {
+    "status": "pending"
+  },
+  "marksandspencer.gr": {
+    "status": "pending"
+  },
+  "marksandspencer.in": {
+    "status": "pending"
+  },
+  "marksandspencer.ma": {
+    "status": "pending"
+  },
+  "marksandspencerfood.gr": {
+    "status": "pending"
+  },
+  "marksandspencerschooluniform.gr": {
+    "status": "pending"
+  },
   "marksearch.co": {
     "status": "pending"
   },
@@ -25804,6 +27935,9 @@
   "mastercard.us": {
     "status": "pending"
   },
+  "masterclass.com": {
+    "status": "pending"
+  },
   "masterclub.ca": {
     "status": "pending"
   },
@@ -25880,6 +28014,9 @@
     "status": "pending"
   },
   "maxcdn.fr": {
+    "status": "pending"
+  },
+  "maxi.rs": {
     "status": "pending"
   },
   "maximo.cbre": {
@@ -26011,6 +28148,9 @@
   "mediatonic.co": {
     "status": "pending"
   },
+  "mediatonic.co.uk": {
+    "status": "pending"
+  },
   "medicalconnector.ch": {
     "status": "pending"
   },
@@ -26044,10 +28184,25 @@
   "medium.com": {
     "status": "pending"
   },
+  "mee6.xyz": {
+    "status": "pending"
+  },
   "meebits.app": {
     "status": "pending"
   },
   "meechum.netflix": {
+    "status": "pending"
+  },
+  "meesho.com": {
+    "status": "pending"
+  },
+  "meesho.io": {
+    "status": "pending"
+  },
+  "meeshoapi.com": {
+    "status": "pending"
+  },
+  "meeshosupply.com": {
     "status": "pending"
   },
   "meet.cbre": {
@@ -26066,6 +28221,9 @@
     "status": "pending"
   },
   "meetmynewpet.com": {
+    "status": "pending"
+  },
+  "mega-image.ro": {
     "status": "pending"
   },
   "mega.cbre": {
@@ -26087,6 +28245,15 @@
     "status": "pending"
   },
   "melcohits.com": {
+    "status": "pending"
+  },
+  "meliplay.com.ar": {
+    "status": "pending"
+  },
+  "meliplay.com.pe": {
+    "status": "pending"
+  },
+  "meliplay.com.uy": {
     "status": "pending"
   },
   "melonapp.com": {
@@ -26125,19 +28292,109 @@
   "meraki.com": {
     "status": "pending"
   },
+  "mercadobackoffice.com": {
+    "status": "pending"
+  },
   "mercadolibre.cl": {
+    "status": "pending"
+  },
+  "mercadolibre.co.cr": {
     "status": "pending"
   },
   "mercadolibre.com": {
     "status": "pending"
   },
+  "mercadolibre.com.ar": {
+    "status": "pending"
+  },
+  "mercadolibre.com.bo": {
+    "status": "pending"
+  },
+  "mercadolibre.com.co": {
+    "status": "pending"
+  },
+  "mercadolibre.com.do": {
+    "status": "pending"
+  },
+  "mercadolibre.com.ec": {
+    "status": "pending"
+  },
+  "mercadolibre.com.gt": {
+    "status": "pending"
+  },
+  "mercadolibre.com.hn": {
+    "status": "pending"
+  },
+  "mercadolibre.com.mx": {
+    "status": "pending"
+  },
+  "mercadolibre.com.ni": {
+    "status": "pending"
+  },
+  "mercadolibre.com.pa": {
+    "status": "pending"
+  },
+  "mercadolibre.com.pe": {
+    "status": "pending"
+  },
+  "mercadolibre.com.py": {
+    "status": "pending"
+  },
+  "mercadolibre.com.sv": {
+    "status": "pending"
+  },
+  "mercadolibre.com.uy": {
+    "status": "pending"
+  },
   "mercadolivre.com": {
+    "status": "pending"
+  },
+  "mercadolivre.com.br": {
     "status": "pending"
   },
   "mercadopago.cl": {
     "status": "pending"
   },
   "mercadopago.com": {
+    "status": "pending"
+  },
+  "mercadopago.com.ar": {
+    "status": "pending"
+  },
+  "mercadopago.com.br": {
+    "status": "pending"
+  },
+  "mercadopago.com.co": {
+    "status": "pending"
+  },
+  "mercadopago.com.ec": {
+    "status": "pending"
+  },
+  "mercadopago.com.mx": {
+    "status": "pending"
+  },
+  "mercadopago.com.pe": {
+    "status": "pending"
+  },
+  "mercadopago.com.uy": {
+    "status": "pending"
+  },
+  "mercadopago.com.ve": {
+    "status": "pending"
+  },
+  "mercadoplay.co": {
+    "status": "pending"
+  },
+  "mercadoplay.com.pe": {
+    "status": "pending"
+  },
+  "mercadoplay.com.uy": {
+    "status": "pending"
+  },
+  "mercadoplay.pe": {
+    "status": "pending"
+  },
+  "mercadoplay.uy": {
     "status": "pending"
   },
   "mercadoshops.cl": {
@@ -26212,6 +28469,9 @@
   "metaclarivate.net": {
     "status": "pending"
   },
+  "metamask.github.io": {
+    "status": "pending"
+  },
   "metamask.io": {
     "status": "pending"
   },
@@ -26248,7 +28508,13 @@
   "metrics.int": {
     "status": "pending"
   },
+  "metrocompetitions.com": {
+    "status": "pending"
+  },
   "metroconnect.app": {
+    "status": "pending"
+  },
+  "metronome.com": {
     "status": "pending"
   },
   "metropolder.com": {
@@ -26269,10 +28535,16 @@
   "mezclaydisfruta.com": {
     "status": "pending"
   },
+  "mezmo.com": {
+    "status": "pending"
+  },
   "mfa.cbre": {
     "status": "pending"
   },
   "mfadr.cbre": {
+    "status": "pending"
+  },
+  "mgbcareconnect.org": {
     "status": "pending"
   },
   "mgm.app": {
@@ -26288,6 +28560,9 @@
     "status": "pending"
   },
   "mi-activesync.cbre": {
+    "status": "pending"
+  },
+  "mi.cn": {
     "status": "pending"
   },
   "mi.com": {
@@ -26332,7 +28607,25 @@
   "mids.monash": {
     "status": "pending"
   },
+  "mifile.cn": {
+    "status": "pending"
+  },
+  "migames.com": {
+    "status": "pending"
+  },
   "migrainemovement.ca": {
+    "status": "pending"
+  },
+  "miinsurtech.cn": {
+    "status": "pending"
+  },
+  "miinsurtech.com": {
+    "status": "pending"
+  },
+  "miinsurtech.net": {
+    "status": "pending"
+  },
+  "mijiayoupin.com": {
     "status": "pending"
   },
   "milbon.fr": {
@@ -26464,7 +28757,22 @@
   "mintel.com": {
     "status": "pending"
   },
+  "mioffice.cn": {
+    "status": "pending"
+  },
+  "mios.cn": {
+    "status": "pending"
+  },
+  "miot-spec.org": {
+    "status": "pending"
+  },
   "mipartnerprivileges.marriott": {
+    "status": "pending"
+  },
+  "mipay.com": {
+    "status": "pending"
+  },
+  "mipay.net": {
     "status": "pending"
   },
   "mipulperiamondelez.cr": {
@@ -26510,6 +28818,9 @@
     "status": "pending"
   },
   "mitt-eis.com": {
+    "status": "pending"
+  },
+  "miui.cn": {
     "status": "pending"
   },
   "miui.com": {
@@ -26704,6 +29015,9 @@
   "mod.uk": {
     "status": "pending"
   },
+  "modefestival.com": {
+    "status": "pending"
+  },
   "modelbybet.com": {
     "status": "pending"
   },
@@ -26848,6 +29162,9 @@
   "mondidr.cf": {
     "status": "pending"
   },
+  "mondoo.com": {
+    "status": "pending"
+  },
   "monespaceeleveur.fr": {
     "status": "pending"
   },
@@ -26968,10 +29285,16 @@
   "moonami.com": {
     "status": "pending"
   },
+  "moonlock.com": {
+    "status": "pending"
+  },
   "moonpay.com": {
     "status": "pending"
   },
   "moonpaycloud.com": {
+    "status": "pending"
+  },
+  "moonx-dev.com": {
     "status": "pending"
   },
   "moony.com": {
@@ -27037,6 +29360,12 @@
   "move2mtn.com": {
     "status": "pending"
   },
+  "moveworks.ai": {
+    "status": "pending"
+  },
+  "moveworks.io": {
+    "status": "pending"
+  },
   "moviecontentfilter.com": {
     "status": "pending"
   },
@@ -27058,6 +29387,12 @@
   "mozilla.org": {
     "status": "pending"
   },
+  "mpago.la": {
+    "status": "pending"
+  },
+  "mpago.li": {
+    "status": "pending"
+  },
   "mpct.com": {
     "status": "pending"
   },
@@ -27077,6 +29412,9 @@
     "status": "pending"
   },
   "mrakmonitor.com": {
+    "status": "pending"
+  },
+  "mrandmrssmith.com": {
     "status": "pending"
   },
   "mrg.net": {
@@ -27853,7 +30191,13 @@
   "mundi.com": {
     "status": "pending"
   },
+  "mundi.com.br": {
+    "status": "pending"
+  },
   "munich-premium-investment.com": {
+    "status": "pending"
+  },
+  "mural.co": {
     "status": "pending"
   },
   "murkmonitor.com": {
@@ -27872,6 +30216,12 @@
     "status": "pending"
   },
   "musictime.app": {
+    "status": "pending"
+  },
+  "musta.ch": {
+    "status": "pending"
+  },
+  "mux.com": {
     "status": "pending"
   },
   "mwb-threatintel.com": {
@@ -28348,6 +30698,9 @@
   "mynorland.com": {
     "status": "pending"
   },
+  "myntra.com": {
+    "status": "pending"
+  },
   "myoas.com": {
     "status": "pending"
   },
@@ -28693,6 +31046,9 @@
   "nachhilfevergleich.ch": {
     "status": "pending"
   },
+  "nadex.com": {
+    "status": "pending"
+  },
   "nagelstudiovergleich.ch": {
     "status": "pending"
   },
@@ -28724,6 +31080,12 @@
     "status": "pending"
   },
   "nanodegree.fr": {
+    "status": "pending"
+  },
+  "napapijri.co.uk": {
+    "status": "pending"
+  },
+  "napapijri.com": {
     "status": "pending"
   },
   "naples.cbre": {
@@ -28822,6 +31184,9 @@
   "ncom.android": {
     "status": "pending"
   },
+  "ncplatform.net": {
+    "status": "pending"
+  },
   "ncs.co": {
     "status": "pending"
   },
@@ -28867,6 +31232,12 @@
   "neomovra.ca": {
     "status": "pending"
   },
+  "neon.build": {
+    "status": "pending"
+  },
+  "neon.tech": {
+    "status": "pending"
+  },
   "neopets.fr": {
     "status": "pending"
   },
@@ -28910,6 +31281,12 @@
     "status": "pending"
   },
   "netleglobal.com": {
+    "status": "pending"
+  },
+  "netlify-cdp-loader.netlify.app": {
+    "status": "pending"
+  },
+  "netlify-rum.netlify.app": {
     "status": "pending"
   },
   "netlify.app": {
@@ -29410,6 +31787,9 @@
   "northpass.com": {
     "status": "pending"
   },
+  "northwellprimarycarenow.com": {
+    "status": "pending"
+  },
   "northwesternmutual.com": {
     "status": "pending"
   },
@@ -29434,10 +31814,19 @@
   "notify.gov": {
     "status": "pending"
   },
+  "notion.id": {
+    "status": "pending"
+  },
+  "notion.so": {
+    "status": "pending"
+  },
   "notizie.cbre": {
     "status": "pending"
   },
   "novafone.com": {
+    "status": "pending"
+  },
+  "novanthealthvirtualprimarycare.org": {
     "status": "pending"
   },
   "novinky.cbre": {
@@ -29818,6 +32207,9 @@
   "ofwa.cbre": {
     "status": "pending"
   },
+  "og.com": {
+    "status": "pending"
+  },
   "oh.us": {
     "status": "pending"
   },
@@ -29878,10 +32270,16 @@
   "okto.tech": {
     "status": "pending"
   },
+  "oktukids.com": {
+    "status": "pending"
+  },
   "okx.com": {
     "status": "pending"
   },
   "ol-tops2.cbre": {
+    "status": "pending"
+  },
+  "olbaqy7kjf.execute-api.us-east-1.amazonaws.com": {
     "status": "pending"
   },
   "olcott.com": {
@@ -30076,6 +32474,9 @@
   "ontario.cbre": {
     "status": "pending"
   },
+  "onthewaterfrontfestival.com": {
+    "status": "pending"
+  },
   "opavia.info": {
     "status": "pending"
   },
@@ -30092,6 +32493,9 @@
     "status": "pending"
   },
   "openai.org": {
+    "status": "pending"
+  },
+  "openam-bug-bounty-stag.forgeblocks.com": {
     "status": "pending"
   },
   "openanthropologylibrary.com": {
@@ -30178,6 +32582,9 @@
   "opentreasury.com": {
     "status": "pending"
   },
+  "openvela.com": {
+    "status": "pending"
+  },
   "openvideolibrary.com": {
     "status": "pending"
   },
@@ -30211,6 +32618,9 @@
   "operationstechnology.io": {
     "status": "pending"
   },
+  "opers.org": {
+    "status": "pending"
+  },
   "oplatky-kolonada.cz": {
     "status": "pending"
   },
@@ -30220,7 +32630,13 @@
   "oppo.com": {
     "status": "pending"
   },
+  "oppoit.com": {
+    "status": "pending"
+  },
   "oppomobile.com": {
+    "status": "pending"
+  },
+  "opposhop.cn": {
     "status": "pending"
   },
   "opsgenie.com": {
@@ -30409,6 +32825,21 @@
   "organismnames.com": {
     "status": "pending"
   },
+  "origenapp.com": {
+    "status": "pending"
+  },
+  "origenbanking.com": {
+    "status": "pending"
+  },
+  "origencard.com": {
+    "status": "pending"
+  },
+  "origendebit.com": {
+    "status": "pending"
+  },
+  "origenfinance.com": {
+    "status": "pending"
+  },
   "origindigital-pac.com": {
     "status": "pending"
   },
@@ -30425,6 +32856,15 @@
     "status": "pending"
   },
   "orosaiwa.it": {
+    "status": "pending"
+  },
+  "ort-one-pingone.com": {
+    "status": "pending"
+  },
+  "ory.sh": {
+    "status": "pending"
+  },
+  "oryapis.com": {
     "status": "pending"
   },
   "os.university": {
@@ -30529,6 +32969,9 @@
   "owasp.org": {
     "status": "pending"
   },
+  "owhealth.com": {
+    "status": "pending"
+  },
   "owncloud.com": {
     "status": "pending"
   },
@@ -30596,6 +33039,9 @@
     "status": "pending"
   },
   "pacificislandfilms.org": {
+    "status": "pending"
+  },
+  "pacificprivatebank.com": {
     "status": "pending"
   },
   "packagecloud.io": {
@@ -30757,13 +33203,28 @@
   "papersinvited.org": {
     "status": "pending"
   },
+  "par.piercetransit": {
+    "status": "pending"
+  },
   "paradex.io": {
+    "status": "pending"
+  },
+  "paradigm.co": {
+    "status": "pending"
+  },
+  "paradigm.trade": {
     "status": "pending"
   },
   "parafee.com": {
     "status": "pending"
   },
   "paragonsucks.fr": {
+    "status": "pending"
+  },
+  "parexel.com": {
+    "status": "pending"
+  },
+  "parexel.jp": {
     "status": "pending"
   },
   "parinsight.com": {
@@ -30776,6 +33237,9 @@
     "status": "pending"
   },
   "paritytech.io": {
+    "status": "pending"
+  },
+  "parkbee.net": {
     "status": "pending"
   },
   "parking.kiwi": {
@@ -30794,6 +33258,9 @@
     "status": "pending"
   },
   "parrglobal.com": {
+    "status": "pending"
+  },
+  "parse.ly": {
     "status": "pending"
   },
   "particlehealth.com": {
@@ -31192,6 +33659,9 @@
   "paybillag.com": {
     "status": "pending"
   },
+  "paybox.sh": {
+    "status": "pending"
+  },
   "paybridge.booking": {
     "status": "pending"
   },
@@ -31250,6 +33720,9 @@
     "status": "pending"
   },
   "payoneer.com": {
+    "status": "pending"
+  },
+  "payoneer.com.cn": {
     "status": "pending"
   },
   "paypal-corp.com": {
@@ -31315,7 +33788,13 @@
   "paywb.com": {
     "status": "pending"
   },
+  "payworks.com": {
+    "status": "pending"
+  },
   "payworks.io": {
+    "status": "pending"
+  },
+  "payzippy.com": {
     "status": "pending"
   },
   "pazerio.ca": {
@@ -31438,6 +33917,9 @@
   "pepviz.com": {
     "status": "pending"
   },
+  "percy.io": {
+    "status": "pending"
+  },
   "perf-auth-si.cbre": {
     "status": "pending"
   },
@@ -31529,6 +34011,9 @@
     "status": "pending"
   },
   "perspectives.cbre": {
+    "status": "pending"
+  },
+  "pervesk.lt": {
     "status": "pending"
   },
   "pes-calcstaging.cbre": {
@@ -31804,10 +34289,19 @@
   "pinsonault.info": {
     "status": "pending"
   },
+  "pipopay.com": {
+    "status": "pending"
+  },
+  "pippit.ai": {
+    "status": "pending"
+  },
   "piq.cbre": {
     "status": "pending"
   },
   "piqray.ca": {
+    "status": "pending"
+  },
+  "pismo.io": {
     "status": "pending"
   },
   "pistonsgt.nba": {
@@ -31891,6 +34385,9 @@
   "placecustomersfirst.com": {
     "status": "pending"
   },
+  "placera.se": {
+    "status": "pending"
+  },
   "plaid.com": {
     "status": "pending"
   },
@@ -31957,6 +34454,9 @@
   "plastigama.com": {
     "status": "pending"
   },
+  "platacard.mx": {
+    "status": "pending"
+  },
   "plataformaurinary.com": {
     "status": "pending"
   },
@@ -32005,10 +34505,19 @@
   "playtika.com": {
     "status": "pending"
   },
+  "playtika.cvs": {
+    "status": "pending"
+  },
+  "playtika.slotomania": {
+    "status": "pending"
+  },
   "playuzleuven.be": {
     "status": "pending"
   },
   "playwonderbox.com": {
+    "status": "pending"
+  },
+  "playwonderbox.com.br": {
     "status": "pending"
   },
   "playwsop.com": {
@@ -32029,7 +34538,13 @@
   "plexlabs.io": {
     "status": "pending"
   },
+  "plst.com": {
+    "status": "pending"
+  },
   "plumsail.com": {
+    "status": "pending"
+  },
+  "pluralsight.com": {
     "status": "pending"
   },
   "plus-api.cbre": {
@@ -32140,6 +34655,9 @@
   "pocketcoffee.it": {
     "status": "pending"
   },
+  "pocruises.com": {
+    "status": "pending"
+  },
   "pocws.cbre": {
     "status": "pending"
   },
@@ -32191,7 +34709,19 @@
   "pokernews.com": {
     "status": "pending"
   },
+  "pokerstars.app": {
+    "status": "pending"
+  },
+  "pokerstars.casino": {
+    "status": "pending"
+  },
+  "pokerstars.exe": {
+    "status": "pending"
+  },
   "polarislibrary.com": {
+    "status": "pending"
+  },
+  "polarres.com": {
     "status": "pending"
   },
   "polderroof.com": {
@@ -32285,6 +34815,12 @@
     "status": "pending"
   },
   "portalgranito.com": {
+    "status": "pending"
+  },
+  "portalinmobiliario.cl": {
+    "status": "pending"
+  },
+  "portalinmobiliario.com": {
     "status": "pending"
   },
   "portalinstitutounibanco.org": {
@@ -32395,6 +34931,9 @@
   "potterybarnkids.com": {
     "status": "pending"
   },
+  "powerappsportals.com": {
+    "status": "pending"
+  },
   "poweringposttrade.com": {
     "status": "pending"
   },
@@ -32402,6 +34941,9 @@
     "status": "pending"
   },
   "powerplanrx.com": {
+    "status": "pending"
+  },
+  "ppb.com": {
     "status": "pending"
   },
   "ppbdev.com": {
@@ -32531,6 +35073,9 @@
     "status": "pending"
   },
   "prefect.io": {
+    "status": "pending"
+  },
+  "prelert.com": {
     "status": "pending"
   },
   "premioitauunicef.org": {
@@ -32710,6 +35255,9 @@
   "priceline.com": {
     "status": "pending"
   },
+  "pricerunner.com": {
+    "status": "pending"
+  },
   "priemyselnyarealnapredaj.sk": {
     "status": "pending"
   },
@@ -32723,6 +35271,9 @@
     "status": "pending"
   },
   "princepolo.pl": {
+    "status": "pending"
+  },
+  "princess.com": {
     "status": "pending"
   },
   "priority.eu": {
@@ -32759,6 +35310,9 @@
     "status": "pending"
   },
   "privatestar.ch": {
+    "status": "pending"
+  },
+  "privy.io": {
     "status": "pending"
   },
   "proceedingscentral.com": {
@@ -32857,6 +35411,9 @@
   "productboard.com": {
     "status": "pending"
   },
+  "profi.ro": {
+    "status": "pending"
+  },
   "profildienst.net": {
     "status": "pending"
   },
@@ -32864,6 +35421,9 @@
     "status": "pending"
   },
   "profitect.com": {
+    "status": "pending"
+  },
+  "profound.com": {
     "status": "pending"
   },
   "progressivetech.holdings": {
@@ -33598,6 +36158,9 @@
   "pscareers.cbre": {
     "status": "pending"
   },
+  "pscp.tv": {
+    "status": "pending"
+  },
   "pscwallboard.cbre": {
     "status": "pending"
   },
@@ -33665,6 +36228,9 @@
     "status": "pending"
   },
   "public.hyatt": {
+    "status": "pending"
+  },
+  "publicbikesystem.net": {
     "status": "pending"
   },
   "publicpriorart.com": {
@@ -34234,6 +36800,9 @@
   "raffaello.com": {
     "status": "pending"
   },
+  "rafflee.co.uk": {
+    "status": "pending"
+  },
   "raicescon.org": {
     "status": "pending"
   },
@@ -34438,6 +37007,9 @@
   "realitykings.com": {
     "status": "pending"
   },
+  "realme.com": {
+    "status": "pending"
+  },
   "realogy.com": {
     "status": "pending"
   },
@@ -34547,6 +37119,9 @@
     "status": "pending"
   },
   "redecor.com": {
+    "status": "pending"
+  },
+  "redelcom.cl": {
     "status": "pending"
   },
   "redeverdeamarela.com": {
@@ -34765,10 +37340,109 @@
   "rembrandtsintheattic.com": {
     "status": "pending"
   },
+  "remilty.net": {
+    "status": "pending"
+  },
+  "remilty.org": {
+    "status": "pending"
+  },
+  "remitir.com": {
+    "status": "pending"
+  },
+  "remitiy.com": {
+    "status": "pending"
+  },
+  "remitly-3pjs.com": {
+    "status": "pending"
+  },
+  "remitly-vendor.com": {
+    "status": "pending"
+  },
+  "remitly.ca": {
+    "status": "pending"
+  },
+  "remitly.cash": {
+    "status": "pending"
+  },
+  "remitly.co": {
+    "status": "pending"
+  },
+  "remitly.co.uk": {
+    "status": "pending"
+  },
   "remitly.com": {
     "status": "pending"
   },
+  "remitly.com.au": {
+    "status": "pending"
+  },
+  "remitly.com.mx": {
+    "status": "pending"
+  },
+  "remitly.de": {
+    "status": "pending"
+  },
+  "remitly.es": {
+    "status": "pending"
+  },
+  "remitly.eu": {
+    "status": "pending"
+  },
+  "remitly.fr": {
+    "status": "pending"
+  },
   "remitly.io": {
+    "status": "pending"
+  },
+  "remitly.jp": {
+    "status": "pending"
+  },
+  "remitly.me": {
+    "status": "pending"
+  },
+  "remitly.mx": {
+    "status": "pending"
+  },
+  "remitly.net": {
+    "status": "pending"
+  },
+  "remitly.org": {
+    "status": "pending"
+  },
+  "remitly.uk": {
+    "status": "pending"
+  },
+  "remitly.xyz": {
+    "status": "pending"
+  },
+  "remitlyapi.com": {
+    "status": "pending"
+  },
+  "remitlycard.com": {
+    "status": "pending"
+  },
+  "remitlycredit.com": {
+    "status": "pending"
+  },
+  "remitlydata.com": {
+    "status": "pending"
+  },
+  "remitlyit.com": {
+    "status": "pending"
+  },
+  "remitlypay.com": {
+    "status": "pending"
+  },
+  "remitlypayments.com": {
+    "status": "pending"
+  },
+  "remitlytest.com": {
+    "status": "pending"
+  },
+  "remitlywallet.com": {
+    "status": "pending"
+  },
+  "remitresearch.com": {
     "status": "pending"
   },
   "remix.com": {
@@ -35155,6 +37829,9 @@
   "response.cbre": {
     "status": "pending"
   },
+  "resso.com": {
+    "status": "pending"
+  },
   "restaff.work": {
     "status": "pending"
   },
@@ -35224,6 +37901,9 @@
   "rewire.to": {
     "status": "pending"
   },
+  "reworks.redecor": {
+    "status": "pending"
+  },
   "rezserver.com": {
     "status": "pending"
   },
@@ -35246,6 +37926,9 @@
     "status": "pending"
   },
   "ridewithvia.com": {
+    "status": "pending"
+  },
+  "ridewithvia.neoridelittlerock": {
     "status": "pending"
   },
   "rif.technology": {
@@ -35277,6 +37960,12 @@
     "status": "done",
     "subdomains": 8623,
     "updated": 1796971993
+  },
+  "ripio.com": {
+    "status": "pending"
+  },
+  "ripiotrade.co": {
+    "status": "pending"
   },
   "ripple.com": {
     "status": "pending"
@@ -35344,6 +38033,9 @@
   "ro.co": {
     "status": "pending"
   },
+  "robertsspaceindustries.com": {
+    "status": "pending"
+  },
   "robinhood.android": {
     "status": "pending"
   },
@@ -35357,6 +38049,9 @@
     "status": "pending"
   },
   "roblox.com": {
+    "status": "pending"
+  },
+  "robly.com": {
     "status": "pending"
   },
   "robomaster.com": {
@@ -35446,6 +38141,9 @@
   "rotaryclubakright.com": {
     "status": "pending"
   },
+  "row.pro": {
+    "status": "pending"
+  },
   "royal-canin.by": {
     "status": "pending"
   },
@@ -35453,6 +38151,12 @@
     "status": "pending"
   },
   "royal-canin.com": {
+    "status": "pending"
+  },
+  "royalarena.app": {
+    "status": "pending"
+  },
+  "royalarena.dk": {
     "status": "pending"
   },
   "royalcanin-cp.jp": {
@@ -35665,6 +38369,9 @@
   "rxtickets.com": {
     "status": "pending"
   },
+  "ryadom.kz": {
+    "status": "pending"
+  },
   "rydapt.ca": {
     "status": "pending"
   },
@@ -35831,6 +38538,9 @@
     "status": "pending"
   },
   "sandbox.training": {
+    "status": "pending"
+  },
+  "sandboxfiri.com": {
     "status": "pending"
   },
   "sandiego.cbre": {
@@ -36196,6 +38906,9 @@
   "screening.cbre": {
     "status": "pending"
   },
+  "screenshot-proxy.netlify.app": {
+    "status": "pending"
+  },
   "scrollkit.com": {
     "status": "pending"
   },
@@ -36236,6 +38949,9 @@
     "status": "pending"
   },
   "seaboarddr.cl": {
+    "status": "pending"
+  },
+  "seabourn.com": {
     "status": "pending"
   },
   "sealbeachea.com": {
@@ -36326,6 +39042,9 @@
     "status": "pending"
   },
   "securecircle.com": {
+    "status": "pending"
+  },
+  "securegateway.com": {
     "status": "pending"
   },
   "securegatewayaccess.com": {
@@ -36505,7 +39224,13 @@
   "semrush.net": {
     "status": "pending"
   },
+  "send2corrections.com": {
+    "status": "pending"
+  },
   "sendcloud.com": {
+    "status": "pending"
+  },
+  "sendcloud.sc": {
     "status": "pending"
   },
   "sendgrid.com": {
@@ -36530,6 +39255,12 @@
     "status": "pending"
   },
   "sentinel-hub.com": {
+    "status": "pending"
+  },
+  "sentinelone.com": {
+    "status": "pending"
+  },
+  "sentinelone.net": {
     "status": "pending"
   },
   "sentry.io": {
@@ -36811,7 +39542,13 @@
   "servicodeprotecaoaocredito.com": {
     "status": "pending"
   },
+  "servisa.ch": {
+    "status": "pending"
+  },
   "sesameplace.com": {
+    "status": "pending"
+  },
+  "setapp.com": {
     "status": "pending"
   },
   "setra.de": {
@@ -36856,7 +39593,22 @@
   "sgiggle.mango": {
     "status": "pending"
   },
+  "sgnl.ai": {
+    "status": "pending"
+  },
+  "sgnl.cloud": {
+    "status": "pending"
+  },
+  "sgnl.team": {
+    "status": "pending"
+  },
+  "sgnlapis.cloud": {
+    "status": "pending"
+  },
   "sgs.com": {
+    "status": "pending"
+  },
+  "sgsnssdk.com": {
     "status": "pending"
   },
   "sgveconnect.com": {
@@ -37037,6 +39789,9 @@
     "status": "pending"
   },
   "shuqireader.com": {
+    "status": "pending"
+  },
+  "shutterfly-prod.auth.us-east-1.amazoncognito.com": {
     "status": "pending"
   },
   "shutterfly.com": {
@@ -37405,7 +40160,16 @@
   "sitwspace.cbre": {
     "status": "pending"
   },
+  "six-dochub.com": {
+    "status": "pending"
+  },
+  "six-exchange-regulation.com": {
+    "status": "pending"
+  },
   "six-group.com": {
+    "status": "pending"
+  },
+  "six-swiss-exchange.com": {
     "status": "pending"
   },
   "sixdegreesofcitation.com": {
@@ -37499,6 +40263,9 @@
     "status": "pending"
   },
   "skybet.co": {
+    "status": "pending"
+  },
+  "skybet.co.uk": {
     "status": "pending"
   },
   "skybet.com": {
@@ -37633,6 +40400,12 @@
   "smailru.net": {
     "status": "pending"
   },
+  "small-improvements.com": {
+    "status": "pending"
+  },
+  "smarsh.com": {
+    "status": "pending"
+  },
   "smart-report-ws-dev.cbre": {
     "status": "pending"
   },
@@ -37672,6 +40445,9 @@
   "smartsheet.com": {
     "status": "pending"
   },
+  "smartwool.com": {
+    "status": "pending"
+  },
   "smblogin.com": {
     "status": "pending"
   },
@@ -37679,6 +40455,18 @@
     "status": "pending"
   },
   "smg.cbre": {
+    "status": "pending"
+  },
+  "smile-direct.com": {
+    "status": "pending"
+  },
+  "smile-insurances.at": {
+    "status": "pending"
+  },
+  "smile-insurances.ch": {
+    "status": "pending"
+  },
+  "smile-insurances.com": {
     "status": "pending"
   },
   "smp.cbre": {
@@ -37777,7 +40565,16 @@
   "snapfish.co": {
     "status": "pending"
   },
+  "snapfish.co.nz": {
+    "status": "pending"
+  },
+  "snapfish.co.uk": {
+    "status": "pending"
+  },
   "snapfish.com": {
+    "status": "pending"
+  },
+  "snapfish.com.au": {
     "status": "pending"
   },
   "snapfish.de": {
@@ -37984,6 +40781,9 @@
   "soundcloud.org": {
     "status": "pending"
   },
+  "soundon.global": {
+    "status": "pending"
+  },
   "souparea.com": {
     "status": "pending"
   },
@@ -38086,10 +40886,19 @@
   "spectrocloud.com": {
     "status": "pending"
   },
+  "spectrocoin.com": {
+    "status": "pending"
+  },
   "spectrum.chat": {
     "status": "pending"
   },
+  "speech.sim": {
+    "status": "pending"
+  },
   "spfb.cbre": {
+    "status": "pending"
+  },
+  "sph.com.sg": {
     "status": "pending"
   },
   "spiffe.io": {
@@ -38203,13 +41012,22 @@
   "springtools.de": {
     "status": "pending"
   },
+  "sprintr.com": {
+    "status": "pending"
+  },
   "spsitesetup.cbre": {
+    "status": "pending"
+  },
+  "sptpub.com": {
     "status": "pending"
   },
   "spxflow.fr": {
     "status": "pending"
   },
   "sq.cbre": {
+    "status": "pending"
+  },
+  "sqaces.com": {
     "status": "pending"
   },
   "sqdevorig.cbre": {
@@ -38407,7 +41225,13 @@
   "starbucks.cn": {
     "status": "pending"
   },
+  "starbucks.co.jp": {
+    "status": "pending"
+  },
   "starbucks.com": {
+    "status": "pending"
+  },
+  "starbucks.com.cn": {
     "status": "pending"
   },
   "starbuckscardtr.com": {
@@ -38464,6 +41288,9 @@
   "static.zara": {
     "status": "pending"
   },
+  "staticwars.com": {
+    "status": "pending"
+  },
   "stats-trafficcop-prod.nba": {
     "status": "pending"
   },
@@ -38515,6 +41342,9 @@
   "stayz.com": {
     "status": "pending"
   },
+  "stayz.com.au": {
+    "status": "pending"
+  },
   "stbpost.be": {
     "status": "pending"
   },
@@ -38528,6 +41358,9 @@
     "status": "pending"
   },
   "steampowered.com": {
+    "status": "pending"
+  },
+  "steamstatic.com": {
     "status": "pending"
   },
   "steelefortress.com": {
@@ -38569,6 +41402,12 @@
   "stockton.cbre": {
     "status": "pending"
   },
+  "stopandshop.com": {
+    "status": "pending"
+  },
+  "storage.googleapis.com": {
+    "status": "pending"
+  },
   "store.playstation": {
     "status": "pending"
   },
@@ -38587,6 +41426,9 @@
   "stradivarius.com": {
     "status": "pending"
   },
+  "straitstimes.com": {
+    "status": "pending"
+  },
   "strasbourg.cbre": {
     "status": "pending"
   },
@@ -38603,6 +41445,9 @@
     "status": "pending"
   },
   "stringsizer.abb": {
+    "status": "pending"
+  },
+  "stripchat.com": {
     "status": "pending"
   },
   "stripe.android": {
@@ -38674,6 +41519,9 @@
   "stylebook.de": {
     "status": "pending"
   },
+  "stylehint.com": {
+    "status": "pending"
+  },
   "subdomain.center": {
     "status": "pending"
   },
@@ -38743,6 +41591,12 @@
   "supamlapi.cbre": {
     "status": "pending"
   },
+  "super.ee": {
+    "status": "pending"
+  },
+  "super.xyz": {
+    "status": "pending"
+  },
   "superawesome.com": {
     "status": "pending"
   },
@@ -38752,10 +41606,16 @@
   "superbeatsports.com": {
     "status": "pending"
   },
+  "superbet.bet.br": {
+    "status": "pending"
+  },
   "superbet.com": {
     "status": "pending"
   },
   "superbet.games": {
+    "status": "pending"
+  },
+  "superbet.gr": {
     "status": "pending"
   },
   "superbet.pl": {
@@ -38774,6 +41634,9 @@
     "status": "pending"
   },
   "superdrug.com": {
+    "status": "pending"
+  },
+  "superhuman.com": {
     "status": "pending"
   },
   "superset.cbre": {
@@ -38819,6 +41682,9 @@
     "status": "pending"
   },
   "support2rmsws.cbre": {
+    "status": "pending"
+  },
+  "supportal.netlify.app": {
     "status": "pending"
   },
   "supportcbrehomes.cbre": {
@@ -38884,10 +41750,19 @@
   "sustainablephilippines.com": {
     "status": "pending"
   },
+  "sustentabilidadmercadolibre.com": {
+    "status": "pending"
+  },
   "svc.cbre": {
     "status": "pending"
   },
   "swachhcoin.com": {
+    "status": "pending"
+  },
+  "swaps.xyz": {
+    "status": "pending"
+  },
+  "swc-stiftungen.ch": {
     "status": "pending"
   },
   "swiftcapital.com": {
@@ -38900,6 +41775,9 @@
     "status": "pending"
   },
   "swiggy.com": {
+    "status": "pending"
+  },
+  "swisscanto-stiftungen.ch": {
     "status": "pending"
   },
   "swisscloud.io": {
@@ -38995,6 +41873,9 @@
   "swoodoo.com": {
     "status": "pending"
   },
+  "syfe.com": {
+    "status": "pending"
+  },
   "syftapp.android": {
     "status": "pending"
   },
@@ -39008,6 +41889,9 @@
     "status": "pending"
   },
   "symbrinsa.ca": {
+    "status": "pending"
+  },
+  "symphony.com": {
     "status": "pending"
   },
   "synack.com": {
@@ -39032,6 +41916,12 @@
     "status": "pending"
   },
   "synology.com": {
+    "status": "pending"
+  },
+  "synthesia-ttv-data.s3.amazonaws.com": {
+    "status": "pending"
+  },
+  "synthesia.io": {
     "status": "pending"
   },
   "sys.express": {
@@ -39130,6 +42020,9 @@
   "tameyourmigraine.ca": {
     "status": "pending"
   },
+  "tamilmurasu.com.sg": {
+    "status": "pending"
+  },
   "tampa.cbre": {
     "status": "pending"
   },
@@ -39215,6 +42108,9 @@
     "status": "pending"
   },
   "tasteofwelcome.com": {
+    "status": "pending"
+  },
+  "tasty.co": {
     "status": "pending"
   },
   "tastyrewards.com": {
@@ -39331,6 +42227,9 @@
   "tech.cbre": {
     "status": "pending"
   },
+  "tech.plata": {
+    "status": "pending"
+  },
   "techbook.de": {
     "status": "pending"
   },
@@ -39344,6 +42243,9 @@
     "status": "pending"
   },
   "tegretol.ca": {
+    "status": "pending"
+  },
+  "tegus.com": {
     "status": "pending"
   },
   "teile-deine-erfahrung-mit-royal-canin.com": {
@@ -39376,6 +42278,9 @@
   "telekom.net": {
     "status": "pending"
   },
+  "telemessage.com": {
+    "status": "pending"
+  },
   "telenor.se": {
     "status": "pending"
   },
@@ -39383,6 +42288,12 @@
     "status": "pending"
   },
   "telfordhomes.london": {
+    "status": "pending"
+  },
+  "telia.ee": {
+    "status": "pending"
+  },
+  "teliatv.ee": {
     "status": "pending"
   },
   "telpazeo.ca": {
@@ -39749,6 +42660,9 @@
   "tgm.green": {
     "status": "pending"
   },
+  "tgoyemek.com": {
+    "status": "pending"
+  },
   "th12ty.com": {
     "status": "pending"
   },
@@ -39788,6 +42702,9 @@
   "thebournvitaquiz.in": {
     "status": "pending"
   },
+  "thebrowser.arc": {
+    "status": "pending"
+  },
   "thebrowser.company": {
     "status": "pending"
   },
@@ -39807,6 +42724,9 @@
     "status": "pending"
   },
   "thedialogcorporation.com": {
+    "status": "pending"
+  },
+  "theelasticast.com": {
     "status": "pending"
   },
   "thefamilytreedatabase.com": {
@@ -39974,7 +42894,28 @@
   "thenewwok.com": {
     "status": "pending"
   },
+  "thenorthface.co.il": {
+    "status": "pending"
+  },
+  "thenorthface.co.nz": {
+    "status": "pending"
+  },
+  "thenorthface.co.uk": {
+    "status": "pending"
+  },
+  "thenorthface.com": {
+    "status": "pending"
+  },
+  "thenorthface.com.tr": {
+    "status": "pending"
+  },
+  "thenorthface.com.tw": {
+    "status": "pending"
+  },
   "thenutshell.com": {
+    "status": "pending"
+  },
+  "theory.com": {
     "status": "pending"
   },
   "theossteam.com": {
@@ -39999,6 +42940,9 @@
     "status": "pending"
   },
   "thepostoakhotel.com": {
+    "status": "pending"
+  },
+  "therealreal.com": {
     "status": "pending"
   },
   "therecord.media": {
@@ -40106,6 +43050,9 @@
   "threatdown.com": {
     "status": "pending"
   },
+  "threatdownstage.com": {
+    "status": "pending"
+  },
   "threatngsecurity.com": {
     "status": "pending"
   },
@@ -40113,6 +43060,9 @@
     "status": "pending"
   },
   "threatstream.cbre": {
+    "status": "pending"
+  },
+  "thredup.com": {
     "status": "pending"
   },
   "thuisbezorgd.nl": {
@@ -40125,6 +43075,33 @@
     "status": "pending"
   },
   "ticketing.cm": {
+    "status": "pending"
+  },
+  "ticketmaster.ca": {
+    "status": "pending"
+  },
+  "ticketmaster.co.uk": {
+    "status": "pending"
+  },
+  "ticketmaster.com": {
+    "status": "pending"
+  },
+  "ticketmaster.com.au": {
+    "status": "pending"
+  },
+  "ticketmaster.com.br": {
+    "status": "pending"
+  },
+  "ticketmaster.com.mx": {
+    "status": "pending"
+  },
+  "ticketmaster.de": {
+    "status": "pending"
+  },
+  "ticketmaster.eu": {
+    "status": "pending"
+  },
+  "ticketmaster.ie": {
     "status": "pending"
   },
   "ticketnew.com": {
@@ -40193,6 +43170,12 @@
   "tiktok.tv": {
     "status": "pending"
   },
+  "tiktokcdn.com": {
+    "status": "pending"
+  },
+  "tiktokpublishers.com": {
+    "status": "pending"
+  },
   "tiktokshop.com": {
     "status": "pending"
   },
@@ -40215,6 +43198,30 @@
     "status": "pending"
   },
   "tim-acuris.com": {
+    "status": "pending"
+  },
+  "timberland.co.il": {
+    "status": "pending"
+  },
+  "timberland.co.jp": {
+    "status": "pending"
+  },
+  "timberland.co.kr": {
+    "status": "pending"
+  },
+  "timberland.co.uk": {
+    "status": "pending"
+  },
+  "timberland.com": {
+    "status": "pending"
+  },
+  "timberland.com.cn": {
+    "status": "pending"
+  },
+  "timberland.com.tr": {
+    "status": "pending"
+  },
+  "timberland.com.tw": {
     "status": "pending"
   },
   "timelycare.com": {
@@ -40293,6 +43300,9 @@
     "status": "pending"
   },
   "tinyprints.com": {
+    "status": "pending"
+  },
+  "tiqets.com": {
     "status": "pending"
   },
   "tisagenleucel-t.com": {
@@ -40523,6 +43533,12 @@
   "tndnetes.cbre": {
     "status": "pending"
   },
+  "tngdigital.com.my": {
+    "status": "pending"
+  },
+  "tngdigital.ewallet": {
+    "status": "pending"
+  },
   "toag.booking": {
     "status": "pending"
   },
@@ -40557,6 +43573,9 @@
     "status": "pending"
   },
   "tokopedia.com": {
+    "status": "pending"
+  },
+  "tokopedia.id": {
     "status": "pending"
   },
   "tokopedia.net": {
@@ -40686,6 +43705,9 @@
     "updated": 1796965238
   },
   "torguard.net": {
+    "status": "pending"
+  },
+  "tori.fi": {
     "status": "pending"
   },
   "torontodt.cbre": {
@@ -41103,6 +44125,9 @@
   "tradstatweb-light.com": {
     "status": "pending"
   },
+  "trae.ai": {
+    "status": "pending"
+  },
   "trafficjunky.com": {
     "status": "pending"
   },
@@ -41223,6 +44248,9 @@
   "travelcar.com": {
     "status": "pending"
   },
+  "travelcash.money": {
+    "status": "pending"
+  },
   "traveler.marriott": {
     "status": "pending"
   },
@@ -41323,6 +44351,9 @@
     "status": "pending"
   },
   "trialforpcos.com": {
+    "status": "pending"
+  },
+  "trialpay.com": {
     "status": "pending"
   },
   "triamed.ch": {
@@ -41484,6 +44515,9 @@
   "trustaware.com": {
     "status": "pending"
   },
+  "trustcharge.net": {
+    "status": "pending"
+  },
   "trustiq.com": {
     "status": "pending"
   },
@@ -41631,6 +44665,12 @@
   "tuc.se": {
     "status": "pending"
   },
+  "tucarro.com": {
+    "status": "pending"
+  },
+  "tucarro.com.co": {
+    "status": "pending"
+  },
   "tucbankzitters.nl": {
     "status": "pending"
   },
@@ -41650,6 +44690,9 @@
     "status": "pending"
   },
   "tumblr.com": {
+    "status": "pending"
+  },
+  "tumoto.com": {
     "status": "pending"
   },
   "tuple.app": {
@@ -41776,6 +44819,9 @@
     "status": "pending"
   },
   "tyo-masters.co": {
+    "status": "pending"
+  },
+  "tyo-masters.co.jp": {
     "status": "pending"
   },
   "typekit.com": {
@@ -42219,6 +45265,15 @@
   "uniclass.com": {
     "status": "pending"
   },
+  "unico.app": {
+    "status": "pending"
+  },
+  "unico.io": {
+    "status": "pending"
+  },
+  "unico.run": {
+    "status": "pending"
+  },
   "unifi.edu": {
     "status": "pending"
   },
@@ -42232,6 +45287,9 @@
     "status": "pending"
   },
   "uniongaming.com": {
+    "status": "pending"
+  },
+  "uniqlo.com": {
     "status": "pending"
   },
   "unit4cloud.com": {
@@ -42711,6 +45769,12 @@
   "uzleuven.be": {
     "status": "pending"
   },
+  "v0.app": {
+    "status": "pending"
+  },
+  "v0.dev": {
+    "status": "pending"
+  },
   "vaadata.com": {
     "status": "pending"
   },
@@ -42751,6 +45815,9 @@
     "status": "pending"
   },
   "valkyrie.com": {
+    "status": "pending"
+  },
+  "valmo.in": {
     "status": "pending"
   },
   "valuedinsights.cbre": {
@@ -42807,7 +45874,58 @@
   "vanillaforums.com": {
     "status": "pending"
   },
+  "vans.at": {
+    "status": "pending"
+  },
+  "vans.be": {
+    "status": "pending"
+  },
+  "vans.ca": {
+    "status": "pending"
+  },
+  "vans.ch": {
+    "status": "pending"
+  },
+  "vans.co.il": {
+    "status": "pending"
+  },
+  "vans.co.jp": {
+    "status": "pending"
+  },
+  "vans.com": {
+    "status": "pending"
+  },
+  "vans.com.cn": {
+    "status": "pending"
+  },
+  "vans.com.tr": {
+    "status": "pending"
+  },
+  "vans.de": {
+    "status": "pending"
+  },
+  "vans.es": {
+    "status": "pending"
+  },
+  "vans.eu": {
+    "status": "pending"
+  },
   "vans.fr": {
+    "status": "pending"
+  },
+  "vans.ie": {
+    "status": "pending"
+  },
+  "vans.it": {
+    "status": "pending"
+  },
+  "vans.lu": {
+    "status": "pending"
+  },
+  "vans.nl": {
+    "status": "pending"
+  },
+  "vans.pl": {
     "status": "pending"
   },
   "vantage-analytics-nonprod.cbre": {
@@ -43041,6 +46159,21 @@
   "veloshop-vergleich.ch": {
     "status": "pending"
   },
+  "vend.com": {
+    "status": "pending"
+  },
+  "vend.dk": {
+    "status": "pending"
+  },
+  "vend.fi": {
+    "status": "pending"
+  },
+  "vend.no": {
+    "status": "pending"
+  },
+  "vend.se": {
+    "status": "pending"
+  },
   "vendasta-internal.com": {
     "status": "pending"
   },
@@ -43116,7 +46249,16 @@
   "vercel.app": {
     "status": "pending"
   },
+  "vercel.com": {
+    "status": "pending"
+  },
+  "vercel.live": {
+    "status": "pending"
+  },
   "verily.com": {
+    "status": "pending"
+  },
+  "verilyme.com": {
     "status": "pending"
   },
   "verisign-grs.com": {
@@ -43143,6 +46285,12 @@
   "vetschoice.co": {
     "status": "pending"
   },
+  "vfc.com": {
+    "status": "pending"
+  },
+  "vfcunihub.com": {
+    "status": "pending"
+  },
   "vfis.com": {
     "status": "pending"
   },
@@ -43162,6 +46310,9 @@
     "status": "pending"
   },
   "vhx.tv": {
+    "status": "pending"
+  },
+  "via.rider": {
     "status": "pending"
   },
   "viaas.ch": {
@@ -43266,19 +46417,235 @@
   "virtuefusion.com": {
     "status": "pending"
   },
+  "visa.be": {
+    "status": "pending"
+  },
+  "visa.ca": {
+    "status": "pending"
+  },
+  "visa.cl": {
+    "status": "pending"
+  },
+  "visa.cn": {
+    "status": "pending"
+  },
   "visa.co": {
+    "status": "pending"
+  },
+  "visa.co.cr": {
+    "status": "pending"
+  },
+  "visa.co.id": {
+    "status": "pending"
+  },
+  "visa.co.il": {
+    "status": "pending"
+  },
+  "visa.co.in": {
+    "status": "pending"
+  },
+  "visa.co.jp": {
+    "status": "pending"
+  },
+  "visa.co.ke": {
+    "status": "pending"
+  },
+  "visa.co.ni": {
+    "status": "pending"
+  },
+  "visa.co.nz": {
+    "status": "pending"
+  },
+  "visa.co.th": {
+    "status": "pending"
+  },
+  "visa.co.uk": {
+    "status": "pending"
+  },
+  "visa.co.ve": {
+    "status": "pending"
+  },
+  "visa.co.za": {
     "status": "pending"
   },
   "visa.com": {
     "status": "pending"
   },
+  "visa.com.au": {
+    "status": "pending"
+  },
+  "visa.com.az": {
+    "status": "pending"
+  },
+  "visa.com.bo": {
+    "status": "pending"
+  },
+  "visa.com.br": {
+    "status": "pending"
+  },
+  "visa.com.cy": {
+    "status": "pending"
+  },
+  "visa.com.ge": {
+    "status": "pending"
+  },
+  "visa.com.hk": {
+    "status": "pending"
+  },
+  "visa.com.hn": {
+    "status": "pending"
+  },
+  "visa.com.hr": {
+    "status": "pending"
+  },
+  "visa.com.jm": {
+    "status": "pending"
+  },
+  "visa.com.kh": {
+    "status": "pending"
+  },
+  "visa.com.kz": {
+    "status": "pending"
+  },
+  "visa.com.lk": {
+    "status": "pending"
+  },
+  "visa.com.mx": {
+    "status": "pending"
+  },
+  "visa.com.my": {
+    "status": "pending"
+  },
+  "visa.com.ng": {
+    "status": "pending"
+  },
+  "visa.com.ph": {
+    "status": "pending"
+  },
+  "visa.com.ru": {
+    "status": "pending"
+  },
+  "visa.com.sg": {
+    "status": "pending"
+  },
+  "visa.com.tr": {
+    "status": "pending"
+  },
+  "visa.com.tw": {
+    "status": "pending"
+  },
+  "visa.com.ua": {
+    "status": "pending"
+  },
+  "visa.com.vn": {
+    "status": "pending"
+  },
+  "visa.cz": {
+    "status": "pending"
+  },
+  "visa.de": {
+    "status": "pending"
+  },
+  "visa.dk": {
+    "status": "pending"
+  },
+  "visa.ee": {
+    "status": "pending"
+  },
+  "visa.es": {
+    "status": "pending"
+  },
+  "visa.fi": {
+    "status": "pending"
+  },
+  "visa.fr": {
+    "status": "pending"
+  },
+  "visa.gr": {
+    "status": "pending"
+  },
+  "visa.hu": {
+    "status": "pending"
+  },
+  "visa.ie": {
+    "status": "pending"
+  },
+  "visa.is": {
+    "status": "pending"
+  },
+  "visa.lt": {
+    "status": "pending"
+  },
+  "visa.lv": {
+    "status": "pending"
+  },
+  "visa.mn": {
+    "status": "pending"
+  },
+  "visa.nl": {
+    "status": "pending"
+  },
+  "visa.no": {
+    "status": "pending"
+  },
+  "visa.pl": {
+    "status": "pending"
+  },
+  "visa.pt": {
+    "status": "pending"
+  },
+  "visa.ro": {
+    "status": "pending"
+  },
+  "visa.se": {
+    "status": "pending"
+  },
+  "visa.sk": {
+    "status": "pending"
+  },
   "visa.tf": {
+    "status": "pending"
+  },
+  "visabg.com": {
     "status": "pending"
   },
   "visablack.fr": {
     "status": "pending"
   },
+  "visaeurope.at": {
+    "status": "pending"
+  },
+  "visaeurope.ch": {
+    "status": "pending"
+  },
+  "visaeurope.lu": {
+    "status": "pending"
+  },
+  "visaeurope.si": {
+    "status": "pending"
+  },
   "visainfinite.ca": {
+    "status": "pending"
+  },
+  "visainnovationprogram.com": {
+    "status": "pending"
+  },
+  "visaitalia.com": {
+    "status": "pending"
+  },
+  "visakorea.com": {
+    "status": "pending"
+  },
+  "visamiddleeast.com": {
+    "status": "pending"
+  },
+  "visaonchainanalytics.com": {
+    "status": "pending"
+  },
+  "visasoutheasteurope.com": {
+    "status": "pending"
+  },
+  "visauniversity.com": {
     "status": "pending"
   },
   "visayanelectric.com": {
@@ -43452,7 +46819,13 @@
   "vocationvtc.fr": {
     "status": "pending"
   },
+  "vodacom.co.tz": {
+    "status": "pending"
+  },
   "vodafone.cf": {
+    "status": "pending"
+  },
+  "vodafone.mva": {
     "status": "pending"
   },
   "vodafone.om": {
@@ -43522,6 +46895,9 @@
     "status": "pending"
   },
   "voxcinemas.com": {
+    "status": "pending"
+  },
+  "voyageai.com": {
     "status": "pending"
   },
   "vpn-devl.us": {
@@ -43632,13 +47008,28 @@
   "walgreens.com": {
     "status": "pending"
   },
+  "wali.com": {
+    "status": "pending"
+  },
   "wallet.cat": {
     "status": "pending"
   },
   "wallet.cbre": {
     "status": "pending"
   },
+  "wallet.tg": {
+    "status": "pending"
+  },
+  "walletbot.me": {
+    "status": "pending"
+  },
   "walletinsights.com": {
+    "status": "pending"
+  },
+  "wallettg.com": {
+    "status": "pending"
+  },
+  "wallettg.net": {
     "status": "pending"
   },
   "wallstreetbackoffice.com": {
@@ -43681,6 +47072,9 @@
     "status": "pending"
   },
   "walnutcreek.cbre": {
+    "status": "pending"
+  },
+  "walt.io": {
     "status": "pending"
   },
   "walter-cloud.cbre": {
@@ -43744,6 +47138,12 @@
     "status": "pending"
   },
   "watsons.vn": {
+    "status": "pending"
+  },
+  "wau-miau.ch": {
+    "status": "pending"
+  },
+  "wau-miau.com": {
     "status": "pending"
   },
   "wavecell.com": {
@@ -43822,6 +47222,9 @@
     "status": "pending"
   },
   "web.id": {
+    "status": "pending"
+  },
+  "web3auth.io": {
     "status": "pending"
   },
   "webapicort.cbre": {
@@ -44292,6 +47695,9 @@
   "westernstar.com": {
     "status": "pending"
   },
+  "westernunion.com": {
+    "status": "pending"
+  },
   "westlaw.com": {
     "status": "pending"
   },
@@ -44314,6 +47720,15 @@
     "status": "pending"
   },
   "wflb.be": {
+    "status": "pending"
+  },
+  "whatifops.com": {
+    "status": "pending"
+  },
+  "whatismode.com": {
+    "status": "pending"
+  },
+  "whatnot.com": {
     "status": "pending"
   },
   "whatruns.com": {
@@ -44350,6 +47765,15 @@
     "status": "pending"
   },
   "wholesalexl.com": {
+    "status": "pending"
+  },
+  "whoop.com": {
+    "status": "pending"
+  },
+  "whosampled.com": {
+    "status": "pending"
+  },
+  "whyisend.com": {
     "status": "pending"
   },
   "whynot.com": {
@@ -44514,10 +47938,16 @@
   "wisdomtree.eu": {
     "status": "pending"
   },
+  "wisdomtreeconnect.com": {
+    "status": "pending"
+  },
   "wisdomtreeprimeapp.com": {
     "status": "pending"
   },
   "wise.com": {
+    "status": "pending"
+  },
+  "wisemanager.com": {
     "status": "pending"
   },
   "wissen-sie-mehr.de": {
@@ -44688,6 +48118,9 @@
   "world.hyatt": {
     "status": "pending"
   },
+  "world.org": {
+    "status": "pending"
+  },
   "worldcoin-distributors.com": {
     "status": "pending"
   },
@@ -44704,6 +48137,9 @@
     "status": "pending"
   },
   "worldgenealogydatabase.com": {
+    "status": "pending"
+  },
+  "worldscan.org": {
     "status": "pending"
   },
   "wos.xxx": {
@@ -44731,6 +48167,9 @@
     "status": "pending"
   },
   "wpesvc.net": {
+    "status": "pending"
+  },
+  "wpscan.com": {
     "status": "pending"
   },
   "wrench.cbre": {
@@ -44848,6 +48287,12 @@
     "status": "pending"
   },
   "wstopsjobs.cbre": {
+    "status": "pending"
+  },
+  "wurl.com": {
+    "status": "pending"
+  },
+  "wurl.tv": {
     "status": "pending"
   },
   "ww.cbre": {
@@ -44994,6 +48439,12 @@
   "x.com": {
     "status": "pending"
   },
+  "x.grok": {
+    "status": "pending"
+  },
+  "x.grokapp": {
+    "status": "pending"
+  },
   "xadsacademy.com": {
     "status": "pending"
   },
@@ -45030,10 +48481,40 @@
   "xhale.ca": {
     "status": "pending"
   },
+  "xiangkankeji.cn": {
+    "status": "pending"
+  },
+  "xiangkankeji.com": {
+    "status": "pending"
+  },
+  "xiangkannews.cn": {
+    "status": "pending"
+  },
   "xiaomi.com": {
     "status": "pending"
   },
   "xiaomi.market": {
+    "status": "pending"
+  },
+  "xiaomi.net": {
+    "status": "pending"
+  },
+  "xiaomi.org": {
+    "status": "pending"
+  },
+  "xiaomiev.com": {
+    "status": "pending"
+  },
+  "xiaomimimo.com": {
+    "status": "pending"
+  },
+  "xiaomimobile.com": {
+    "status": "pending"
+  },
+  "xiaomiprint.com": {
+    "status": "pending"
+  },
+  "xiaomiwear.com": {
     "status": "pending"
   },
   "xiaomiyoupin.com": {
@@ -45186,6 +48667,9 @@
   "xnxx.com": {
     "status": "pending"
   },
+  "xnxx.gold": {
+    "status": "pending"
+  },
   "xobni.yahoo": {
     "status": "pending"
   },
@@ -45219,6 +48703,9 @@
   "xpresstemplate.cbre": {
     "status": "pending"
   },
+  "xs2a.com": {
+    "status": "pending"
+  },
   "xtractasia.com": {
     "status": "pending"
   },
@@ -45244,6 +48731,12 @@
     "status": "pending"
   },
   "xtrm.com": {
+    "status": "pending"
+  },
+  "xunkid.com": {
+    "status": "pending"
+  },
+  "xunkids.com": {
     "status": "pending"
   },
   "xuppay-statement-analyzer.com": {
@@ -45423,6 +48916,12 @@
   "youla.ru": {
     "status": "pending"
   },
+  "youniqx.com": {
+    "status": "pending"
+  },
+  "youpin.cn": {
+    "status": "pending"
+  },
   "yourblueprintcontextmatters.com": {
     "status": "pending"
   },
@@ -45508,6 +49007,12 @@
     "status": "pending"
   },
   "zammad.com": {
+    "status": "pending"
+  },
+  "zaobao.com": {
+    "status": "pending"
+  },
+  "zaobao.com.sg": {
     "status": "pending"
   },
   "zapier.com": {
@@ -45624,6 +49129,9 @@
   "zipcode.com": {
     "status": "pending"
   },
+  "zmifi.com": {
+    "status": "pending"
+  },
   "zodia.studio": {
     "status": "pending"
   },
@@ -45703,6 +49211,18 @@
     "status": "pending"
   },
   "zoon.ch": {
+    "status": "pending"
+  },
+  "zooplus.co.uk": {
+    "status": "pending"
+  },
+  "zooplus.com": {
+    "status": "pending"
+  },
+  "zooplus.de": {
+    "status": "pending"
+  },
+  "zooplus.net": {
     "status": "pending"
   },
   "zoorec.com": {

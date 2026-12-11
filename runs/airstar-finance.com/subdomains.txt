@@ -1,0 +1,7 @@
+airstar-finance.com
+api.airstar-finance.com
+mail.airstar-finance.com
+mivideo.cdn.airstar-finance.com
+non-auto.airstar-finance.com
+ns4.airstar-finance.com
+ww1.airstar-finance.com
