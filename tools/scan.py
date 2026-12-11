@@ -377,7 +377,7 @@ def scan_domain(domain, progress, checked):
         matched = [r["url"] for r in results if r.get("matched")]
         done_hosts = [r["host"] for r in results]
         append_checked(done_hosts)
-        checked.update(f"https://{h}" for h in done_hosts)
+        checked.update(done_hosts)
         merge_iis_targets(domain, matched)
         log(f"  header filter: {len(results)} checked, {len(matched)} IIS+ASP.NET match(es)")
         git_checkpoint(domain, f"{len(results)} header checks, {len(matched)} IIS")
