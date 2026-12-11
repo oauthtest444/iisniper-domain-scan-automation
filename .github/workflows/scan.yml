@@ -50,6 +50,7 @@ jobs:
       IIS_PROBE_PATHS: "/testttt/testtttt.js,/"
       GIT_PUSH: "1"
       TARGETS_FILE: ${{ (github.event_name == 'workflow_dispatch' && inputs.target != '') && '/tmp/manual-targets.txt' || 'targets.txt' }}
+      ONE_OFF_TARGET: ${{ (github.event_name == 'workflow_dispatch' && inputs.target != '') && '1' || '0' }}
       DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '0' }}
 
     steps:

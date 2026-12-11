@@ -52,6 +52,7 @@ PROBE_THREADS = os.environ.get("PROBE_THREADS", "12")
 CHECKPOINT_SECONDS = int(os.environ.get("CHECKPOINT_SECONDS", "900"))
 DRY_RUN = os.environ.get("DRY_RUN", "0") == "1"
 GIT_PUSH = os.environ.get("GIT_PUSH", "0") == "1"
+ONE_OFF_TARGET = os.environ.get("ONE_OFF_TARGET", "0") == "1"
 
 PROBE_PATHS = [
     p.strip()
@@ -546,6 +547,7 @@ def main():
 
     for d in domains:
         if progress[d].get("status") == "done":
+            log(f"  {d} already done; skipping (reset or remove its progress entry to redo)")
             continue
         if time.time() >= DEADLINE - MIN_DOMAIN_SECONDS:
             log(f"budget exhausted before {d}; leaving it for the next run")
@@ -567,7 +569,10 @@ def main():
     log(f"summary: {total_hits} finding(s), {pending} domain(s) pending")
 
     unfinished = [d for d in domains if progress.get(d, {}).get("status") != "done"]
-    if unfinished:
+    if ONE_OFF_TARGET:
+        # A one-off run must not overwrite the global continuation marker.
+        log("one-off target run; leaving state/.restart untouched")
+    elif unfinished:
         atomic_write(RESTART_MARKER, "\n".join(unfinished) + "\n")
         log(f"restart requested for {len(unfinished)} domain(s)")
     else:
