@@ -1,6 +1,6 @@
 # IISniper scan summary
 
-Updated: 2026-12-11T10:24:38Z
+Updated: 2026-12-11T10:25:56Z
 
 | Domain | Subdomains | Scanned | Findings | Status |
 |---|---|---|---|---|
