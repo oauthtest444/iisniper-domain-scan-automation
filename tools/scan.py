@@ -343,6 +343,7 @@ def main():
 
     if not domains:
         log("targets.txt has no active domains; nothing to do.")
+        RESTART_MARKER.unlink(missing_ok=True)
         write_summary({}, [])
         return 0
 
