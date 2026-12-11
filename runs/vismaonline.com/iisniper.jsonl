@@ -1,0 +1,427 @@
+{"url": "https://ac.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://acc.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://admin.vismashareregister.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://admin.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://ac.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://admin.vismashareregister.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://admin.vismashareregister.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://advisortools.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://administration.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://administration.prod.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://administration.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://administration.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://aiassistant.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://aiassistant.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://aiassistant.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://aiassistant.dev.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.administration.prod.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://advisoradmin.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://admin.update.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.administration.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://advisorapi.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.sms.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.sms.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.sms.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://advisor.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.storage.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://admin.update.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://advisoradmin.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://apistorage.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://apistorage.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://advisorapi.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://apistorage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://apitransaction.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.administration.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://admin.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://advisorapi.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://advisor.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://advisor.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://admin.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://advisoradmin.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://admin.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://admintool.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://admintool.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.identity.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.identity.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.identity.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://api.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://ai.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://ai.test.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://ai.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://admin.update.test.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://api.ai.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://api.ai.stage.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://api.ai.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://api.currency.stage.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://api.currency.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://api.currency.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://apitransaction.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://audit.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://audit.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://auditapi.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://apygateway.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://auth.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://auth-sandbox.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://audit.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://apygateway.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://backendstorage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://backendstorage.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://backup.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://apygateway.internal.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://backendstorage.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://backup.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://backup.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://core.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://core.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://creditcheck-api.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://creditcheck-api.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://creditcheck-restapi.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://creditcheck-soapapi.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://creditcheck-restapi.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://creditcheck-soapapi.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://core.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://core.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://creditcheck-api.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://creditcheck-restapi.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://creditcheck-soapapi.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://currency.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://creditcheck.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://creditcheck.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://creditcheck-ui.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://creditcheck.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://descartesapi.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://descartesfunction.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://descartes.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://descartes.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://descartesfunction.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://descartesfunction.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://casemanagement-customerportal-api.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://casemanagement-customerportal-api.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://casemanagement-customerportal-api.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://casemanagement-spiris-api.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://casemanagement-spiris-api.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://checkout.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://cdn.eaccounting.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://checkout.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://cdn.eaccounting.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://cdn.eaccounting.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://currency.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://currency.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://currency.stage.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://autocollect-restapi.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://autocollect-restapi.stage.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://autocollect-restapi.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://boardroom.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://boardroom-development.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://boardroom-internal.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://boardroom-stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://descarteswebdav.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://devportal-staticfiles.dev.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://descates.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccounting-sandbox.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccounting-sandbox.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingadmintool-sandbox.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://devportal.dev.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingadmin.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingapi.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingadmintool-sandbox.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountinginternalapi.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingapi-sandbox.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountinginternalapi.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingapi-sandbox.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountinginternalapi.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingprinting.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingprinting.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingprinting.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingprinting2.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingprinting2.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccgrafana.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingprinting.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://developer.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingstorage.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccounting.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingclimatereport.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingclimatereport.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingadmintool.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingadmintool.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccprint1337.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eatime.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingreporting.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingclimatereport.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingadmintool.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingreporting.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingstoragefi.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingreporting.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingstoragenl.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingstoragefi.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingstorageno.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingstoragenl.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingstorageno.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingstoragese.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingstoragese.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://devportal-staticfiles.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://devportal-staticfiles.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://devportal.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://devportal.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingwebhooks.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingwebhooks.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eaccountingapi.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://eaccountingapi.stage.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://eaccountingplugins.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://eaccountingplugins.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://eaccountingplugins.stage.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://eaccounting.stage.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://eaccounting.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://eaccountingapi.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://eaccountingtesttool.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://eco.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://etax.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://etax.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://fixedassets.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://elearning.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://features.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://edi.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://hc-cdn.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://hc-cdn-stg.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://etax.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://identity-sandbox.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://hrhero.dev.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://id.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://identity.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://hrhero.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://identity-sandbox.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://identityapi-sandbox.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://invoicing.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://knowledge-and-support-center.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://knowledge-and-support-center-stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://messagestore.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://lg.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://messagestore.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://messagestore.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://messagestore.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://myservices-api.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://myservices-ng.prod.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://myservices-ng.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://myservices-ng.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://myservices-ng.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://myservices.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://myservices.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://notificationservice.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://myservices.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://features.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://features.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://features.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://myservices-api.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://myservices-api.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://junction.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://identityapi-sandbox.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://identity.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://junction.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://identity.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://identity.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://login.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://myservices-api.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eventhub.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://eventhub.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://myservices.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://junction.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://kivraservice.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://lg.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://eco.stage.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://eco.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://kivraservice.stage.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://kivraservice.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://logssearch.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://logssearch.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://logssearch.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://oauth.apistorage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://oauth.apistorage.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://oauth.apistorage.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://online.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://old-sms.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://online.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://old-sms.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://old-sms.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://oauth.apistorage.acc.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://payslipservice.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://passeli.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://payslipweb.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://payslipservice.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://photoservice2.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://prod.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://projektt.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://services.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://servicedirectory.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://servicesdk.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://servicesno.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://servicesnl.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://sms.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://sms.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://sms.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://static.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://static.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://status.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://signicat.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://platformci.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://snowplow.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://snowplow.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://nova-api.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://nova-api.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://photoservice.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://photoservice.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://photoservice.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://servicedirectory.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://servicedirectory.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://services.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://services.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://services.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://servicedirectory.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://portal.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://passeli.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://payslip.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://showroom.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://showroom.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://showroom.dev.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://storage.photoservice.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://storage.photoservice.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://storage.photoservice.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://spotfactoring.stage.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://spotfactoring.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://spotfactoring.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://payslipservice.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://payslip.stage.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://selfservice.developer.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://photoserviceproxy.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://o1.eaccounting.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://storage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://supporttool-sandbox.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://supporttool-sandbox.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://supporttool.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://test-portal.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://subscriptions.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://test-eaccounting.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://test.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://travel.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vasa.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismaanalysis.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismaanalysis.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismaanalysis.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismaconsolidatedaccounts.internal.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismamigrationservice.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismamigrationservice.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismamigrationservice.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismamigrationservice.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismashareregister.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://taxannualaccountsapi.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismaadvisorytools.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://taxannualaccountsapi.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismaadvisorytools.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismarecon.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismaconsolidatedaccounts.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vlaadmintool.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismaconsolidatedaccounts.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismaconsolidatedaccounts.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismarecon.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismarecon.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismaadvisorytools.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vlsapi-sandbox.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://timeclock.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://supporttool.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://test-login.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://timeclock.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://timeclock.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://supporttool.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismataxation.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://supporttool.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://viewer.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://viewer.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismatransactionanalysis.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismataxation.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismataxation.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismatransactionanalysis.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vismatransactionanalysis.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vlaadmintool.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vlaadmintool.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://update.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://telemetry-admintool.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://telemetry-admintool.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://telemetry.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://telemetry-api.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://telemetry.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://update.test.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://telemetry-api.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://update.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://vntc-api.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vntc-api.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vntc-proxy.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vntc-sms-admin.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vntc-sms-admin.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vntc-sms-api.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vntc-proxy.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vntc-sms-api.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vonsupporttool.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vonmocks.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vonmocks.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vntc-sms-admin.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vntc-sms-api.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vntc-api.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vonsupporttool.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://wtse.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.ac.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.ac.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.api.storage.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.apitransaction.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.audit.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.descates.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.boardroom.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.audit.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.descartesfunction.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.fixedassets.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.descartes.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.boardroom-internal.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.descartesapi.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.audit.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.knowledge-and-support-center-stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.knowledge-and-support-center.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.boardroom-development.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.boardroom-stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.lg.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.oauth.apistorage.acc.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.oauth.apistorage.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.oauth.apistorage.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.oauth.apistorage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.update.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.signicat.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.vismaanalysis.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.timeclock.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.update.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.update.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.vismaadvisorytools.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.vismaanalysis.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vonshared.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vonshared.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vonshared.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://voss.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://voss.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://voss.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vlsapi-sandbox.test.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vonmcp.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://vlsapi.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://vlsapi.stage.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://vlsapi.internaltest.vismaonline.com", "iis": true, "vulnerable": false, "status": 400}
+{"url": "https://wtno.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://wtse.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.vntc-api.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.vntc-api.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.vntc-proxy.stage.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.wtse.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.vntc-proxy.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.vntc-api.internaltest.vismaonline.com", "iis": false, "vulnerable": false}
+{"url": "https://www.vismaonline.com", "iis": false, "vulnerable": false}
