@@ -1,0 +1,8 @@
+api.cloudflarepartners.com
+blog.cloudflarepartners.com
+cloudflarepartners.com
+external.cloudflarepartners.com
+news.cloudflarepartners.com
+portal.cloudflarepartners.com
+preview.cloudflarepartners.com
+www.cloudflarepartners.com

@@ -1,0 +1,22 @@
+[
+  "admin.chatdate.app",
+  "am1.chatdate.app",
+  "chatdate.app",
+  "consent.chatdate.app",
+  "db.chatdate.app",
+  "eu1.chatdate.app",
+  "fr1.chatdate.app",
+  "ftp.chatdate.app",
+  "int.chatdate.app",
+  "portal.chatdate.app",
+  "private.chatdate.app",
+  "shot.chatdate.app",
+  "support.chatdate.app",
+  "us1.chatdate.app",
+  "vpn-shot.chatdate.app",
+  "webmail.chatdate.app",
+  "wildcard.chatdate.app",
+  "wildcard.shot.chatdate.app",
+  "wildcard.vpn-shot.chatdate.app",
+  "www.chatdate.app"
+]
