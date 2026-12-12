@@ -1,0 +1,10 @@
+chat.dropmix.com
+dev.dropmix.com
+downloads.dropmix.com
+dropmix.com
+mx.dropmix.com
+news.dropmix.com
+share-tmp.dropmix.com
+share.dropmix.com
+status.dropmix.com
+www.dropmix.com
