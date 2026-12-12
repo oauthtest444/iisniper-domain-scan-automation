@@ -1,0 +1,11 @@
+account.elasticon.co
+beta.elasticon.co
+elasticon.co
+files.elasticon.co
+news.elasticon.co
+stream.elasticon.co
+support.elasticon.co
+test.elasticon.co
+upload.elasticon.co
+video.elasticon.co
+www.elasticon.co

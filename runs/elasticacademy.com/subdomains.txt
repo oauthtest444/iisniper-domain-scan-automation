@@ -1,0 +1,10 @@
+ads.elasticacademy.com
+api.elasticacademy.com
+click.elasticacademy.com
+elasticacademy.com
+gcp.elasticacademy.com
+images.elasticacademy.com
+kubernetes.elasticacademy.com
+media.elasticacademy.com
+storage.elasticacademy.com
+www.elasticacademy.com

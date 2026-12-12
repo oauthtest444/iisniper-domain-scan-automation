@@ -1,0 +1,10 @@
+analytics.elasticbeats.wtf
+cdn.elasticbeats.wtf
+edge.elasticbeats.wtf
+elasticbeats.wtf
+gateway.elasticbeats.wtf
+img.elasticbeats.wtf
+login.elasticbeats.wtf
+store.elasticbeats.wtf
+v3.elasticbeats.wtf
+www.elasticbeats.wtf

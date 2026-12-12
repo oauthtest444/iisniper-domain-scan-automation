@@ -1,0 +1,9 @@
+cdn.elastic.wtf
+downloads.elastic.wtf
+elastic.wtf
+gitlab.elastic.wtf
+news.elastic.wtf
+owa.elastic.wtf
+upload.elastic.wtf
+vpn.elastic.wtf
+www.elastic.wtf

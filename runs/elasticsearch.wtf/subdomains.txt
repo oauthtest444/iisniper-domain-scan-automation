@@ -1,0 +1,6 @@
+elasticsearch.wtf
+forum.elasticsearch.wtf
+gateway.elasticsearch.wtf
+home.elasticsearch.wtf
+wiki.elasticsearch.wtf
+www.elasticsearch.wtf

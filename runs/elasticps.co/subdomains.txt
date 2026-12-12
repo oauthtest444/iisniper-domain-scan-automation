@@ -1,0 +1,12 @@
+analytics.elasticps.co
+autodiscover.elasticps.co
+elasticps.co
+ftp.elasticps.co
+gateway.elasticps.co
+git.elasticps.co
+imap.elasticps.co
+k8s.elasticps.co
+m.elasticps.co
+pop.elasticps.co
+smtp.elasticps.co
+v3.elasticps.co

@@ -1,0 +1,7 @@
+ela.st
+forum.ela.st
+my.ela.st
+news.ela.st
+stats.ela.st
+status.ela.st
+store.ela.st

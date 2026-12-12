@@ -1,0 +1,10 @@
+ads.elasticgov.com
+autodiscover.elasticgov.com
+blog.elasticgov.com
+cloud.elasticgov.com
+elasticgov.com
+int.elasticgov.com
+internal.elasticgov.com
+preview.elasticgov.com
+remote.elasticgov.com
+www.elasticgov.com

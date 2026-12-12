@@ -1,0 +1,9 @@
+https://abm.emaplan.com
+https://abmuat.emaplan.com
+https://content.emaplan.com
+https://externalbeta2.emaplan.com
+https://lbsbeta.emaplan.com
+https://lbsdemo.emaplan.com
+https://mta.emaplan.com
+https://nfu-qa.emaplan.com
+https://nonprodmta.emaplan.com

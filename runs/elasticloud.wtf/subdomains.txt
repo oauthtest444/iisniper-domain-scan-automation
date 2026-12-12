@@ -1,0 +1,6 @@
+app.elasticloud.wtf
+elasticloud.wtf
+public.elasticloud.wtf
+v2.elasticloud.wtf
+v3.elasticloud.wtf
+www.elasticloud.wtf

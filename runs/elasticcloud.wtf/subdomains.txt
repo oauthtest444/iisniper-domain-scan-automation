@@ -1,0 +1,14 @@
+api.elasticcloud.wtf
+app.elasticcloud.wtf
+dns1.elasticcloud.wtf
+elasticcloud.wtf
+external.elasticcloud.wtf
+ftp.elasticcloud.wtf
+internal.elasticcloud.wtf
+mail.elasticcloud.wtf
+ns2.elasticcloud.wtf
+public.elasticcloud.wtf
+smtp.elasticcloud.wtf
+staging.elasticcloud.wtf
+video.elasticcloud.wtf
+www.elasticcloud.wtf
