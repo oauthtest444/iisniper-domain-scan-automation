@@ -1,0 +1,14 @@
+australia.expediataap.com
+autoconfig.expediataap.com
+cloud.expediataap.com
+denmark.expediataap.com
+expediataap.com
+gitlab.expediataap.com
+link.expediataap.com
+live.expediataap.com
+mail.expediataap.com
+remote.expediataap.com
+sweden.expediataap.com
+usa.expediataap.com
+vpn.expediataap.com
+www.expediataap.com

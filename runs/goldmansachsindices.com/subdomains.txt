@@ -1,0 +1,17 @@
+account.goldmansachsindices.com
+api.goldmansachsindices.com
+aws.goldmansachsindices.com
+demo.goldmansachsindices.com
+dns.goldmansachsindices.com
+edge.goldmansachsindices.com
+gcp.goldmansachsindices.com
+goldmansachsindices.com
+k8s.goldmansachsindices.com
+m.goldmansachsindices.com
+mail1.goldmansachsindices.com
+news.goldmansachsindices.com
+ns3.goldmansachsindices.com
+qa.goldmansachsindices.com
+status.goldmansachsindices.com
+store.goldmansachsindices.com
+www.goldmansachsindices.com

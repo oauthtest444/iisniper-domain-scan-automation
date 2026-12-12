@@ -1,0 +1,13 @@
+admin.fromspotify.com
+analytics.fromspotify.com
+artisthub.fromspotify.com
+carthing.fromspotify.com
+fromspotify.com
+owa.fromspotify.com
+sandbox.fromspotify.com
+status.fromspotify.com
+v1.fromspotify.com
+ww2.fromspotify.com
+www.artisthub.fromspotify.com
+www.carthing.fromspotify.com
+www.fromspotify.com

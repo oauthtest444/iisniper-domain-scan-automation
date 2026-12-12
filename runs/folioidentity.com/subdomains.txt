@@ -1,0 +1,11 @@
+dap.folioidentity.com
+dapverification.folioidentity.com
+folioidentity.com
+internal.folioidentity.com
+mail1.folioidentity.com
+private.folioidentity.com
+uat.folioidentity.com
+uatverification.folioidentity.com
+v2.folioidentity.com
+verification.folioidentity.com
+www.folioidentity.com

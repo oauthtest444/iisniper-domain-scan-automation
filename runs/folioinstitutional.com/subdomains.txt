@@ -1,0 +1,9 @@
+autodiscover.folioinstitutional.com
+dap.folioinstitutional.com
+folioinstitutional.com
+info.folioinstitutional.com
+maintenance.folioinstitutional.com
+sandbox.folioinstitutional.com
+test.folioinstitutional.com
+uat.folioinstitutional.com
+www.folioinstitutional.com

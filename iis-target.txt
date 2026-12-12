@@ -1,3 +1,4 @@
+http://email.finn.no
 http://mexzapataelb-e8c6a56362816cf1.elb.us-east-1.amazonaws.com
 http://tours.cunard.com
 http://www.partievincidubai.costacrociere.it
@@ -11,8 +12,12 @@ https://content.emaplan.com
 https://crediario-gcp.acesso.io
 https://criteofeed.ecgh.dk
 https://dka.albert.cz
+https://equibase-store.fanduel.com
 https://externalbeta2.emaplan.com
 https://features.ecgh.dk
+https://gsg-uk.goldman.com
+https://gsg.goldman.com
+https://gspf.goldman.com
 https://lbsbeta.emaplan.com
 https://lbsdemo.emaplan.com
 https://listingreply.ecgh.dk
@@ -21,3 +26,4 @@ https://nfu-qa.emaplan.com
 https://nonprodmta.emaplan.com
 https://tp.toyotaphithan.com
 https://userlookupservice.ecgh.dk
+https://www.gsg-uk.goldman.com
