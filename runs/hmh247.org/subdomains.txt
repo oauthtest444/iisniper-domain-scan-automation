@@ -1,0 +1,8 @@
+app.hmh247.org
+auth.hmh247.org
+clinic.hmh247.org
+clinic.k-test.hmh247.org
+help.hmh247.org
+hmh247.org
+k-test.hmh247.org
+www.hmh247.org

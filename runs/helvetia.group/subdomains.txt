@@ -1,0 +1,13 @@
+alpha.helvetia.group
+demo.helvetia.group
+dev.helvetia.group
+helvetia.group
+my.helvetia.group
+origin.helvetia.group
+prod.helvetia.group
+sandbox.helvetia.group
+test.helvetia.group
+v1.helvetia.group
+v3.helvetia.group
+wcm-author-intg.helvetia.group
+wcm-author-prod.helvetia.group

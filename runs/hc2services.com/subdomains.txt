@@ -1,0 +1,10 @@
+admin.hc2services.com
+api.hc2services.com
+hc2services.com
+mail.hc2services.com
+owa.hc2services.com
+prod.hc2services.com
+remote.hc2services.com
+secure.hc2services.com
+vpn.hc2services.com
+www.hc2services.com

@@ -1,0 +1,16 @@
+api.grindr.mobi
+chat.grindr.mobi
+dns1.grindr.mobi
+dns2.grindr.mobi
+email.grindr.mobi
+gateway.grindr.mobi
+grindr.mobi
+imap.grindr.mobi
+mail.grindr.mobi
+news.grindr.mobi
+pop.grindr.mobi
+prod.grindr.mobi
+secure.grindr.mobi
+smtp.grindr.mobi
+staging.grindr.mobi
+www.grindr.mobi

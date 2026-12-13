@@ -1,0 +1,13 @@
+hof-akm.houseoffun.com
+houseoffun.com
+ns3.houseoffun.com
+pay.houseoffun.com
+pop.houseoffun.com
+sandbox.houseoffun.com
+staging.houseoffun.com
+store.houseoffun.com
+tech.houseoffun.com
+vipplus.houseoffun.com
+webmail.houseoffun.com
+www.houseoffun.com
+www.vipplus.houseoffun.com

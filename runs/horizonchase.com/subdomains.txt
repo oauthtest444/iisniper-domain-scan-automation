@@ -1,0 +1,6 @@
+horizonchase.com
+mx.horizonchase.com
+ns3.horizonchase.com
+smtp.horizonchase.com
+v1.horizonchase.com
+www.horizonchase.com

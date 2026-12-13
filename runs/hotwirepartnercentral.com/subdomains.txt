@@ -1,0 +1,11 @@
+account.hotwirepartnercentral.com
+hostmaster.hotwirepartnercentral.com
+hotwirepartnercentral.com
+login.hotwirepartnercentral.com
+mail.hotwirepartnercentral.com
+mail1.hotwirepartnercentral.com
+qa.hotwirepartnercentral.com
+www-origin.hotwirepartnercentral.com
+www-origin.qa.hotwirepartnercentral.com
+www.hotwirepartnercentral.com
+www.qa.hotwirepartnercentral.com
