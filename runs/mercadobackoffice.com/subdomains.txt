@@ -1,0 +1,9 @@
+developers.mercadobackoffice.com
+express.mercadobackoffice.com
+help.express.mercadobackoffice.com
+hub.mercadobackoffice.com
+kpl.mercadobackoffice.com
+mercadobackoffice.com
+suporte.kpl.mercadobackoffice.com
+wildcard.mercadobackoffice.com
+www.mercadobackoffice.com

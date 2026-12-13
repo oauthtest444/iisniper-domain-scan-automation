@@ -1,6 +1,6 @@
 # IISniper scan summary
 
-Updated: 2026-12-13T10:39:06Z
+Updated: 2026-12-13T16:29:17Z
 
 | Domain | Subdomains | IIS hosts | Checked | Findings | Status |
 |---|---|---|---|---|---|
@@ -746,43 +746,140 @@ Updated: 2026-12-13T10:39:06Z
 | lemon8-app.com | 26 | 0 | 26 | 0 | done |
 | lemonsqueezy.com | 4358 | 0 | 500 | 0 | partial |
 | lineup.com.mx | 55 | 0 | 55 | 0 | done |
-| link.co | - | 0 | 0 | 0 | error |
-| linkedin.com | - | 0 | 0 | 0 | error |
-| linkpop.com | - | 0 | 0 | 0 | error |
-| list-v2--netlify-plugins.netlify.app | - | 0 | 0 | 0 | error |
-| litix.io | - | 0 | 0 | 0 | error |
-| livenation.co.uk | - | 0 | 0 | 0 | error |
-| livenation.com | - | 0 | 0 | 0 | error |
-| livenation.me | - | 0 | 0 | 0 | error |
-| llama.ai | - | 0 | 0 | 0 | error |
-| loanbuilder.com | - | 0 | 0 | 0 | error |
-| logi.com | - | 0 | 0 | 0 | error |
-| logicool.co.jp | - | 0 | 0 | 0 | error |
-| logitech.com | - | 0 | 0 | 0 | error |
-| logitech.com.cn | - | 0 | 0 | 0 | error |
-| logitech.io | - | 0 | 0 | 0 | error |
-| logitechg.com | - | 0 | 0 | 0 | error |
-| logitechg.com.cn | - | 0 | 0 | 0 | error |
-| logstash.net | - | 0 | 0 | 0 | error |
-| logstash.wtf | - | 0 | 0 | 0 | error |
-| lol.onevone | - | 0 | 0 | 0 | error |
-| lovense.com | - | 0 | 0 | 0 | error |
-| luckydays.ca | - | 0 | 0 | 0 | error |
-| luckydays.com | - | 0 | 0 | 0 | error |
-| luxuryretreats.com | - | 0 | 0 | 0 | error |
-| lyft-corp.net | - | 0 | 0 | 0 | error |
-| lyft.com | - | 0 | 0 | 0 | error |
-| lyft.net | - | 0 | 0 | 0 | error |
-| lyftbusiness.com | - | 0 | 0 | 0 | error |
-| lyftmail.com | - | 0 | 0 | 0 | error |
-| lyst.co | - | 0 | 0 | 0 | error |
-| lyst.com | - | 0 | 0 | 0 | error |
-| lystit.com | - | 0 | 0 | 0 | error |
-| m10s.io | - | 0 | 0 | 0 | error |
-| macpaw.com | - | 0 | 0 | 0 | error |
-| magisto.com | - | 0 | 0 | 0 | error |
+| link.co | 65 | 0 | 65 | 0 | done |
+| linkedin.com | 12243 | 0 | 500 | 0 | partial |
+| linkpop.com | 17 | 0 | 17 | 0 | done |
+| list-v2--netlify-plugins.netlify.app | 1 | 0 | 1 | 0 | done |
+| litix.io | 873 | 0 | 500 | 0 | partial |
+| livenation.co.uk | 45 | 0 | 45 | 0 | done |
+| livenation.com | 976 | 2 | 500 | 0 | partial |
+| livenation.me | 9 | 0 | 9 | 0 | done |
+| llama.ai | 29 | 0 | 29 | 0 | done |
+| loanbuilder.com | 30 | 0 | 30 | 0 | done |
+| logi.com | 259 | 0 | 259 | 0 | done |
+| logicool.co.jp | 34 | 0 | 34 | 0 | done |
+| logitech.com | 785 | 2 | 500 | 1 | partial |
+| logitech.com.cn | 43 | 0 | 43 | 0 | done |
+| logitech.io | 421 | 0 | 421 | 0 | done |
+| logitechg.com | 70 | 0 | 70 | 0 | done |
+| logitechg.com.cn | 60 | 0 | 60 | 0 | done |
+| logstash.net | 18 | 0 | 18 | 0 | done |
+| logstash.wtf | 13 | 0 | 13 | 0 | done |
+| lol.onevone | 1 | 0 | 1 | 0 | done |
+| lovense.com | 80 | 0 | 80 | 0 | done |
+| luckydays.ca | 21 | 0 | 21 | 0 | done |
+| luckydays.com | 29 | 0 | 29 | 0 | done |
+| luxuryretreats.com | 4541 | 0 | 500 | 0 | partial |
+| lyft-corp.net | 147 | 0 | 147 | 0 | done |
+| lyft.com | 132 | 0 | 132 | 0 | done |
+| lyft.net | 8200 | 0 | 500 | 0 | partial |
+| lyftbusiness.com | 18 | 0 | 18 | 0 | done |
+| lyftmail.com | 89 | 0 | 89 | 0 | done |
+| lyst.co | 9 | 0 | 9 | 0 | done |
+| lyst.com | 57 | 0 | 57 | 0 | done |
+| lystit.com | 2251 | 0 | 500 | 0 | partial |
+| m10s.io | 521 | 0 | 500 | 0 | partial |
+| macpaw.com | 262 | 0 | 262 | 0 | done |
+| magisto.com | 187 | 0 | 187 | 0 | done |
+| mailpoet.com | 52 | 0 | 52 | 0 | done |
+| malwarebytes.com | 449 | 2 | 449 | 0 | done |
+| managebuilding.com | 4685 | 0 | 500 | 0 | partial |
+| mandsopticians.com | 5 | 0 | 5 | 0 | done |
+| manscaped.com | 121 | 0 | 121 | 0 | done |
+| manscaped.io | 234 | 0 | 234 | 0 | done |
+| marcus.co.uk | 22 | 0 | 22 | 0 | done |
+| marcus.com | 817 | 0 | 500 | 0 | partial |
+| marksandspencer.com | 607 | 1 | 500 | 0 | partial |
+| marksandspencer.com.tr | 12 | 0 | 12 | 0 | done |
+| marksandspencer.gr | 6 | 0 | 6 | 0 | done |
+| marksandspencer.in | 7 | 0 | 7 | 0 | done |
+| marksandspencer.ma | 2 | 0 | 2 | 0 | done |
+| marksandspencerfood.gr | 6 | 0 | 6 | 0 | done |
+| marksandspencerschooluniform.gr | 8 | 0 | 8 | 0 | done |
+| marriott.com | 4460 | 0 | 500 | 0 | partial |
+| marriottbonvoy.com | 97 | 0 | 97 | 0 | done |
+| marrtool.com | 5 | 0 | 5 | 0 | done |
+| masterclass.com | 300 | 0 | 300 | 0 | done |
 | mathem.se | 51 | 0 | 0 | 0 | done |
+| matomo.cloud | 1504 | 0 | 500 | 0 | partial |
+| matomo.org | 98 | 0 | 98 | 0 | done |
 | maventa.com | 44 | 0 | 0 | 0 | done |
+| maxi.rs | 139 | 0 | 139 | 0 | done |
+| mb-cosmos.com | 40 | 0 | 40 | 0 | done |
+| mbamupdates.com | 24 | 0 | 24 | 0 | done |
+| mediatonic.co.uk | 11 | 0 | 11 | 0 | done |
+| mee6.xyz | 14 | 0 | 14 | 0 | done |
+| meesho.com | 220 | 1 | 220 | 0 | done |
+| meesho.io | 9 | 0 | 9 | 0 | done |
+| meeshoapi.com | 26 | 0 | 26 | 0 | done |
+| meeshosupply.com | 19 | 0 | 19 | 0 | done |
+| mega-image.ro | 198 | 0 | 198 | 0 | done |
+| meliplay.com.ar | 2 | 0 | 2 | 0 | done |
+| meliplay.com.pe | 2 | 0 | 2 | 0 | done |
+| meliplay.com.uy | 2 | 0 | 2 | 0 | done |
+| mendix.com | 1210 | 0 | 500 | 0 | partial |
+| mendixcloud.com | 773 | 0 | 500 | 0 | partial |
+| mercadobackoffice.com | 9 | 0 | 9 | 0 | done |
+| mercadolibre.cl | 185 | 0 | 185 | 0 | done |
+| mercadolibre.co.cr | 60 | 0 | 60 | 0 | done |
+| mercadolibre.com | 513 | 0 | 500 | 0 | partial |
+| mercadolibre.com.ar | 275 | 0 | 275 | 0 | done |
+| mercadolibre.com.bo | 48 | 0 | 48 | 0 | done |
+| mercadolibre.com.co | 161 | 0 | 161 | 0 | done |
+| mercadolibre.com.do | 61 | 0 | 61 | 0 | done |
+| mercadolibre.com.ec | 104 | 0 | 104 | 0 | done |
+| mercadolibre.com.gt | 49 | 0 | 49 | 0 | done |
+| mercadolibre.com.hn | 53 | 0 | 53 | 0 | done |
+| mercadolibre.com.mx | 229 | 0 | 229 | 0 | done |
+| mercadolibre.com.ni | 49 | 0 | 49 | 0 | done |
+| mercadolibre.com.pa | 62 | 0 | 62 | 0 | done |
+| mercadolibre.com.pe | 122 | 0 | 122 | 0 | done |
+| mercadolibre.com.py | 49 | 0 | 49 | 0 | done |
+| mercadolibre.com.sv | 48 | 0 | 48 | 0 | done |
+| mercadolibre.com.uy | 138 | 0 | 138 | 0 | done |
+| mercadolivre.com | 26 | 0 | 26 | 0 | done |
+| mercadolivre.com.br | 349 | 0 | 349 | 0 | done |
+| mercadopago.cl | 11 | 0 | 11 | 0 | done |
+| mercadopago.com | 161 | 0 | 161 | 0 | done |
+| mercadopago.com.ar | 34 | 0 | 34 | 0 | done |
+| mercadopago.com.br | 48 | 0 | 48 | 0 | done |
+| mercadopago.com.co | - | 0 | 0 | 0 | error |
+| mercadopago.com.ec | - | 0 | 0 | 0 | error |
+| mercadopago.com.mx | - | 0 | 0 | 0 | error |
+| mercadopago.com.pe | - | 0 | 0 | 0 | error |
+| mercadopago.com.uy | - | 0 | 0 | 0 | error |
+| mercadopago.com.ve | - | 0 | 0 | 0 | error |
+| mercadoplay.co | - | 0 | 0 | 0 | error |
+| mercadoplay.com.pe | - | 0 | 0 | 0 | error |
+| mercadoplay.com.uy | - | 0 | 0 | 0 | error |
+| mercadoplay.pe | - | 0 | 0 | 0 | error |
+| mercadoplay.uy | - | 0 | 0 | 0 | error |
+| mercury.com | - | 0 | 0 | 0 | error |
+| mergify.com | - | 0 | 0 | 0 | error |
+| metamask.github.io | - | 0 | 0 | 0 | error |
+| metamask.io | - | 0 | 0 | 0 | error |
+| metrocompetitions.com | - | 0 | 0 | 0 | error |
+| metronome.com | - | 0 | 0 | 0 | error |
+| mezmo.com | - | 0 | 0 | 0 | error |
+| mgbcareconnect.org | - | 0 | 0 | 0 | error |
+| mi.cn | - | 0 | 0 | 0 | error |
+| mi.com | - | 0 | 0 | 0 | error |
+| microsoft.com | - | 0 | 0 | 0 | error |
+| mifile.cn | - | 0 | 0 | 0 | error |
+| migames.com | - | 0 | 0 | 0 | error |
+| miinsurtech.cn | - | 0 | 0 | 0 | error |
+| miinsurtech.com | - | 0 | 0 | 0 | error |
+| miinsurtech.net | - | 0 | 0 | 0 | error |
+| mijiayoupin.com | - | 0 | 0 | 0 | error |
+| mioffice.cn | - | 0 | 0 | 0 | error |
+| mios.cn | - | 0 | 0 | 0 | error |
+| miot-spec.org | - | 0 | 0 | 0 | error |
+| mipay.com | - | 0 | 0 | 0 | error |
+| mipay.net | - | 0 | 0 | 0 | error |
+| miui.cn | - | 0 | 0 | 0 | error |
+| miui.com | - | 0 | 0 | 0 | error |
+| miwifi.com | - | 0 | 0 | 0 | error |
+| mlstatic.com | - | 0 | 0 | 0 | error |
 | monzo.com | 139 | 0 | 0 | 0 | done |
 | monzo.me | 10 | 0 | 0 | 0 | done |
 | ninja.kiwi | 9 | 0 | 0 | 0 | done |
@@ -818,12 +915,13 @@ Updated: 2026-12-13T10:39:06Z
 | whynot.com | 28 | 0 | 0 | 0 | done |
 | workbox.dk | 16997 | 0 | 0 | 0 | done |
 
-**Total findings:** 3
-**Domains listed:** 813
-**Domains pending:** 15319
+**Total findings:** 4
+**Domains listed:** 910
+**Domains pending:** 15240
 
 ## Vulnerable hosts
 
 - http://www.partievincidubai.costacrociere.it  (body, doc_body, WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15840)  [costacrociere.it]
+- https://alert.logitech.com  (body, doc_body, WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15912)  [logitech.com]
 - https://bmehighway.bolsasymercados.es  (body, doc_body, WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15912)  [bolsasymercados.es]
 - https://tp.toyotaphithan.com  (header:X-Marker, doc_header, WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14305)  [toyotaphithan.com]

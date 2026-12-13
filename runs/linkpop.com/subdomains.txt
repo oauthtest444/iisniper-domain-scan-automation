@@ -1,0 +1,17 @@
+admin.linkpop.com
+autodiscover.linkpop.com
+beta.linkpop.com
+demo.linkpop.com
+dns1.linkpop.com
+linkpop.com
+login.linkpop.com
+m.linkpop.com
+news.linkpop.com
+origin.linkpop.com
+pop.linkpop.com
+private.linkpop.com
+prod.linkpop.com
+public.linkpop.com
+shop.linkpop.com
+status.linkpop.com
+www.linkpop.com
