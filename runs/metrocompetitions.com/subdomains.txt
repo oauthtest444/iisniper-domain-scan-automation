@@ -1,0 +1,9 @@
+mail.metrocompetitions.com
+mailclick.mail.metrocompetitions.com
+metro-assets.metrocompetitions.com
+metrocompetitions.com
+news.metrocompetitions.com
+promo.metrocompetitions.com
+promoclick.promo.metrocompetitions.com
+url5706.promo.metrocompetitions.com
+url6416.mail.metrocompetitions.com

@@ -1,0 +1,6 @@
+autoconfig.mwb-threatintel.com
+autodiscover.mwb-threatintel.com
+link.mwb-threatintel.com
+mail.mwb-threatintel.com
+mwb-threatintel.com
+uptime.mwb-threatintel.com

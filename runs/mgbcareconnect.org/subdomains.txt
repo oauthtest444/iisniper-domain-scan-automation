@@ -1,0 +1,9 @@
+app.k-test.mgbcareconnect.org
+app.mgbcareconnect.org
+auth.k-test.mgbcareconnect.org
+auth.mgbcareconnect.org
+clinic.k-test.mgbcareconnect.org
+clinic.mgbcareconnect.org
+help.mgbcareconnect.org
+k-test.mgbcareconnect.org
+mgbcareconnect.org

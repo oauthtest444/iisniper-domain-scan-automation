@@ -1,0 +1,2 @@
+miot-spec.org
+www.miot-spec.org
