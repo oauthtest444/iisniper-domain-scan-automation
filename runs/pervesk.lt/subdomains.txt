@@ -1,0 +1,17 @@
+account-uat-teroxx-agent.pervesk.lt
+akropole.pervesk.lt
+auth-kyc-dev.pervesk.lt
+auth-kyc-local.pervesk.lt
+auth-kyc-qa.pervesk.lt
+auth-uat-teroxx-agent.pervesk.lt
+dev.pervesk.lt
+email.pervesk.lt
+help.pervesk.lt
+ib-pp.pervesk.lt
+ib.pervesk.lt
+karjera.pervesk.lt
+pervesk.lt
+pion.agents.pervesk.lt
+teroxx.agents.pervesk.lt
+verify.pervesk.lt
+www.pervesk.lt
