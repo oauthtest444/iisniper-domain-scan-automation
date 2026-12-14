@@ -826,3 +826,8 @@ paypal.me
 paypalobjects.com
 payworks.com
 payworks.io
+payzippy.com
+percy.io
+pervesk.lt
+pipopay.com
+pippit.ai
