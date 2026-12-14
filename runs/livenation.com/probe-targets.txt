@@ -1,2 +1,2 @@
-https://concierge.livenation.com
-https://employeeticketing.livenation.com
+https://admin.test08.tour.livenation.com
+https://admin.test09.tour.livenation.com

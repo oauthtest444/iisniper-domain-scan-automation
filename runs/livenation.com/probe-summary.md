@@ -1,6 +1,6 @@
 # NemesIIS detection summary
 
-Generated: 2026-12-13T14:53:09.409007+00:00
+Generated: 2026-12-14T02:20:38.960266+00:00
 
 - Targets: **2**
 - Confirmed: **0**
@@ -10,8 +10,8 @@ Generated: 2026-12-13T14:53:09.409007+00:00
 
 | Target | Result | Host | Variant | Build | Status | Notes |
 |---|---|---|---|---|---|---|
-| https://concierge.livenation.com | BLOCKED | concierge.livenation.com | - | - | - | 32 blocked-shaped response(s) |
-| https://employeeticketing.livenation.com | BLOCKED | employeeticketing.livenation.com | - | - | - | 32 blocked-shaped response(s) |
+| https://admin.test08.tour.livenation.com | BLOCKED | admin.test08.tour.livenation.com | - | - | - | 32 blocked-shaped response(s) |
+| https://admin.test09.tour.livenation.com | BLOCKED | admin.test09.tour.livenation.com | - | - | - | 32 blocked-shaped response(s) |
 
 ## Notes
 

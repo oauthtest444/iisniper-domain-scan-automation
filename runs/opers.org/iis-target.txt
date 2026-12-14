@@ -1,0 +1,4 @@
+https://content-test.opers.org
+https://content.opers.org
+https://student-exemption-env3.opers.org
+https://student-exemption.opers.org

@@ -1,0 +1,12 @@
+api.npmjs.org
+blog-test-2.npmjs.org
+blog.npmjs.org
+docs.npmjs.org
+npmjs.org
+registry.npmjs.org
+search.npmjs.org
+status.npmjs.org
+u003eregistry.npmjs.org
+u003ewww.npmjs.org
+www.npmjs.org
+yarn.npmjs.org

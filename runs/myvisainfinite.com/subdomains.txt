@@ -1,0 +1,8 @@
+cte.myvisainfinite.com
+dev.myvisainfinite.com
+mail1.myvisainfinite.com
+mail2.myvisainfinite.com
+myvisainfinite.com
+preprod.myvisainfinite.com
+staging.myvisainfinite.com
+www.myvisainfinite.com
