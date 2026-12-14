@@ -1,0 +1,4 @@
+open-api.pangleglobal.com
+pangle.pangleglobal.com
+pangleglobal.com
+www.pangleglobal.com

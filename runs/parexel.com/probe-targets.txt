@@ -1,0 +1,5 @@
+https://dr.logistics.parexel.com
+https://earlyphase.clientportal.parexel.com
+https://prd.logistics.parexel.com
+https://scp.clientportal.parexel.com
+https://uat.logistics.parexel.com

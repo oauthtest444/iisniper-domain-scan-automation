@@ -1,3 +1,4 @@
+http://dev554utl1.coupadev.com
 http://email.finn.no
 http://mexzapataelb-e8c6a56362816cf1.elb.us-east-1.amazonaws.com
 http://tours.cunard.com
@@ -23,6 +24,8 @@ https://dmmservice.nba.com
 https://dmmx2.nba.com
 https://dmssearch.nba.com
 https://dmsservice-wf.nba.com
+https://dr.logistics.parexel.com
+https://earlyphase.clientportal.parexel.com
 https://employeeticketing.livenation.com
 https://equibase-store.fanduel.com
 https://externalbeta2.emaplan.com
@@ -39,10 +42,13 @@ https://nfu-qa.emaplan.com
 https://nonprodmta.emaplan.com
 https://office.logitech.com
 https://origin.marksandspencer.com
+https://prd.logistics.parexel.com
+https://scp.clientportal.parexel.com
 https://student-exemption-env3.opers.org
 https://student-exemption.opers.org
 https://toolset-staging.malwarebytes.com
 https://toolset.malwarebytes.com
 https://tp.toyotaphithan.com
+https://uat.logistics.parexel.com
 https://userlookupservice.ecgh.dk
 https://www.gsg-uk.goldman.com
