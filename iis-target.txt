@@ -14,6 +14,7 @@ https://affiliate.napoleongames.be
 https://alert.logitech.com
 https://bmehighway.bolsasymercados.es
 https://carvaluation.ecgh.dk
+https://click.marketing.razorpay.com
 https://concierge.livenation.com
 https://content-test.opers.org
 https://content.emaplan.com
@@ -43,7 +44,9 @@ https://nfu-qa.emaplan.com
 https://nonprodmta.emaplan.com
 https://office.logitech.com
 https://origin.marksandspencer.com
+https://posrevenue.razorpay.com
 https://prd.logistics.parexel.com
+https://qpos.redelcom.cl
 https://scp.clientportal.parexel.com
 https://student-exemption-env3.opers.org
 https://student-exemption.opers.org
@@ -52,4 +55,5 @@ https://toolset.malwarebytes.com
 https://tp.toyotaphithan.com
 https://uat.logistics.parexel.com
 https://userlookupservice.ecgh.dk
+https://view.marketing.razorpay.com
 https://www.gsg-uk.goldman.com

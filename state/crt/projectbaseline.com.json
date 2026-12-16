@@ -1,0 +1,23 @@
+[
+  "aem-dev.projectbaseline.com",
+  "aem-prod.projectbaseline.com",
+  "auth-nonprod.projectbaseline.com",
+  "auth.projectbaseline.com",
+  "blog.projectbaseline.com",
+  "click.projectbaseline.com",
+  "cloud.projectbaseline.com",
+  "dashboard.projectbaseline.com",
+  "enrollment-dev.projectbaseline.com",
+  "go.projectbaseline.com",
+  "image.projectbaseline.com",
+  "jma8thgrade.projectbaseline.com",
+  "mta.projectbaseline.com",
+  "projectbaseline.com",
+  "smetrics.projectbaseline.com",
+  "vercel-stage.projectbaseline.com",
+  "view.projectbaseline.com",
+  "wildcard.projectbaseline.com",
+  "windriver11.projectbaseline.com",
+  "www.advocacy.projectbaseline.com",
+  "www.projectbaseline.com"
+]

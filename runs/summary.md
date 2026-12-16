@@ -1,6 +1,6 @@
 # IISniper scan summary
 
-Updated: 2026-12-16T08:44:00Z
+Updated: 2026-12-16T14:34:38Z
 
 | Domain | Subdomains | IIS hosts | Checked | Findings | Status |
 |---|---|---|---|---|---|
@@ -1064,7 +1064,42 @@ Updated: 2026-12-16T08:44:00Z
 | pressable.com | 39 | 0 | 39 | 0 | done |
 | priceline.com | 7995 | 0 | 500 | 0 | partial |
 | pricerunner.com | 94 | 0 | 94 | 0 | done |
+| primevideo.com | 159 | 0 | 159 | 0 | done |
+| princess.com | 3701 | 0 | 500 | 0 | partial |
+| privy.io | 141 | 0 | 141 | 0 | done |
 | prod-ffs.io | 23 | 0 | 0 | 0 | done |
+| profi.ro | 148 | 0 | 148 | 0 | done |
+| profound.com | 3 | 0 | 3 | 0 | done |
+| projectbaseline.com | 21 | 0 | 21 | 0 | done |
+| pscp.tv | 324 | 0 | 324 | 0 | done |
+| psynet.gg | 228 | 0 | 228 | 0 | done |
+| psyonix.com | 30 | 0 | 30 | 0 | done |
+| publicbikesystem.net | 50 | 0 | 50 | 0 | done |
+| pullrequest.com | 21 | 0 | 21 | 0 | done |
+| py.pl | 4 | 0 | 4 | 0 | done |
+| quip.com | 20631 | 0 | 500 | 0 | partial |
+| quixel.com | 74 | 0 | 74 | 0 | done |
+| quora.com | 66464 | 0 | 500 | 0 | partial |
+| rafflee.co.uk | 29 | 0 | 29 | 0 | done |
+| razorpay.com | 475 | 3 | 475 | 0 | done |
+| rbx.com | 1769 | 0 | 500 | 0 | partial |
+| realme.com | 188 | 0 | 188 | 0 | done |
+| recko.io | 153 | 0 | 153 | 0 | done |
+| reckoproduction.com | 5 | 0 | 5 | 0 | done |
+| reckostaging.com | 8 | 0 | 8 | 0 | done |
+| reddit.com | 24865 | 0 | 500 | 0 | partial |
+| redditblog.com | 3 | 0 | 3 | 0 | done |
+| redditforbusiness.com | 6 | 0 | 6 | 0 | done |
+| reddithelp.com | 13 | 0 | 13 | 0 | done |
+| redditinc.com | 16 | 0 | 16 | 0 | done |
+| redditmedia.com | 269 | 0 | 269 | 0 | done |
+| redditspace.com | 3 | 0 | 3 | 0 | done |
+| redecor.com | 80 | 0 | 80 | 0 | done |
+| redelcom.cl | 38 | 1 | 38 | 0 | done |
+| redis.com | 81 | 0 | 81 | 0 | done |
+| redis.io | 30699 | 0 | 500 | 0 | partial |
+| redislabs.com | 4644 | 0 | 500 | 0 | partial |
+| redoxengine.com | 106 | 0 | 106 | 0 | done |
 | ripe.net | 8623 | 0 | 0 | 0 | done |
 | samenfittorfs.be | 5 | 0 | 0 | 0 | done |
 | sbb.ch | 7551 | 0 | 0 | 0 | done |
@@ -1089,8 +1124,8 @@ Updated: 2026-12-16T08:44:00Z
 | workbox.dk | 16997 | 0 | 0 | 0 | done |
 
 **Total findings:** 4
-**Domains listed:** 1083
-**Domains pending:** 15061
+**Domains listed:** 1118
+**Domains pending:** 15033
 
 ## Vulnerable hosts
 
