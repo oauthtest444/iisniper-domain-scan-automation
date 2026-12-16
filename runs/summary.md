@@ -1,6 +1,6 @@
 # IISniper scan summary
 
-Updated: 2026-12-14T15:50:38Z
+Updated: 2026-12-16T08:44:00Z
 
 | Domain | Subdomains | IIS hosts | Checked | Findings | Status |
 |---|---|---|---|---|---|
@@ -1020,8 +1020,50 @@ Updated: 2026-12-14T15:50:38Z
 | pippit.ai | 29 | 0 | 29 | 0 | done |
 | pismo.io | 661 | 0 | 500 | 0 | partial |
 | pixiv.net | 578 | 0 | 500 | 0 | partial |
+| placera.se | 6 | 0 | 6 | 0 | done |
+| plaid.com | 383 | 0 | 383 | 0 | done |
+| platacard.mx | 71 | 0 | 71 | 0 | done |
+| platformservices.io | 37 | 0 | 37 | 0 | done |
+| playartifact.com | 4 | 0 | 4 | 0 | done |
+| playcanv.as | 4 | 0 | 4 | 0 | done |
+| playcanvas.com | 45 | 0 | 45 | 0 | done |
+| playstation.com | 2317 | 0 | 500 | 0 | partial |
+| playstation.net | 15666 | 0 | 500 | 0 | partial |
+| playticorp.com | 80 | 0 | 80 | 0 | done |
+| playtika.com | 425 | 0 | 425 | 0 | done |
+| playtika.cvs | 1 | 0 | 1 | 0 | done |
+| playtika.slotomania | 1 | 0 | 1 | 0 | done |
+| playwonderbox.com | 2 | 0 | 2 | 0 | done |
+| playwonderbox.com.br | 2 | 0 | 2 | 0 | done |
+| playwsop.com | 9 | 0 | 9 | 0 | done |
+| plst.com | 33 | 0 | 33 | 0 | done |
+| pluralsight.com | 235 | 0 | 235 | 0 | done |
+| pocruises.com | 250 | 1 | 250 | 0 | done |
+| poe.com | 753 | 0 | 500 | 0 | partial |
+| pokerstars.app | 1 | 0 | 1 | 0 | done |
+| pokerstars.casino | 1 | 0 | 1 | 0 | done |
+| pokerstars.exe | 1 | 0 | 1 | 0 | done |
+| polarres.com | 89 | 0 | 89 | 0 | done |
+| polygon.technology | 1769 | 0 | 500 | 0 | partial |
+| pornbox.com | 28 | 0 | 28 | 0 | done |
+| pornworld.com | 11 | 0 | 11 | 0 | done |
+| portalinmobiliario.cl | 37 | 0 | 37 | 0 | done |
+| portalinmobiliario.com | 20 | 0 | 20 | 0 | done |
 | portofantwerp.com | 144 | 0 | 0 | 0 | done |
 | portofantwerpbruges.com | 86 | 0 | 0 | 0 | done |
+| portswigger.net | 81 | 0 | 81 | 0 | done |
+| powerappsportals.com | 61503 | 0 | 500 | 0 | partial |
+| ppb.com | 11 | 0 | 11 | 0 | done |
+| ppbdev.com | 345 | 0 | 345 | 0 | done |
+| practicalbusinessskills.org | 25 | 0 | 25 | 0 | done |
+| practicalmoneyskills.com | 634 | 0 | 500 | 0 | partial |
+| practicalmoneyskills.org | 13 | 0 | 13 | 0 | done |
+| preempt.com | 17 | 0 | 17 | 0 | done |
+| preemptsecurity.com | 5 | 0 | 5 | 0 | done |
+| prelert.com | 9 | 0 | 9 | 0 | done |
+| pressable.com | 39 | 0 | 39 | 0 | done |
+| priceline.com | 7995 | 0 | 500 | 0 | partial |
+| pricerunner.com | 94 | 0 | 94 | 0 | done |
 | prod-ffs.io | 23 | 0 | 0 | 0 | done |
 | ripe.net | 8623 | 0 | 0 | 0 | done |
 | samenfittorfs.be | 5 | 0 | 0 | 0 | done |
@@ -1047,8 +1089,8 @@ Updated: 2026-12-14T15:50:38Z
 | workbox.dk | 16997 | 0 | 0 | 0 | done |
 
 **Total findings:** 4
-**Domains listed:** 1041
-**Domains pending:** 15096
+**Domains listed:** 1083
+**Domains pending:** 15061
 
 ## Vulnerable hosts
 

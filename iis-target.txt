@@ -2,6 +2,7 @@ http://dev554utl1.coupadev.com
 http://email.finn.no
 http://mexzapataelb-e8c6a56362816cf1.elb.us-east-1.amazonaws.com
 http://tours.cunard.com
+http://tours.pocruises.com
 http://www.partievincidubai.costacrociere.it
 https://abm.emaplan.com
 https://abmuat.emaplan.com
