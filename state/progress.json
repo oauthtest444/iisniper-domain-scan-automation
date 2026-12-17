@@ -366,10 +366,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797494858,
+    "started": 1797515871,
     "status": "partial",
     "subdomains": 745,
-    "updated": 1797494900
+    "updated": 1797515931
   },
   "3dnma.com": {
     "status": "pending"
@@ -468,10 +468,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797494900,
+    "started": 1797515931,
     "status": "partial",
     "subdomains": 4771,
-    "updated": 1797494926
+    "updated": 1797515964
   },
   "8x8.id": {
     "status": "pending"
@@ -856,19 +856,19 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797494926,
+    "started": 1797515964,
     "status": "partial",
     "subdomains": 1976,
-    "updated": 1797495570
+    "updated": 1797516701
   },
   "acronis.work": {
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797495570,
+    "started": 1797516701,
     "status": "partial",
     "subdomains": 501,
-    "updated": 1797495708
+    "updated": 1797516845
   },
   "across.to": {
     "status": "pending"
@@ -962,10 +962,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797495709,
+    "started": 1797516845,
     "status": "partial",
     "subdomains": 7471,
-    "updated": 1797495743
+    "updated": 1797516879
   },
   "adm.cloud": {
     "status": "pending"
@@ -1221,10 +1221,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797495743,
+    "started": 1797516879,
     "status": "partial",
     "subdomains": 872,
-    "updated": 1797495889
+    "updated": 1797517024
   },
   "agribusiness.cbre": {
     "status": "pending"
@@ -1248,10 +1248,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797495889,
+    "started": 1797517024,
     "status": "partial",
     "subdomains": 6425,
-    "updated": 1797495942
+    "updated": 1797517077
   },
   "ahfacademy.ca": {
     "status": "pending"
@@ -1260,19 +1260,19 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797495942,
+    "started": 1797517077,
     "status": "partial",
     "subdomains": 730,
-    "updated": 1797496136
+    "updated": 1797517210
   },
   "aholdusa.com": {
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797496136,
+    "started": 1797517210,
     "status": "partial",
     "subdomains": 1314,
-    "updated": 1797496237
+    "updated": 1797517312
   },
   "ahwetzeitounakuwait.com": {
     "status": "pending"
@@ -1290,10 +1290,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797496237,
+    "started": 1797517312,
     "status": "partial",
     "subdomains": 1592,
-    "updated": 1797496315
+    "updated": 1797517392
   },
   "aidermoncoeur.ca": {
     "status": "pending"
@@ -1357,10 +1357,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797496315,
+    "started": 1797517392,
     "status": "partial",
     "subdomains": 1839,
-    "updated": 1797496395
+    "updated": 1797517481
   },
   "airbnb.org": {
     "checked": 65,
@@ -1931,10 +1931,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797496395,
+    "started": 1797517481,
     "status": "partial",
     "subdomains": 612,
-    "updated": 1797496529
+    "updated": 1797517621
   },
   "amazon.cl": {
     "checked": 28,
@@ -1963,19 +1963,19 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797496529,
+    "started": 1797517621,
     "status": "partial",
     "subdomains": 681,
-    "updated": 1797496658
+    "updated": 1797517755
   },
   "amazon.co.uk": {
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797496658,
+    "started": 1797517755,
     "status": "partial",
     "subdomains": 825,
-    "updated": 1797496788
+    "updated": 1797517887
   },
   "amazon.co.za": {
     "checked": 123,
@@ -1991,10 +1991,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797496788,
+    "started": 1797517887,
     "status": "partial",
     "subdomains": 74813,
-    "updated": 1797496982
+    "updated": 1797518086
   },
   "amazon.com.au": {
     "checked": 316,
@@ -2060,10 +2060,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797496982,
+    "started": 1797518086,
     "status": "partial",
     "subdomains": 628,
-    "updated": 1797497112
+    "updated": 1797518217
   },
   "amazon.eg": {
     "checked": 162,
@@ -2099,10 +2099,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797497112,
+    "started": 1797518217,
     "status": "partial",
     "subdomains": 20305,
-    "updated": 1797497114
+    "updated": 1797518230
   },
   "amazon.it": {
     "checked": 463,
@@ -2345,10 +2345,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797497114,
+    "started": 1797518230,
     "status": "partial",
     "subdomains": 590,
-    "updated": 1797497341
+    "updated": 1797518461
   },
   "anduril.com.au": {
     "checked": 24,
@@ -2364,10 +2364,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797497341,
+    "started": 1797518461,
     "status": "partial",
     "subdomains": 2976,
-    "updated": 1797498079
+    "updated": 1797519206
   },
   "andurildev.au": {
     "checked": 72,
@@ -2385,10 +2385,10 @@
     "error": "RuntimeError: crt.name lookup failed for andurildev.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797498079,
+    "started": 1797519206,
     "status": "partial",
     "subdomains": 813,
-    "updated": 1797498304
+    "updated": 1797519465
   },
   "anfcorp.com": {
     "checked": 346,
@@ -2897,10 +2897,10 @@
     "error": "RuntimeError: crt.name lookup failed for apnic.net: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797498304,
+    "started": 1797519465,
     "status": "partial",
     "subdomains": 3846,
-    "updated": 1797498337
+    "updated": 1797519497
   },
   "apotheke.com": {
     "status": "pending"
@@ -2972,10 +2972,10 @@
     "error": "RuntimeError: crt.name lookup failed for apple.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797498337,
+    "started": 1797519497,
     "status": "partial",
     "subdomains": 52741,
-    "updated": 1797498657
+    "updated": 1797519818
   },
   "appletv.flickr": {
     "status": "pending"
@@ -3365,10 +3365,10 @@
     "error": "RuntimeError: crt.name lookup failed for artstation.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797498657,
+    "started": 1797519818,
     "status": "partial",
     "subdomains": 27057,
-    "updated": 1797498663
+    "updated": 1797519827
   },
   "arubainstanton.com": {
     "status": "pending"
@@ -3669,20 +3669,20 @@
     "error": "RuntimeError: crt.name lookup failed for atlassian.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797498663,
+    "started": 1797519827,
     "status": "partial",
     "subdomains": 26918,
-    "updated": 1797498925
+    "updated": 1797520100
   },
   "atlassian.net": {
     "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for atlassian.net: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797498925,
+    "started": 1797520100,
     "status": "partial",
     "subdomains": 58097,
-    "updated": 1797498931
+    "updated": 1797520110
   },
   "atlastunnel.com": {
     "status": "pending"
@@ -4365,10 +4365,10 @@
     "error": "RuntimeError: crt.name lookup failed for badoo.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797498931,
+    "started": 1797520110,
     "status": "partial",
     "subdomains": 2412,
-    "updated": 1797498936
+    "updated": 1797520120
   },
   "badoo.mobile": {
     "status": "pending"
@@ -5112,10 +5112,10 @@
     "error": "RuntimeError: crt.name lookup failed for betfair.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797498936,
+    "started": 1797520120,
     "status": "partial",
     "subdomains": 1831,
-    "updated": 1797499072
+    "updated": 1797520179
   },
   "betfair.es": {
     "checked": 417,
@@ -5840,10 +5840,10 @@
     "error": "RuntimeError: crt.name lookup failed for blendlabs.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499072,
+    "started": 1797520179,
     "status": "partial",
     "subdomains": 2385,
-    "updated": 1797499168
+    "updated": 1797520278
   },
   "blincyto.fr": {
     "status": "pending"
@@ -6152,10 +6152,10 @@
     "error": "RuntimeError: crt.name lookup failed for booking.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499168,
+    "started": 1797520278,
     "status": "partial",
     "subdomains": 2226,
-    "updated": 1797499206
+    "updated": 1797520321
   },
   "bookingholdings-coe.com": {
     "checked": 10,
@@ -6219,10 +6219,10 @@
     "error": "RuntimeError: crt.name lookup failed for booth.pm: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499206,
+    "started": 1797520321,
     "status": "partial",
     "subdomains": 119757,
-    "updated": 1797499213
+    "updated": 1797520333
   },
   "boots.com": {
     "status": "pending"
@@ -6418,10 +6418,10 @@
     "error": "RuntimeError: crt.name lookup failed for box.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499213,
+    "started": 1797520333,
     "status": "partial",
     "subdomains": 35170,
-    "updated": 1797499216
+    "updated": 1797520337
   },
   "boxcloud.com": {
     "checked": 70,
@@ -6478,10 +6478,10 @@
     "error": "RuntimeError: crt.name lookup failed for braintree-api.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499216,
+    "started": 1797520337,
     "status": "partial",
     "subdomains": 1368,
-    "updated": 1797499333
+    "updated": 1797520466
   },
   "braintree.com": {
     "status": "pending"
@@ -6513,10 +6513,10 @@
     "error": "RuntimeError: crt.name lookup failed for braintreepayments.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499333,
+    "started": 1797520466,
     "status": "partial",
     "subdomains": 719,
-    "updated": 1797499403
+    "updated": 1797520552
   },
   "branch.io": {
     "status": "pending"
@@ -6680,10 +6680,10 @@
     "error": "RuntimeError: crt.name lookup failed for browserstack.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499403,
+    "started": 1797520552,
     "status": "partial",
     "subdomains": 546,
-    "updated": 1797499570
+    "updated": 1797520723
   },
   "brumikobjavitel.sk": {
     "status": "pending"
@@ -6728,10 +6728,10 @@
     "error": "RuntimeError: crt.name lookup failed for buddypress.org: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499570,
+    "started": 1797520723,
     "status": "partial",
     "subdomains": 575,
-    "updated": 1797499572
+    "updated": 1797520731
   },
   "buddyprofits.com": {
     "checked": 19,
@@ -6755,10 +6755,10 @@
     "error": "RuntimeError: crt.name lookup failed for budgetair.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499572,
+    "started": 1797520731,
     "status": "partial",
     "subdomains": 1911,
-    "updated": 1797499604
+    "updated": 1797520768
   },
   "budgetimpactmodels.co": {
     "status": "pending"
@@ -6775,8 +6775,8 @@
     "updated": 1797037872
   },
   "buffalo_studios.newflashbingo": {
-    "error": "RuntimeError: crt.name lookup failed for buffalo_studios.newflashbingo: HTTP Error 429: Too Many Requests",
-    "started": 1797499604,
+    "error": "RuntimeError: crt.name lookup failed for buffalo_studios.newflashbingo: HTTP Error 400: Bad Request",
+    "started": 1797520768,
     "status": "error"
   },
   "bug-bounty.com": {
@@ -6899,10 +6899,10 @@
     "error": "RuntimeError: crt.name lookup failed for bumble.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499665,
+    "started": 1797520833,
     "status": "partial",
     "subdomains": 802,
-    "updated": 1797499703
+    "updated": 1797520879
   },
   "bumblebff.app": {
     "status": "pending"
@@ -7121,10 +7121,10 @@
     "error": "RuntimeError: crt.name lookup failed for byspotify.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499703,
+    "started": 1797520879,
     "status": "partial",
     "subdomains": 522,
-    "updated": 1797499738
+    "updated": 1797520916
   },
   "byte-stack.net": {
     "status": "pending"
@@ -7556,10 +7556,10 @@
     "error": "RuntimeError: crt.name lookup failed for capitalone.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499738,
+    "started": 1797520916,
     "status": "partial",
     "subdomains": 6260,
-    "updated": 1797499781
+    "updated": 1797520967
   },
   "capitalone.uk": {
     "status": "pending"
@@ -7572,10 +7572,10 @@
     "error": "RuntimeError: crt.name lookup failed for capitalonegslbex.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499781,
+    "started": 1797520967,
     "status": "partial",
     "subdomains": 2751,
-    "updated": 1797499819
+    "updated": 1797521006
   },
   "capitaloneshopping.com": {
     "checked": 95,
@@ -7693,10 +7693,10 @@
     "error": "RuntimeError: crt.name lookup failed for carnival.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499819,
+    "started": 1797521006,
     "status": "partial",
     "subdomains": 6252,
-    "updated": 1797499890
+    "updated": 1797521099
   },
   "carnival.com.au": {
     "checked": 50,
@@ -7849,10 +7849,10 @@
     "error": "RuntimeError: crt.name lookup failed for cbhq.net: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499890,
+    "started": 1797521099,
     "status": "partial",
     "subdomains": 684,
-    "updated": 1797499933
+    "updated": 1797521162
   },
   "cbib.biz": {
     "status": "pending"
@@ -8951,10 +8951,10 @@
     "error": "RuntimeError: crt.name lookup failed for chaturbate.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499933,
+    "started": 1797521162,
     "status": "partial",
     "subdomains": 22457,
-    "updated": 1797499935
+    "updated": 1797521165
   },
   "chauffeur-uber.fr": {
     "status": "pending"
@@ -9000,10 +9000,10 @@
     "error": "RuntimeError: crt.name lookup failed for cheaptickets.nl: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499935,
+    "started": 1797521165,
     "status": "partial",
     "subdomains": 4814,
-    "updated": 1797499948
+    "updated": 1797521181
   },
   "checkfelix.com": {
     "checked": 126,
@@ -10549,10 +10549,10 @@
     "error": "RuntimeError: crt.name lookup failed for cloud.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797499948,
+    "started": 1797521181,
     "status": "partial",
     "subdomains": 3653,
-    "updated": 1797500002
+    "updated": 1797521256
   },
   "cloud.gov": {
     "status": "pending"
@@ -10583,10 +10583,10 @@
     "error": "RuntimeError: crt.name lookup failed for cloudflare.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797500002,
+    "started": 1797521256,
     "status": "partial",
     "subdomains": 24698,
-    "updated": 1797500036
+    "updated": 1797521304
   },
   "cloudflarepartners.com": {
     "checked": 8,
@@ -10917,10 +10917,10 @@
     "error": "RuntimeError: crt.name lookup failed for coinbase.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797500036,
+    "started": 1797521304,
     "status": "partial",
     "subdomains": 631,
-    "updated": 1797500234
+    "updated": 1797521502
   },
   "coinbase.pm": {
     "status": "pending"
@@ -11031,10 +11031,10 @@
     "error": "RuntimeError: crt.name lookup failed for coloros.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797500234,
+    "started": 1797521502,
     "status": "partial",
     "subdomains": 657,
-    "updated": 1797500275
+    "updated": 1797521550
   },
   "columbia.cbre": {
     "status": "pending"
@@ -11266,10 +11266,10 @@
     "error": "RuntimeError: crt.name lookup failed for compass.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797500275,
+    "started": 1797521550,
     "status": "partial",
     "subdomains": 512,
-    "updated": 1797500414
+    "updated": 1797521657
   },
   "comperemedia.com": {
     "status": "pending"
@@ -12131,20 +12131,20 @@
     "error": "RuntimeError: crt.name lookup failed for coupadev.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 1,
-    "started": 1797500414,
+    "started": 1797521657,
     "status": "partial",
     "subdomains": 562,
-    "updated": 1797500702
+    "updated": 1797521880
   },
   "coupahost.com": {
     "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for coupahost.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797500702,
+    "started": 1797521880,
     "status": "partial",
     "subdomains": 2634,
-    "updated": 1797500868
+    "updated": 1797522051
   },
   "coupainvoicesmash.com": {
     "checked": 26,
@@ -13122,10 +13122,10 @@
     "error": "RuntimeError: crt.name lookup failed for creditkarma.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797500868,
+    "started": 1797522051,
     "status": "partial",
     "subdomains": 1235,
-    "updated": 1797500900
+    "updated": 1797522099
   },
   "creditkarma.mobile": {
     "status": "pending"
@@ -13250,10 +13250,10 @@
     "error": "RuntimeError: crt.name lookup failed for crowdstrike.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797500900,
+    "started": 1797522099,
     "status": "partial",
     "subdomains": 1017,
-    "updated": 1797501078
+    "updated": 1797522277
   },
   "crowdstrike.de": {
     "status": "pending"
@@ -13292,10 +13292,10 @@
     "error": "RuntimeError: crt.name lookup failed for crypto.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797501078,
+    "started": 1797522277,
     "status": "partial",
     "subdomains": 576,
-    "updated": 1797501178
+    "updated": 1797522383
   },
   "cryptoclarivate.com": {
     "status": "pending"
@@ -13602,10 +13602,10 @@
     "error": "RuntimeError: crt.name lookup failed for cvs.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797501178,
+    "started": 1797522383,
     "status": "partial",
     "subdomains": 14554,
-    "updated": 1797501276
+    "updated": 1797522490
   },
   "cvservicesllc.com": {
     "status": "pending"
@@ -13783,10 +13783,10 @@
     "error": "RuntimeError: crt.name lookup failed for dailypay.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797501276,
+    "started": 1797522490,
     "status": "partial",
     "subdomains": 513,
-    "updated": 1797501409
+    "updated": 1797522630
   },
   "daimler.com": {
     "status": "pending"
@@ -13942,10 +13942,10 @@
     "error": "RuntimeError: crt.name lookup failed for databricks.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797501409,
+    "started": 1797522630,
     "status": "partial",
     "subdomains": 2346,
-    "updated": 1797501511
+    "updated": 1797522732
   },
   "datacamp.com": {
     "status": "pending"
@@ -14068,10 +14068,10 @@
     "error": "RuntimeError: crt.name lookup failed for dba.dk: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797501511,
+    "started": 1797522732,
     "status": "partial",
     "subdomains": 555,
-    "updated": 1797501607
+    "updated": 1797522829
   },
   "dbc-9a3f8ed1-7608.cloud": {
     "status": "pending"
@@ -16005,10 +16005,10 @@
     "error": "RuntimeError: crt.name lookup failed for dox.pub: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797501607,
+    "started": 1797522829,
     "status": "partial",
     "subdomains": 6058,
-    "updated": 1797501639
+    "updated": 1797522862
   },
   "doximity-staging.services": {
     "checked": 109,
@@ -16537,10 +16537,10 @@
     "error": "RuntimeError: crt.name lookup failed for dynatracelabs.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797501639,
+    "started": 1797522862,
     "status": "partial",
     "subdomains": 3428,
-    "updated": 1797501837
+    "updated": 1797523064
   },
   "dynsystem.kr": {
     "status": "pending"
@@ -16688,10 +16688,10 @@
     "error": "RuntimeError: crt.name lookup failed for dyson.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797501837,
+    "started": 1797523064,
     "status": "partial",
     "subdomains": 3364,
-    "updated": 1797502160
+    "updated": 1797523387
   },
   "dyson.com.au": {
     "checked": 149,
@@ -17084,10 +17084,10 @@
     "error": "RuntimeError: crt.name lookup failed for earlywarning.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797502160,
+    "started": 1797523387,
     "status": "partial",
     "subdomains": 700,
-    "updated": 1797502208
+    "updated": 1797523436
   },
   "earlywarning.io": {
     "status": "pending"
@@ -17619,20 +17619,20 @@
     "error": "RuntimeError: crt.name lookup failed for elastic.co: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797502208,
+    "started": 1797523436,
     "status": "partial",
     "subdomains": 904,
-    "updated": 1797502263
+    "updated": 1797523495
   },
   "elastic.dev": {
     "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for elastic.dev: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797502263,
+    "started": 1797523495,
     "status": "partial",
     "subdomains": 3461,
-    "updated": 1797502334
+    "updated": 1797523576
   },
   "elastic.wtf": {
     "checked": 9,
@@ -17999,20 +17999,20 @@
     "error": "RuntimeError: crt.name lookup failed for elisa.ee: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797502334,
+    "started": 1797523576,
     "status": "partial",
     "subdomains": 9314,
-    "updated": 1797502371
+    "updated": 1797523612
   },
   "elisa.fi": {
     "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for elisa.fi: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797502371,
+    "started": 1797523612,
     "status": "partial",
     "subdomains": 3835,
-    "updated": 1797502567
+    "updated": 1797523811
   },
   "elisaviihde.fi": {
     "checked": 133,
@@ -18054,10 +18054,10 @@
     "error": "RuntimeError: crt.name lookup failed for elstc.co: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797502567,
+    "started": 1797523811,
     "status": "partial",
     "subdomains": 15991,
-    "updated": 1797502666
+    "updated": 1797523910
   },
   "elvetino.ch": {
     "findings": 0,
@@ -18528,10 +18528,10 @@
     "error": "RuntimeError: crt.name lookup failed for epicgames.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797502666,
+    "started": 1797523910,
     "status": "partial",
     "subdomains": 7655,
-    "updated": 1797502794
+    "updated": 1797524045
   },
   "epicgames.dev": {
     "status": "pending"
@@ -18541,10 +18541,10 @@
     "error": "RuntimeError: crt.name lookup failed for epicgames.net: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797502794,
+    "started": 1797524045,
     "status": "partial",
     "subdomains": 4376,
-    "updated": 1797502902
+    "updated": 1797524163
   },
   "epicswag.com": {
     "status": "pending"
@@ -19121,10 +19121,10 @@
     "error": "RuntimeError: crt.name lookup failed for evernote.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797502902,
+    "started": 1797524164,
     "status": "partial",
     "subdomains": 816,
-    "updated": 1797502972
+    "updated": 1797524236
   },
   "everwild.fr": {
     "status": "pending"
@@ -19481,10 +19481,10 @@
     "error": "RuntimeError: crt.name lookup failed for expedia.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797502972,
+    "started": 1797524236,
     "status": "partial",
     "subdomains": 3990,
-    "updated": 1797503084
+    "updated": 1797524365
   },
   "expediaagents.com": {
     "checked": 15,
@@ -19708,10 +19708,10 @@
     "error": "RuntimeError: crt.name lookup failed for facebook.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797503084,
+    "started": 1797524365,
     "status": "partial",
     "subdomains": 73199,
-    "updated": 1797503099
+    "updated": 1797524402
   },
   "facebookiq.fr": {
     "status": "pending"
@@ -19833,10 +19833,10 @@
     "error": "RuntimeError: crt.name lookup failed for fanbox.cc: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797503099,
+    "started": 1797524402,
     "status": "partial",
     "subdomains": 7567,
-    "updated": 1797503123
+    "updated": 1797524423
   },
   "fanduel.android": {
     "status": "pending"
@@ -19846,10 +19846,10 @@
     "error": "RuntimeError: crt.name lookup failed for fanduel.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 1,
-    "started": 1797503123,
+    "started": 1797524423,
     "status": "partial",
     "subdomains": 1213,
-    "updated": 1797503226
+    "updated": 1797524529
   },
   "fanniemay.com": {
     "status": "pending"
@@ -19960,10 +19960,10 @@
     "error": "RuntimeError: crt.name lookup failed for fastretailing.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797503226,
+    "started": 1797524529,
     "status": "partial",
     "subdomains": 2179,
-    "updated": 1797503931
+    "updated": 1797525237
   },
   "fasttrack.it": {
     "status": "pending"
@@ -20134,10 +20134,10 @@
     "error": "RuntimeError: crt.name lookup failed for fetlife.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797503931,
+    "started": 1797525237,
     "status": "partial",
     "subdomains": 563,
-    "updated": 1797503986
+    "updated": 1797525296
   },
   "fetlifemail.com": {
     "checked": 49,
@@ -20293,10 +20293,10 @@
     "error": "RuntimeError: crt.name lookup failed for files.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797503986,
+    "started": 1797525296,
     "status": "partial",
     "subdomains": 3505,
-    "updated": 1797503994
+    "updated": 1797525301
   },
   "filezilla-project.org": {
     "status": "pending"
@@ -20461,20 +20461,20 @@
     "error": "RuntimeError: crt.name lookup failed for finn.no: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 1,
-    "started": 1797503994,
+    "started": 1797525301,
     "status": "partial",
     "subdomains": 1193,
-    "updated": 1797504068
+    "updated": 1797525378
   },
   "finnair.com": {
     "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for finnair.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797504068,
+    "started": 1797525378,
     "status": "partial",
     "subdomains": 1432,
-    "updated": 1797504196
+    "updated": 1797525508
   },
   "finnairshop.com": {
     "checked": 12,
@@ -20704,10 +20704,10 @@
     "error": "RuntimeError: crt.name lookup failed for flipkart.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797504196,
+    "started": 1797525508,
     "status": "partial",
     "subdomains": 1236,
-    "updated": 1797504267
+    "updated": 1797525581
   },
   "flipkey.com": {
     "status": "pending"
@@ -21061,10 +21061,10 @@
     "error": "RuntimeError: crt.name lookup failed for forescout.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797504267,
+    "started": 1797525581,
     "status": "partial",
     "subdomains": 557,
-    "updated": 1797504369
+    "updated": 1797525683
   },
   "forescoutcloud.net": {
     "checked": 131,
@@ -21140,10 +21140,10 @@
     "error": "RuntimeError: crt.name lookup failed for found.io: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797504369,
+    "started": 1797525683,
     "status": "partial",
     "subdomains": 1585,
-    "updated": 1797504855
+    "updated": 1797526172
   },
   "foundationip.eu": {
     "status": "pending"
@@ -21333,10 +21333,10 @@
     "error": "RuntimeError: crt.name lookup failed for frontgatetickets.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797504855,
+    "started": 1797526172,
     "status": "partial",
     "subdomains": 1448,
-    "updated": 1797504869
+    "updated": 1797526202
   },
   "frontiera-dr.cbre": {
     "status": "pending"
@@ -22337,30 +22337,30 @@
     "error": "RuntimeError: crt.name lookup failed for gitlab.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797504869,
+    "started": 1797526202,
     "status": "partial",
     "subdomains": 773,
-    "updated": 1797504914
+    "updated": 1797526266
   },
   "gitlab.net": {
     "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for gitlab.net: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797504914,
+    "started": 1797526266,
     "status": "partial",
     "subdomains": 1385,
-    "updated": 1797505044
+    "updated": 1797526401
   },
   "gitlab.org": {
     "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for gitlab.org: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797505044,
+    "started": 1797526401,
     "status": "partial",
     "subdomains": 1597,
-    "updated": 1797505056
+    "updated": 1797526411
   },
   "gitlab.prod": {
     "status": "pending"
@@ -22804,10 +22804,10 @@
     "error": "RuntimeError: crt.name lookup failed for goodrx.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797505056,
+    "started": 1797526411,
     "status": "partial",
     "subdomains": 26237,
-    "updated": 1797505062
+    "updated": 1797526413
   },
   "goodrx.gold": {
     "status": "pending"
@@ -22820,10 +22820,10 @@
     "error": "RuntimeError: crt.name lookup failed for google.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797505062,
+    "started": 1797526413,
     "status": "partial",
     "subdomains": 169144,
-    "updated": 1797505065
+    "updated": 1797526416
   },
   "googleapis.com": {
     "status": "pending"
@@ -22875,10 +22875,10 @@
     "error": "RuntimeError: crt.name lookup failed for gotinder.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797505065,
+    "started": 1797526416,
     "status": "partial",
     "subdomains": 552,
-    "updated": 1797505231
+    "updated": 1797526592
   },
   "gouv.fr": {
     "status": "pending"
@@ -22957,10 +22957,10 @@
     "error": "RuntimeError: crt.name lookup failed for grab.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797505231,
+    "started": 1797526592,
     "status": "partial",
     "subdomains": 22922,
-    "updated": 1797505406
+    "updated": 1797526766
   },
   "grabpay.com": {
     "checked": 134,
@@ -22978,10 +22978,10 @@
     "error": "RuntimeError: crt.name lookup failed for grabtaxi.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797505406,
+    "started": 1797526766,
     "status": "partial",
     "subdomains": 609,
-    "updated": 1797505613
+    "updated": 1797526980
   },
   "gradanswers.com": {
     "status": "pending"
@@ -23006,10 +23006,10 @@
     "error": "RuntimeError: crt.name lookup failed for grammarly.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797505613,
+    "started": 1797526980,
     "status": "partial",
     "subdomains": 634,
-    "updated": 1797505822
+    "updated": 1797527192
   },
   "grammarly.io": {
     "status": "pending"
@@ -23089,10 +23089,10 @@
     "error": "RuntimeError: crt.name lookup failed for greenhouse.io: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797505822,
+    "started": 1797527192,
     "status": "partial",
     "subdomains": 1049,
-    "updated": 1797506020
+    "updated": 1797527408
   },
   "greenperspective.cbre": {
     "status": "pending"
@@ -23277,10 +23277,10 @@
     "error": "RuntimeError: crt.name lookup failed for gs.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797506020,
+    "started": 1797527408,
     "status": "partial",
     "subdomains": 3110,
-    "updated": 1797506217
+    "updated": 1797527607
   },
   "gs.de": {
     "checked": 32,
@@ -24335,10 +24335,10 @@
     "error": "RuntimeError: crt.name lookup failed for hev.cloud: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797506217,
+    "started": 1797527607,
     "status": "partial",
     "subdomains": 4476,
-    "updated": 1797506314
+    "updated": 1797527703
   },
   "hex-rays.com": {
     "status": "pending"
@@ -24453,10 +24453,10 @@
     "error": "RuntimeError: crt.name lookup failed for highwebmedia.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797506314,
+    "started": 1797527703,
     "status": "partial",
     "subdomains": 882,
-    "updated": 1797506335
+    "updated": 1797527736
   },
   "hilltechnicalsolutions.com": {
     "status": "pending"
@@ -24469,10 +24469,10 @@
     "error": "RuntimeError: crt.name lookup failed for hilton.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797506335,
+    "started": 1797527736,
     "status": "partial",
     "subdomains": 3835,
-    "updated": 1797506352
+    "updated": 1797527778
   },
   "hilton.io": {
     "checked": 85,
@@ -24938,10 +24938,10 @@
     "error": "RuntimeError: crt.name lookup failed for hotels.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797506352,
+    "started": 1797527778,
     "status": "partial",
     "subdomains": 681,
-    "updated": 1797506396
+    "updated": 1797527831
   },
   "hotelsatkingscross.com": {
     "status": "pending"
@@ -25241,50 +25241,50 @@
     "error": "RuntimeError: crt.name lookup failed for hubspot.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797506396,
+    "started": 1797527831,
     "status": "partial",
     "subdomains": 5824,
-    "updated": 1797506429
+    "updated": 1797527864
   },
   "hubspot.net": {
     "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for hubspot.net: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797506429,
+    "started": 1797527864,
     "status": "partial",
     "subdomains": 92747,
-    "updated": 1797506525
+    "updated": 1797527966
   },
   "hubspotemail.net": {
     "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for hubspotemail.net: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797506525,
+    "started": 1797527966,
     "status": "partial",
     "subdomains": 7945,
-    "updated": 1797506578
+    "updated": 1797528030
   },
   "hubspotpagebuilder.com": {
     "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for hubspotpagebuilder.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797506578,
+    "started": 1797528030,
     "status": "partial",
     "subdomains": 5359,
-    "updated": 1797506583
+    "updated": 1797528034
   },
   "hubspotpagebuilder.eu": {
     "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for hubspotpagebuilder.eu: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797506583,
+    "started": 1797528034,
     "status": "partial",
     "subdomains": 1211,
-    "updated": 1797506587
+    "updated": 1797528039
   },
   "hudapp.com": {
     "checked": 25,
@@ -25313,10 +25313,10 @@
     "error": "RuntimeError: crt.name lookup failed for huffingtonpost.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797506587,
+    "started": 1797528039,
     "status": "partial",
     "subdomains": 752,
-    "updated": 1797506715
+    "updated": 1797528077
   },
   "huffpo.net": {
     "checked": 213,
@@ -25458,10 +25458,10 @@
     "error": "RuntimeError: crt.name lookup failed for hyatt.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797506715,
+    "started": 1797528077,
     "status": "partial",
     "subdomains": 3775,
-    "updated": 1797506756
+    "updated": 1797528121
   },
   "hyattconnect.com": {
     "checked": 18,
@@ -26426,20 +26426,20 @@
     "error": "RuntimeError: crt.name lookup failed for indrive.dev: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797506756,
+    "started": 1797528121,
     "status": "partial",
     "subdomains": 23855,
-    "updated": 1797507142
+    "updated": 1797528507
   },
   "indrive.tech": {
     "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for indrive.tech: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797507142,
+    "started": 1797528507,
     "status": "partial",
     "subdomains": 2251,
-    "updated": 1797507815
+    "updated": 1797529183
   },
   "indriver.com": {
     "checked": 69,
@@ -26468,10 +26468,10 @@
     "error": "RuntimeError: crt.name lookup failed for indriverapp.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797507815,
+    "started": 1797529183,
     "status": "partial",
     "subdomains": 2600,
-    "updated": 1797508201
+    "updated": 1797529572
   },
   "indriverjob.com": {
     "status": "pending"
@@ -26919,10 +26919,10 @@
     "error": "RuntimeError: crt.name lookup failed for instacart.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797508201,
+    "started": 1797529572,
     "status": "partial",
     "subdomains": 1194,
-    "updated": 1797508331
+    "updated": 1797529700
   },
   "instacart.tools": {
     "checked": 295,
@@ -28430,10 +28430,10 @@
     "error": "RuntimeError: crt.name lookup failed for itv.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797508331,
+    "started": 1797529700,
     "status": "partial",
     "subdomains": 8465,
-    "updated": 1797508592
+    "updated": 1797529967
   },
   "itv7.itv": {
     "status": "pending"
@@ -28878,10 +28878,10 @@
     "error": "RuntimeError: crt.name lookup failed for joyn.de: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797508592,
+    "started": 1797529967,
     "status": "partial",
     "subdomains": 2705,
-    "updated": 1797508657
+    "updated": 1797530036
   },
   "jp-sbc1.cbre": {
     "status": "pending"
@@ -29111,10 +29111,10 @@
     "error": "RuntimeError: crt.name lookup failed for kayak.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797508657,
+    "started": 1797530036,
     "status": "partial",
     "subdomains": 913,
-    "updated": 1797508690
+    "updated": 1797530072
   },
   "kayak.de": {
     "status": "pending"
@@ -29455,10 +29455,10 @@
     "error": "RuntimeError: crt.name lookup failed for kiwi.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797508690,
+    "started": 1797530072,
     "status": "partial",
     "subdomains": 1126,
-    "updated": 1797508702
+    "updated": 1797530103
   },
   "kiwistore.kiwi": {
     "status": "pending"
@@ -29489,20 +29489,20 @@
     "error": "RuntimeError: crt.name lookup failed for klarna.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797508702,
+    "started": 1797530103,
     "status": "partial",
     "subdomains": 1059,
-    "updated": 1797508806
+    "updated": 1797530211
   },
   "klarna.net": {
     "checked": 500,
     "error": "RuntimeError: crt.name lookup failed for klarna.net: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797508806,
+    "started": 1797530211,
     "status": "partial",
     "subdomains": 7025,
-    "updated": 1797509099
+    "updated": 1797530602
   },
   "klarnacdn.net": {
     "checked": 72,
@@ -29624,10 +29624,10 @@
     "error": "RuntimeError: crt.name lookup failed for konghq.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797509099,
+    "started": 1797530602,
     "status": "partial",
     "subdomains": 98628,
-    "updated": 1797509204
+    "updated": 1797530709
   },
   "konsol.pro": {
     "status": "pending"
@@ -29997,10 +29997,10 @@
     "error": "RuntimeError: crt.name lookup failed for larksuite.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797509204,
+    "started": 1797530709,
     "status": "partial",
     "subdomains": 3478,
-    "updated": 1797509238
+    "updated": 1797530746
   },
   "lastminute.co": {
     "status": "pending"
@@ -30262,10 +30262,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797509238,
+    "started": 1797530746,
     "status": "partial",
     "subdomains": 4358,
-    "updated": 1797509248
+    "updated": 1797530759
   },
   "lemwarm.com": {
     "status": "pending"
@@ -30521,10 +30521,10 @@
     "error": "RuntimeError: crt.name lookup failed for linkedin.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797509248,
+    "started": 1797530759,
     "status": "partial",
     "subdomains": 12243,
-    "updated": 1797509482
+    "updated": 1797530995
   },
   "linkisi.com": {
     "status": "pending"
@@ -30673,10 +30673,10 @@
     "error": "RuntimeError: crt.name lookup failed for litix.io: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797509482,
+    "started": 1797530995,
     "status": "partial",
     "subdomains": 873,
-    "updated": 1797509484
+    "updated": 1797531001
   },
   "littlebrowniebakers.com": {
     "status": "pending"
@@ -30709,10 +30709,10 @@
     "error": "RuntimeError: crt.name lookup failed for livenation.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 4,
-    "started": 1797509484,
+    "started": 1797531001,
     "status": "partial",
     "subdomains": 976,
-    "updated": 1797509623
+    "updated": 1797531133
   },
   "livenation.me": {
     "checked": 9,
@@ -30933,10 +30933,10 @@
     "error": "RuntimeError: crt.name lookup failed for logitech.com: HTTP Error 429: Too Many Requests",
     "findings": 1,
     "iis": 2,
-    "started": 1797509623,
+    "started": 1797531133,
     "status": "partial",
     "subdomains": 785,
-    "updated": 1797509692
+    "updated": 1797531204
   },
   "logitech.com.cn": {
     "checked": 43,
@@ -31371,10 +31371,10 @@
     "error": "RuntimeError: crt.name lookup failed for luxuryretreats.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797509692,
+    "started": 1797531204,
     "status": "partial",
     "subdomains": 4541,
-    "updated": 1797509712
+    "updated": 1797531246
   },
   "lv.com": {
     "status": "pending"
@@ -31406,10 +31406,10 @@
     "error": "RuntimeError: crt.name lookup failed for lyft.net: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797509712,
+    "started": 1797531246,
     "status": "partial",
     "subdomains": 8200,
-    "updated": 1797509729
+    "updated": 1797531284
   },
   "lyftbusiness.com": {
     "checked": 18,
@@ -31484,10 +31484,10 @@
     "error": "RuntimeError: crt.name lookup failed for lystit.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797509729,
+    "started": 1797531284,
     "status": "partial",
     "subdomains": 2251,
-    "updated": 1797509830
+    "updated": 1797531397
   },
   "lzf.com": {
     "status": "pending"
@@ -31506,10 +31506,10 @@
     "error": "RuntimeError: crt.name lookup failed for m10s.io: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797509830,
+    "started": 1797531397,
     "status": "partial",
     "subdomains": 521,
-    "updated": 1797509933
+    "updated": 1797531504
   },
   "ma.cbre": {
     "status": "pending"
@@ -31731,10 +31731,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797509933,
+    "started": 1797531504,
     "status": "partial",
     "subdomains": 4685,
-    "updated": 1797509939
+    "updated": 1797531507
   },
   "managedcare-consulting.com": {
     "status": "pending"
@@ -32047,10 +32047,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797509939,
+    "started": 1797531507,
     "status": "partial",
     "subdomains": 817,
-    "updated": 1797510133
+    "updated": 1797531710
   },
   "marekmonitor.com": {
     "status": "pending"
@@ -32683,10 +32683,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 1,
-    "started": 1797510133,
+    "started": 1797531710,
     "status": "partial",
     "subdomains": 607,
-    "updated": 1797510172
+    "updated": 1797531759
   },
   "marksandspencer.com.tr": {
     "checked": 12,
@@ -32782,10 +32782,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797510172,
+    "started": 1797531759,
     "status": "partial",
     "subdomains": 4460,
-    "updated": 1797510251
+    "updated": 1797531854
   },
   "marriott.tech": {
     "status": "pending"
@@ -32935,10 +32935,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797510251,
+    "started": 1797531854,
     "status": "partial",
     "subdomains": 1504,
-    "updated": 1797510277
+    "updated": 1797531869
   },
   "matomo.org": {
     "checked": 98,
@@ -33354,19 +33354,19 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797510277,
+    "started": 1797531869,
     "status": "partial",
     "subdomains": 1210,
-    "updated": 1797510380
+    "updated": 1797531976
   },
   "mendixcloud.com": {
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797510380,
+    "started": 1797531976,
     "status": "partial",
     "subdomains": 773,
-    "updated": 1797510481
+    "updated": 1797532080
   },
   "menulog.com": {
     "status": "pending"
@@ -33408,10 +33408,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797510481,
+    "started": 1797532080,
     "status": "partial",
     "subdomains": 513,
-    "updated": 1797510612
+    "updated": 1797532214
   },
   "mercadolibre.com.ar": {
     "checked": 275,
@@ -33979,10 +33979,10 @@
     "error": "RuntimeError: crt.name lookup failed for mi.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797510612,
+    "started": 1797532214,
     "status": "partial",
     "subdomains": 22783,
-    "updated": 1797510652
+    "updated": 1797532239
   },
   "mi.global": {
     "status": "pending"
@@ -34013,10 +34013,10 @@
     "error": "RuntimeError: crt.name lookup failed for microsoft.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797510652,
+    "started": 1797532239,
     "status": "partial",
     "subdomains": 206686,
-    "updated": 1797510675
+    "updated": 1797532276
   },
   "microsoftedge.microsoft": {
     "status": "pending"
@@ -34347,10 +34347,10 @@
     "error": "RuntimeError: crt.name lookup failed for miui.com: HTTP Error 429: Too Many Requests",
     "findings": 0,
     "iis": 0,
-    "started": 1797510675,
+    "started": 1797532276,
     "status": "partial",
     "subdomains": 2210,
-    "updated": 1797510738
+    "updated": 1797532346
   },
   "miui.gallery": {
     "status": "pending"
@@ -34450,10 +34450,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797510738,
+    "started": 1797532346,
     "status": "partial",
     "subdomains": 741,
-    "updated": 1797511018
+    "updated": 1797532637
   },
   "mmclientservices.com": {
     "status": "pending"
@@ -34809,10 +34809,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797511018,
+    "started": 1797532637,
     "status": "partial",
     "subdomains": 8719,
-    "updated": 1797511083
+    "updated": 1797532703
   },
   "mongodb.live": {
     "status": "pending"
@@ -35947,10 +35947,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797511083,
+    "started": 1797532703,
     "status": "partial",
     "subdomains": 524,
-    "updated": 1797511195
+    "updated": 1797532817
   },
   "mwb-threatintel.com": {
     "checked": 6,
@@ -36691,10 +36691,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797511195,
+    "started": 1797532817,
     "status": "partial",
     "subdomains": 821,
-    "updated": 1797511581
+    "updated": 1797533206
   },
   "mytestvpn.cbre": {
     "status": "pending"
@@ -36995,10 +36995,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 4,
-    "started": 1797511581,
+    "started": 1797533206,
     "status": "partial",
     "subdomains": 1769,
-    "updated": 1797511709
+    "updated": 1797533335
   },
   "nba.net": {
     "status": "pending"
@@ -37102,19 +37102,19 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797511709,
+    "started": 1797533335,
     "status": "partial",
     "subdomains": 654,
-    "updated": 1797511966
+    "updated": 1797533565
   },
   "neon.tech": {
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797511966,
+    "started": 1797533565,
     "status": "partial",
     "subdomains": 1047,
-    "updated": 1797512448
+    "updated": 1797534048
   },
   "neopets.fr": {
     "status": "pending"
@@ -37153,10 +37153,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797512448,
+    "started": 1797534048,
     "status": "partial",
     "subdomains": 5216,
-    "updated": 1797512604
+    "updated": 1797534213
   },
   "netflixinvestor.com": {
     "status": "pending"
@@ -37194,10 +37194,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797512604,
+    "started": 1797534213,
     "status": "partial",
     "subdomains": 166280,
-    "updated": 1797512606
+    "updated": 1797534215
   },
   "netlifycms.org": {
     "status": "pending"
@@ -37246,10 +37246,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797512606,
+    "started": 1797534215,
     "status": "partial",
     "subdomains": 19641,
-    "updated": 1797512641
+    "updated": 1797534252
   },
   "neweggbusiness.com": {
     "status": "pending"
@@ -37393,19 +37393,19 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797512641,
+    "started": 1797534252,
     "status": "partial",
     "subdomains": 4897,
-    "updated": 1797512658
+    "updated": 1797534275
   },
   "nflxvideo.net": {
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797512658,
+    "started": 1797534275,
     "status": "partial",
     "subdomains": 278123,
-    "updated": 1797512675
+    "updated": 1797534313
   },
   "nft.io": {
     "status": "pending"
@@ -38420,10 +38420,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797512675,
+    "started": 1797534313,
     "status": "partial",
     "subdomains": 584,
-    "updated": 1797512734
+    "updated": 1797534383
   },
   "oncologytalks.com": {
     "status": "pending"
@@ -38740,10 +38740,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797512734,
+    "started": 1797534383,
     "status": "partial",
     "subdomains": 940,
-    "updated": 1797512782
+    "updated": 1797534436
   },
   "opposhop.cn": {
     "checked": 25,
@@ -39304,10 +39304,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797512782,
+    "started": 1797534436,
     "status": "partial",
     "subdomains": 714,
-    "updated": 1797512848
+    "updated": 1797534507
   },
   "paddypower.it": {
     "checked": 377,
@@ -39501,10 +39501,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 5,
-    "started": 1797512848,
+    "started": 1797534507,
     "status": "partial",
     "subdomains": 718,
-    "updated": 1797513001
+    "updated": 1797534662
   },
   "parexel.jp": {
     "checked": 1,
@@ -40083,10 +40083,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797513001,
+    "started": 1797534662,
     "status": "partial",
     "subdomains": 8726,
-    "updated": 1797513076
+    "updated": 1797534743
   },
   "paypal.here": {
     "status": "pending"
@@ -40105,10 +40105,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797513076,
+    "started": 1797534743,
     "status": "partial",
     "subdomains": 2331,
-    "updated": 1797513161
+    "updated": 1797534839
   },
   "paypalinvest.fr": {
     "status": "pending"
@@ -40678,10 +40678,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797513161,
+    "started": 1797534839,
     "status": "partial",
     "subdomains": 1729,
-    "updated": 1797513215
+    "updated": 1797534893
   },
   "pinkberryme.com": {
     "status": "pending"
@@ -40731,10 +40731,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797513215,
+    "started": 1797534893,
     "status": "partial",
     "subdomains": 661,
-    "updated": 1797513247
+    "updated": 1797534929
   },
   "pistonsgt.nba": {
     "status": "pending"
@@ -40773,10 +40773,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797513247,
+    "started": 1797534929,
     "status": "partial",
     "subdomains": 578,
-    "updated": 1797513286
+    "updated": 1797534972
   },
   "pixpay.fr": {
     "status": "pending"
@@ -40981,19 +40981,19 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797513286,
+    "started": 1797534972,
     "status": "partial",
     "subdomains": 2317,
-    "updated": 1797513517
+    "updated": 1797535209
   },
   "playstation.net": {
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797513517,
+    "started": 1797535209,
     "status": "partial",
     "subdomains": 15666,
-    "updated": 1797513698
+    "updated": 1797535391
   },
   "playtech.com": {
     "status": "pending"
@@ -41243,10 +41243,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797513698,
+    "started": 1797535391,
     "status": "partial",
     "subdomains": 753,
-    "updated": 1797513890
+    "updated": 1797535585
   },
   "poi-dev.cbre": {
     "status": "pending"
@@ -41355,10 +41355,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797513890,
+    "started": 1797535585,
     "status": "partial",
     "subdomains": 1769,
-    "updated": 1797513901
+    "updated": 1797535602
   },
   "polymoon.it": {
     "status": "pending"
@@ -41579,10 +41579,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797513901,
+    "started": 1797535602,
     "status": "partial",
     "subdomains": 61503,
-    "updated": 1797513913
+    "updated": 1797535616
   },
   "poweringposttrade.com": {
     "status": "pending"
@@ -41702,10 +41702,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797513913,
+    "started": 1797535616,
     "status": "partial",
     "subdomains": 634,
-    "updated": 1797513919
+    "updated": 1797535628
   },
   "practicalmoneyskills.org": {
     "checked": 13,
@@ -41968,10 +41968,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797513919,
+    "started": 1797535628,
     "status": "partial",
     "subdomains": 7995,
-    "updated": 1797513940
+    "updated": 1797535665
   },
   "pricerunner.com": {
     "checked": 94,
@@ -42009,10 +42009,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797513940,
+    "started": 1797535665,
     "status": "partial",
     "subdomains": 3701,
-    "updated": 1797514047
+    "updated": 1797535793
   },
   "priority.eu": {
     "status": "pending"
@@ -43561,10 +43561,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797514047,
+    "started": 1797535793,
     "status": "partial",
     "subdomains": 20631,
-    "updated": 1797514054
+    "updated": 1797535801
   },
   "quisit.com": {
     "status": "pending"
@@ -43592,10 +43592,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797514054,
+    "started": 1797535801,
     "status": "partial",
     "subdomains": 66464,
-    "updated": 1797514086
+    "updated": 1797535834
   },
   "qwilr.com": {
     "status": "pending"
@@ -43759,10 +43759,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797514086,
+    "started": 1797535834,
     "status": "partial",
     "subdomains": 1769,
-    "updated": 1797514345
+    "updated": 1797536097
   },
   "rcjapan.jp": {
     "status": "pending"
@@ -43970,10 +43970,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797514345,
+    "started": 1797536097,
     "status": "partial",
     "subdomains": 24865,
-    "updated": 1797514363
+    "updated": 1797536116
   },
   "reddit.secure": {
     "status": "pending"
@@ -44081,19 +44081,19 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797514363,
+    "started": 1797536116,
     "status": "partial",
     "subdomains": 30699,
-    "updated": 1797514625
+    "updated": 1797536382
   },
   "redislabs.com": {
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797514625,
+    "started": 1797536382,
     "status": "partial",
     "subdomains": 4644,
-    "updated": 1797514666
+    "updated": 1797536426
   },
   "redoxengine.com": {
     "checked": 106,
@@ -45200,10 +45200,10 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797514666,
+    "started": 1797536426,
     "status": "partial",
     "subdomains": 1454,
-    "updated": 1797514817
+    "updated": 1797536626
   },
   "ridewithvia.neoridelittlerock": {
     "checked": 1,
@@ -45231,8 +45231,8 @@
     "checked": 500,
     "findings": 0,
     "iis": 0,
-    "started": 1797514817,
-    "status": "partial",
+    "started": 1797536626,
+    "status": "running",
     "subdomains": 3061,
     "updated": 1797515107
   },
