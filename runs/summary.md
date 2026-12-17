@@ -1,6 +1,6 @@
 # IISniper scan summary
 
-Updated: 2026-12-16T14:34:38Z
+Updated: 2026-12-17T13:57:24Z
 
 | Domain | Subdomains | IIS hosts | Checked | Findings | Status |
 |---|---|---|---|---|---|
@@ -1100,7 +1100,68 @@ Updated: 2026-12-16T14:34:38Z
 | redis.io | 30699 | 0 | 500 | 0 | partial |
 | redislabs.com | 4644 | 0 | 500 | 0 | partial |
 | redoxengine.com | 106 | 0 | 106 | 0 | done |
+| rei.com | 435 | 1 | 435 | 0 | done |
+| remilty.net | 1 | 0 | 1 | 0 | done |
+| remilty.org | 1 | 0 | 1 | 0 | done |
+| remitir.com | 2 | 0 | 2 | 0 | done |
+| remitiy.com | 1 | 0 | 1 | 0 | done |
+| remitly-3pjs.com | 2 | 0 | 2 | 0 | done |
+| remitly-vendor.com | 2 | 0 | 2 | 0 | done |
+| remitly.ca | 2 | 0 | 2 | 0 | done |
+| remitly.cash | 1 | 0 | 1 | 0 | done |
+| remitly.co | 2 | 0 | 2 | 0 | done |
+| remitly.co.uk | 2 | 0 | 2 | 0 | done |
+| remitly.com | 167 | 0 | 167 | 0 | done |
+| remitly.com.au | 2 | 0 | 2 | 0 | done |
+| remitly.com.mx | 2 | 0 | 2 | 0 | done |
+| remitly.de | 2 | 0 | 2 | 0 | done |
+| remitly.es | 2 | 0 | 2 | 0 | done |
+| remitly.eu | 2 | 0 | 2 | 0 | done |
+| remitly.fr | 2 | 0 | 2 | 0 | done |
+| remitly.io | 40 | 0 | 40 | 0 | done |
+| remitly.jp | 2 | 0 | 2 | 0 | done |
+| remitly.me | 1 | 0 | 1 | 0 | done |
+| remitly.mx | 2 | 0 | 2 | 0 | done |
+| remitly.net | 109 | 0 | 109 | 0 | done |
+| remitly.org | 1 | 0 | 1 | 0 | done |
+| remitly.uk | 2 | 0 | 2 | 0 | done |
+| remitly.xyz | 1 | 0 | 1 | 0 | done |
+| remitlyapi.com | 1 | 0 | 1 | 0 | done |
+| remitlycard.com | 1 | 0 | 1 | 0 | done |
+| remitlycredit.com | 1 | 0 | 1 | 0 | done |
+| remitlydata.com | 1 | 0 | 1 | 0 | done |
+| remitlyit.com | 8 | 0 | 8 | 0 | done |
+| remitlypay.com | 1 | 0 | 1 | 0 | done |
+| remitlypayments.com | 1 | 0 | 1 | 0 | done |
+| remitlytest.com | 1 | 0 | 1 | 0 | done |
+| remitlywallet.com | 1 | 0 | 1 | 0 | done |
+| remitresearch.com | 1 | 0 | 1 | 0 | done |
+| remix.com | 41 | 0 | 41 | 0 | done |
+| rentalcars.com | 209 | 0 | 209 | 0 | done |
+| reposify.com | 21 | 0 | 21 | 0 | done |
+| resso.com | 6 | 0 | 6 | 0 | done |
+| rewire.com | 5 | 0 | 5 | 0 | done |
+| rewire.to | 113 | 0 | 113 | 0 | done |
+| reworks.redecor | 1 | 0 | 1 | 0 | done |
+| rhinternal.net | 316 | 0 | 316 | 0 | done |
+| ridewithvia.com | 1454 | 0 | 500 | 0 | partial |
+| ridewithvia.neoridelittlerock | 1 | 0 | 1 | 0 | done |
+| ring.com | 3061 | 0 | 500 | 0 | partial |
+| rings.solutions | 1153 | 0 | 500 | 0 | partial |
 | ripe.net | 8623 | 0 | 0 | 0 | done |
+| ripio.com | 99 | 0 | 99 | 0 | done |
+| ripiotrade.co | 3 | 0 | 3 | 0 | done |
+| ritzcarlton.com | 70 | 0 | 70 | 0 | done |
+| robertsspaceindustries.com | 57 | 0 | 57 | 0 | done |
+| robinhood.com | 1631 | 0 | 500 | 0 | partial |
+| robinhood.net | 68 | 0 | 68 | 0 | done |
+| roblox.com | 1455 | 0 | 500 | 0 | partial |
+| robly.com | - | 0 | 0 | 0 | error |
+| rocketleague.com | - | 0 | 0 | 0 | error |
+| rockstargames.com | - | 0 | 0 | 0 | error |
+| rockstarnorth.com | - | 0 | 0 | 0 | error |
+| roku.com | - | 0 | 0 | 0 | error |
+| romwe.com | - | 0 | 0 | 0 | error |
 | samenfittorfs.be | 5 | 0 | 0 | 0 | done |
 | sbb.ch | 7551 | 0 | 0 | 0 | done |
 | sbbcargo.com | 83 | 0 | 0 | 0 | done |
@@ -1124,8 +1185,8 @@ Updated: 2026-12-16T14:34:38Z
 | workbox.dk | 16997 | 0 | 0 | 0 | done |
 
 **Total findings:** 4
-**Domains listed:** 1118
-**Domains pending:** 15033
+**Domains listed:** 1179
+**Domains pending:** 14983
 
 ## Vulnerable hosts
 
