@@ -1,6 +1,6 @@
 # IISniper scan summary
 
-Updated: 2026-12-17T13:57:24Z
+Updated: 2026-12-20T03:13:26Z
 
 | Domain | Subdomains | IIS hosts | Checked | Findings | Status |
 |---|---|---|---|---|---|
@@ -1156,12 +1156,19 @@ Updated: 2026-12-17T13:57:24Z
 | robinhood.com | 1631 | 0 | 500 | 0 | partial |
 | robinhood.net | 68 | 0 | 68 | 0 | done |
 | roblox.com | 1455 | 0 | 500 | 0 | partial |
-| robly.com | - | 0 | 0 | 0 | error |
-| rocketleague.com | - | 0 | 0 | 0 | error |
-| rockstargames.com | - | 0 | 0 | 0 | error |
-| rockstarnorth.com | - | 0 | 0 | 0 | error |
-| roku.com | - | 0 | 0 | 0 | error |
-| romwe.com | - | 0 | 0 | 0 | error |
+| robly.com | 133 | 0 | 133 | 0 | done |
+| rocketleague.com | 33 | 0 | 33 | 0 | done |
+| rockstargames.com | 715 | 6 | 500 | 0 | partial |
+| rockstarnorth.com | 12 | 0 | 12 | 0 | done |
+| roku.com | 9739 | 0 | 500 | 0 | partial |
+| romwe.com | 43 | 0 | 43 | 0 | done |
+| row.pro | 95 | 0 | 95 | 0 | done |
+| royalarena.app | 1 | 0 | 1 | 0 | done |
+| royalarena.dk | 20 | 0 | 20 | 0 | done |
+| runnr.in | 18 | 0 | 18 | 0 | done |
+| ryadom.kz | 11 | 0 | 11 | 0 | done |
+| s-cloud.fi | 7000 | 0 | 500 | 0 | partial |
+| s-pankki.fi | 265 | 0 | 265 | 0 | done |
 | samenfittorfs.be | 5 | 0 | 0 | 0 | done |
 | sbb.ch | 7551 | 0 | 0 | 0 | done |
 | sbbcargo.com | 83 | 0 | 0 | 0 | done |
@@ -1185,8 +1192,8 @@ Updated: 2026-12-17T13:57:24Z
 | workbox.dk | 16997 | 0 | 0 | 0 | done |
 
 **Total findings:** 4
-**Domains listed:** 1179
-**Domains pending:** 14983
+**Domains listed:** 1186
+**Domains pending:** 14973
 
 ## Vulnerable hosts
 
